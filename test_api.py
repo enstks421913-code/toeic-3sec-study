@@ -456,7 +456,7 @@ def main():
 
     # ---- [0] static / privacy checks ------------------------------------
     print("[0] static checks: privacy & page constraints")
-    page_files = ["index.html", "admin.html", "quiz.html", "app.py", "seed_days.py", "data/store.json", "test_api.py", "README.md"]
+    page_files = ["index.html", "admin.html", "quiz.html", "real.html", "app.py", "seed_days.py", "data/store.json", "test_api.py", "README.md"]
     texts = {}
     for fn in page_files:
         path = os.path.join(APP_DIR, fn)
@@ -1017,6 +1017,47 @@ var clearTimeout = function () {};
               and q["afterClickMeta"] == "#F4EFE0" and 'href="/?source=moigosa"' in q["afterClickHtml"], str(q)[:400])
         check("quiz js: tapping back to @toeic.voca.pick chip syncs study links to /?source=pick#inquiry",
               q["finalTheme"] == "pick" and q["pickLinkHref"] == "/?source=pick#inquiry", str(q.get("pickLinkHref")))
+
+    # ---- /real (@toeic.real.pick 전자책 랜딩 & 판매 페이지) -----------------
+    print("[2b] /real: @toeic.real.pick chalkboard landing & ebook sales page")
+    r = client.get("/real")
+    real_html = r.get_data(as_text=True)
+    check("GET /real -> 200 html", r.status_code == 200 and "text/html" in (r.headers.get("Content-Type") or ""))
+    check("GET /real.html -> 200 same page", client.get("/real.html").status_code == 200 and "3초컷 실전 바이블" in client.get("/real.html").get_data(as_text=True))
+    check("/real served with no-cache headers", "no-cache" in (client.get("/real").headers.get("Cache-Control") or ""))
+    check("real: title + book name + @toeic.real.pick",
+          "토익 LC/RC" in real_html and "3초컷 실전 바이블" in real_html and "@toeic.real.pick" in real_html)
+    check("real: chalkboard identity colors (#132A22 #FAF6EC #D4B254)",
+          "#132A22" in real_html and "#FAF6EC" in real_html and "#D4B254" in real_html)
+    check("real: launch price 12,900원", "12,900" in real_html and "런칭 특가" in real_html)
+    check("real: Kakao channel purchase/inquiry link",
+          "pf.kakao.com/_FxgJDX/chat" in real_html and real_html.count("pf.kakao.com/_FxgJDX/chat") >= 3)
+    check("real: cross links to /quiz?source=real and /?source=real",
+          'href="/quiz?source=real"' in real_html and 'href="/?source=real"' in real_html)
+    check("real: intro · TOC · sample preview · buy sections present",
+          'id="intro"' in real_html and 'id="toc"' in real_html and 'id="preview"' in real_html and 'id="buy"' in real_html)
+    check("real: 6 sample preview images wired to /real/preview/",
+          real_html.count("/real/preview/real_preview_0") >= 6)
+    for pn in ("real_preview_01_cover.jpg", "real_preview_02_lc2_formula.jpg", "real_preview_03_map_drill.jpg",
+               "real_preview_04_rc_conjunction.jpg", "real_preview_05_sentence_insertion.jpg", "real_preview_06_red_pen.jpg"):
+        rr = client.get("/real/preview/" + pn)
+        check(f"GET /real/preview/{pn} -> 200 image/jpeg",
+              rr.status_code == 200 and "image/jpeg" in (rr.headers.get("Content-Type") or "") and len(rr.get_data()) > 20000, str(rr.status_code))
+    check("real preview: blocks traversal and unknown/non-image files",
+          client.get("/real/preview/../app.py").status_code == 404 and client.get("/real/preview/nope.jpg").status_code == 404)
+    check("real: no personal info markers", not [mk for mk in BAD_MARKERS if mk in real_html])
+    check("real: no external network resources",
+          not re.search(r'\bsrc\s*=\s*["\']https?://', real_html)
+          and not re.search(r'<link[^>]+href\s*=\s*["\']https?://', real_html)
+          and not re.search(r"url\(\s*['\"]?https?://", real_html))
+    check("real: uses self-hosted Pretendard CSS", '/fonts/pretendard/pretendardvariable-dynamic-subset.css' in real_html)
+    check("real: responsive viewport meta", 'name="viewport"' in real_html)
+    on_disk_real = ""
+    real_path = os.path.join(APP_DIR, "real.html")
+    if os.path.exists(real_path):
+        with open(real_path, "r", encoding="utf-8") as fh:
+            on_disk_real = fh.read()
+    check("real.html exists in projects/toeic-study", bool(on_disk_real) and "3초컷 실전 바이블" in on_disk_real)
 
     # ---- attachments ------------------------------------------------------
     print("[3] attachments (seeded notes)")

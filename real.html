@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#132A22">
+<title>토익 LC/RC 3초컷 실전 바이블 · 전자책 | @toeic.real.pick</title>
+<meta name="description" content="@toeic.real.pick 전용 토익 LC/RC 3초컷 실전 전자책 — LC Part 2·3·4 공식 14 + RC Part 5·6 공식 10 + 실전 모의 20문항 · 빨간펜 해설. 런칭 특가 12,900원.">
+<link rel="stylesheet" href="/fonts/pretendard/pretendardvariable-dynamic-subset.css">
+<style>
+/* ==========================================================================
+   @toeic.real.pick — 《토익 LC/RC 3초컷 실전 바이블》 랜딩 & 판매 페이지
+   Identity: deep green chalkboard #132A22 · cream ivory #FAF6EC · mustard gold #D4B254
+   Zero external network requests (self-hosted Pretendard + same-domain previews).
+   ========================================================================== */
+:root {
+  --green: #132A22;
+  --green-2: #1B3A2F;
+  --green-3: #0D1F19;
+  --cream: #FAF6EC;
+  --cream-2: #F1E8D2;
+  --gold: #D4B254;
+  --gold-2: #EBD48E;
+  --gold-deep: #9C7C28;
+  --ink: #1C2A24;
+  --muted: #5E6B63;
+  --line: #DED3B8;
+  --card: #FFFDF7;
+  --red: #C4473A;
+  --serif: 'Liberation Serif', 'Times New Roman', Georgia, serif;
+  --sans: 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  --shadow: 0 30px 60px -34px rgba(13, 31, 25, .55);
+  --radius: 18px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--cream); color: var(--ink);
+  font-family: var(--sans); font-weight: 500; line-height: 1.6;
+  word-break: keep-all; overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+button { font: inherit; }
+.wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 52px; padding: 0 24px; border-radius: 999px;
+  font-weight: 800; font-size: 15.5px; letter-spacing: -.01em; text-decoration: none;
+  border: 1.5px solid transparent; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease, border-color .15s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+.btn:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.btn-gold { background: var(--gold); color: var(--green); box-shadow: 0 10px 24px -12px rgba(212, 178, 84, .8); }
+.btn-gold:hover { background: #E1C061; }
+.btn-ghost { border-color: rgba(250, 246, 236, .55); color: var(--cream); background: rgba(250, 246, 236, .04); }
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold-2); }
+.btn-dark { background: var(--green); color: var(--cream); }
+.btn-dark:hover { background: var(--green-2); }
+.btn-sm { min-height: 42px; padding: 0 18px; font-size: 14px; }
+
+/* ---------- header ---------- */
+.top {
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(19, 42, 34, .94); backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(212, 178, 84, .28);
+}
+.top-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+.brand { display: inline-flex; align-items: baseline; gap: 10px; text-decoration: none; color: var(--cream); white-space: nowrap; }
+.brand b { font-family: var(--serif); font-size: 19px; letter-spacing: .08em; color: var(--gold); }
+.brand span { font-size: 12.5px; font-weight: 700; color: rgba(250, 246, 236, .72); letter-spacing: .01em; }
+.top-nav { display: flex; align-items: center; gap: 22px; }
+.top-nav a.tl { color: rgba(250, 246, 236, .8); text-decoration: none; font-size: 14px; font-weight: 700; }
+.top-nav a.tl:hover { color: var(--gold-2); }
+@media (max-width: 860px) {
+  .top-nav a.tl { display: none; }
+  .brand span { display: none; }
+}
+
+/* ---------- chalkboard hero ---------- */
+.hero {
+  position: relative; overflow: hidden; color: var(--cream);
+  background:
+    radial-gradient(90% 70% at 12% 6%, rgba(255, 255, 255, .07) 0%, rgba(255, 255, 255, 0) 60%),
+    radial-gradient(80% 70% at 92% 96%, rgba(212, 178, 84, .13) 0%, rgba(212, 178, 84, 0) 62%),
+    linear-gradient(158deg, #163026 0%, #132A22 46%, #0D1F19 100%);
+  padding: 66px 0 78px;
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 .98 0 0 0 0 .9 0 0 0 .1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.hero::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px;
+  background: linear-gradient(90deg, var(--gold) 0%, rgba(212, 178, 84, .25) 55%, rgba(212, 178, 84, 0) 100%);
+}
+.hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 48px; align-items: center; }
+.pill {
+  display: inline-block; background: var(--gold); color: var(--green);
+  font-weight: 800; font-size: 12.5px; letter-spacing: .1em; padding: 7px 15px; border-radius: 999px;
+}
+.hero-brand { margin-top: 22px; font-family: var(--serif); font-weight: 700; font-size: 14px; letter-spacing: .34em; color: var(--gold-2); }
+.hero-en { margin-top: 6px; font-family: var(--serif); font-weight: 700; font-size: clamp(42px, 6.6vw, 76px); line-height: .95; letter-spacing: .005em; color: var(--cream); }
+.hero-en span { color: var(--gold); }
+.hero h1 { margin: 18px 0 0; font-weight: 900; font-size: clamp(30px, 4.6vw, 50px); line-height: 1.18; letter-spacing: -.035em; }
+.hero h1 .g { color: var(--gold); border-bottom: 4px solid var(--gold); padding-bottom: 2px; }
+.hero-sub { margin: 20px 0 0; font-size: clamp(14.5px, 1.5vw, 17px); line-height: 1.7; color: rgba(250, 246, 236, .86); font-weight: 500; max-width: 33em; }
+.hero-chips { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid rgba(212, 178, 84, .7); color: var(--gold-2); font-weight: 700; font-size: 13px; padding: 6px 13px; border-radius: 999px; }
+.hero-cta { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.hero-price { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 14px; }
+.hero-price .now { font-weight: 900; font-size: clamp(22px, 2.6vw, 28px); color: var(--gold); letter-spacing: -.02em; }
+.hero-price .meta { font-size: 13.5px; font-weight: 600; color: rgba(250, 246, 236, .68); }
+.hero-price .tag { font-size: 12px; font-weight: 800; color: var(--green); background: var(--gold-2); padding: 3px 10px; border-radius: 6px; letter-spacing: .04em; }
+
+/* ---------- book cover card ---------- */
+.book-stage { position: relative; display: flex; justify-content: center; }
+.book-stage::before {
+  content: ""; position: absolute; width: 78%; aspect-ratio: 1; border-radius: 50%;
+  border: 1px solid rgba(212, 178, 84, .34); top: 50%; left: 50%; transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 26px rgba(212, 178, 84, .05), 0 0 0 54px rgba(212, 178, 84, .035);
+}
+.book-cover {
+  position: relative; width: min(370px, 82%); border-radius: 10px; overflow: hidden;
+  box-shadow: 0 36px 70px -26px rgba(0, 0, 0, .66), 0 0 0 1px rgba(212, 178, 84, .5);
+  transform: rotate(1.6deg);
+}
+.book-cover img { width: 100%; height: auto; aspect-ratio: 1157 / 1638; object-fit: cover; }
+.book-badge {
+  position: absolute; right: -8px; bottom: 34px; transform: rotate(-3deg);
+  background: var(--gold); color: var(--green); font-weight: 900; font-size: 13.5px; letter-spacing: -.01em;
+  padding: 10px 16px; border-radius: 6px; box-shadow: 0 14px 28px -14px rgba(0, 0, 0, .6);
+}
+@media (max-width: 900px) {
+  .hero { padding: 40px 0 54px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 34px; }
+  .book-cover { width: min(300px, 72%); transform: rotate(1deg); }
+  .hero-brand { margin-top: 18px; }
+}
+
+/* ---------- sections ---------- */
+.sec { padding: 74px 0; }
+.sec.alt { background: linear-gradient(180deg, #F6EFDD 0%, var(--cream) 100%); }
+.sec.dark {
+  position: relative; color: var(--cream); overflow: hidden;
+  background:
+    radial-gradient(90% 70% at 10% 0%, rgba(255, 255, 255, .06) 0%, rgba(255, 255, 255, 0) 55%),
+    linear-gradient(160deg, #163026 0%, #132A22 55%, #0F231C 100%);
+}
+.sec.dark::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .45;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 .98 0 0 0 0 .9 0 0 0 .1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.sec > .wrap { position: relative; }
+.eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 12.5px; font-weight: 800; letter-spacing: .12em; color: var(--gold-deep); }
+.eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--gold); border-radius: 2px; }
+.sec.dark .eyebrow { color: var(--gold-2); }
+.sec-title { margin: 12px 0 0; font-weight: 900; font-size: clamp(25px, 3.4vw, 36px); line-height: 1.22; letter-spacing: -.035em; color: var(--green); }
+.sec.dark .sec-title { color: var(--cream); }
+.sec-lead { margin: 12px 0 0; font-size: clamp(14.5px, 1.4vw, 16px); color: var(--muted); max-width: 44em; }
+.sec.dark .sec-lead { color: rgba(250, 246, 236, .78); }
+
+/* feature cards */
+.feat-grid { margin-top: 34px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.feat {
+  background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--gold);
+  border-radius: var(--radius); padding: 24px 22px 22px; box-shadow: 0 18px 34px -30px rgba(19, 42, 34, .4);
+}
+.feat .n { font-family: var(--serif); font-weight: 700; font-size: 30px; color: var(--gold-deep); line-height: 1; }
+.feat h3 { margin: 10px 0 0; font-size: 17.5px; font-weight: 800; color: var(--green); letter-spacing: -.02em; line-height: 1.35; }
+.feat p { margin: 8px 0 0; font-size: 14px; color: var(--muted); line-height: 1.6; }
+.feat .tags { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+.feat .tags span { font-size: 12px; font-weight: 700; color: var(--green); background: var(--cream-2); border-radius: 999px; padding: 4px 10px; }
+.stats { margin-top: 18px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.stat { background: var(--green); color: var(--cream); border-radius: 14px; padding: 18px 20px; }
+.stat b { display: block; font-family: var(--serif); font-size: 28px; color: var(--gold); line-height: 1.1; }
+.stat span { display: block; margin-top: 4px; font-size: 13px; font-weight: 700; color: rgba(250, 246, 236, .8); }
+@media (max-width: 900px) {
+  .feat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .feat-grid { grid-template-columns: 1fr; }
+}
+
+/* formula preview cards (dark section) */
+.formula-grid { margin-top: 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.fcard {
+  background: rgba(250, 246, 236, .055); border: 1px solid rgba(212, 178, 84, .42); border-radius: var(--radius);
+  padding: 24px 22px 22px; display: flex; flex-direction: column; gap: 12px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06);
+}
+.fcard .pill { align-self: flex-start; padding: 5px 12px; font-size: 11.5px; }
+.fcard h3 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -.025em; color: var(--cream); line-height: 1.3; }
+.fcard h3 small { display: block; margin-top: 4px; font-family: var(--serif); font-weight: 700; font-size: 12.5px; letter-spacing: .08em; color: var(--gold-2); }
+.fcard .big { font-size: 14px; font-weight: 700; color: var(--gold-2); line-height: 1.55; }
+.fcard .ex { background: rgba(13, 31, 25, .55); border-radius: 12px; padding: 14px 15px; font-size: 13.5px; line-height: 1.55; color: rgba(250, 246, 236, .86); }
+.fcard .ex b { color: var(--cream); font-weight: 800; }
+.fcard .ex .ok { display: block; margin-top: 6px; color: var(--gold-2); font-weight: 700; }
+.fcard .ex .ok::before { content: "✓ "; color: var(--gold); font-weight: 900; }
+.fcard .ex .no { display: block; margin-top: 2px; color: rgba(250, 246, 236, .55); text-decoration: line-through; text-decoration-color: rgba(250, 246, 236, .3); }
+@media (max-width: 900px) { .formula-grid { grid-template-columns: 1fr; } }
+
+/* toc */
+.toc-grid { margin-top: 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.toc-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 24px 20px; box-shadow: 0 18px 34px -30px rgba(19, 42, 34, .4); }
+.toc-card.wide { grid-column: 1 / -1; }
+.toc-head { display: flex; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 2px solid var(--green); }
+.toc-head .b { background: var(--green); color: var(--gold-2); font-weight: 800; font-size: 11.5px; letter-spacing: .06em; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.toc-head h3 { margin: 0; font-size: 17.5px; font-weight: 900; color: var(--green); letter-spacing: -.02em; }
+.toc-head .pg { margin-left: auto; font-family: var(--serif); font-weight: 700; font-size: 14px; color: var(--gold-deep); }
+.toc-list { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+.toc-list li { display: flex; align-items: baseline; gap: 10px; font-size: 14px; line-height: 1.55; color: #2E3D35; font-weight: 600; }
+.toc-list li .n { font-family: var(--serif); font-weight: 700; color: var(--gold-deep); min-width: 24px; font-size: 13.5px; flex: none; }
+.toc-list li .p { margin-left: auto; font-family: var(--serif); font-weight: 700; color: var(--green); font-size: 14px; white-space: nowrap; flex: none; }
+.toc-head .pg { white-space: nowrap; }
+.toc-list.two { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(6, auto); grid-auto-flow: column; column-gap: 26px; }
+@media (max-width: 760px) {
+  .toc-grid { grid-template-columns: 1fr; }
+  .toc-head { flex-wrap: wrap; row-gap: 6px; }
+  .toc-head h3 { order: 3; flex: 1 1 100%; font-size: 16.5px; }
+  .toc-list.two { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; }
+}
+
+/* sample previews */
+.prev-grid { margin-top: 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.prev-item { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: 0 20px 40px -32px rgba(19, 42, 34, .5); display: flex; flex-direction: column; }
+.prev-btn { padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; position: relative; }
+.prev-btn img { width: 100%; height: auto; aspect-ratio: 1157 / 1638; object-fit: cover; transition: transform .3s ease; }
+.prev-btn:hover img { transform: scale(1.025); }
+.prev-btn::after {
+  content: "크게 보기"; position: absolute; right: 10px; bottom: 10px; background: rgba(19, 42, 34, .88);
+  color: var(--gold-2); font-size: 12px; font-weight: 800; padding: 6px 11px; border-radius: 999px; letter-spacing: .02em;
+}
+.prev-cap { padding: 13px 16px 15px; font-size: 13.5px; font-weight: 700; color: var(--green); line-height: 1.45; }
+.prev-cap span { display: block; margin-top: 2px; font-size: 12px; font-weight: 600; color: var(--muted); }
+@media (max-width: 820px) { .prev-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+@media (max-width: 480px) { .prev-grid { grid-template-columns: 1fr; } }
+
+/* buy card */
+.buy-wrap { margin-top: 32px; display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 18px; align-items: stretch; }
+.price-card {
+  position: relative; overflow: hidden; background: var(--green); color: var(--cream);
+  border: 1px solid rgba(212, 178, 84, .55); border-radius: 22px; padding: 30px 30px 28px;
+}
+.price-card::after { content: ""; position: absolute; right: -46px; top: -46px; width: 170px; height: 170px; border-radius: 50%; border: 1px solid rgba(212, 178, 84, .35); box-shadow: 0 0 0 24px rgba(212, 178, 84, .05); }
+.price-card .lab { font-size: 13px; font-weight: 800; letter-spacing: .1em; color: var(--gold-2); }
+.price-card .price { margin-top: 8px; font-weight: 900; font-size: clamp(38px, 5vw, 54px); letter-spacing: -.04em; color: var(--gold); line-height: 1.05; }
+.price-card .price small { font-size: 16px; font-weight: 800; color: var(--gold-2); margin-left: 4px; letter-spacing: 0; }
+.price-card .desc { margin-top: 8px; font-size: 14.5px; color: rgba(250, 246, 236, .82); line-height: 1.65; }
+.price-card ul { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.price-card li { display: flex; gap: 9px; font-size: 14px; font-weight: 600; color: rgba(250, 246, 236, .9); }
+.price-card li::before { content: "✓"; color: var(--gold); font-weight: 900; flex: none; }
+.price-card .btn { margin-top: 22px; width: 100%; }
+.price-card .note { margin-top: 10px; text-align: center; font-size: 12.5px; color: rgba(250, 246, 236, .62); }
+.buy-steps { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px 28px 24px; box-shadow: 0 20px 40px -32px rgba(19, 42, 34, .5); }
+.buy-steps h3 { margin: 0; font-size: 19px; font-weight: 900; letter-spacing: -.02em; color: var(--green); }
+.steps { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 14px; }
+.steps li { display: flex; gap: 14px; align-items: flex-start; }
+.steps .num { flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--green); color: var(--gold-2); display: inline-flex; align-items: center; justify-content: center; font-family: var(--serif); font-weight: 700; font-size: 14.5px; }
+.steps b { display: block; font-size: 15.5px; font-weight: 800; color: var(--green); letter-spacing: -.01em; }
+.steps span.d { display: block; margin-top: 2px; font-size: 13.5px; color: var(--muted); line-height: 1.55; }
+.kakao-url { margin-top: 18px; background: var(--cream-2); border-radius: 12px; padding: 12px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.kakao-url .k { font-size: 12px; font-weight: 800; color: var(--gold-deep); letter-spacing: .06em; }
+.kakao-url .u { font-family: var(--serif); font-weight: 700; font-size: 15px; color: var(--green); word-break: break-all; }
+.faq { margin-top: 18px; display: grid; gap: 8px; }
+.faq details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0 16px; }
+.faq summary { cursor: pointer; list-style: none; padding: 13px 0; font-size: 14.5px; font-weight: 800; color: var(--green); display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--serif); font-size: 20px; color: var(--gold-deep); line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: 0 0 14px; font-size: 13.5px; line-height: 1.65; color: var(--muted); }
+@media (max-width: 820px) { .buy-wrap { grid-template-columns: 1fr; } }
+
+/* cross links */
+.cross-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 30px; }
+.cross {
+  display: flex; flex-direction: column; gap: 8px; text-decoration: none; border-radius: 20px; padding: 26px 26px 24px;
+  background: var(--card); border: 1px solid var(--line); box-shadow: 0 20px 40px -32px rgba(19, 42, 34, .5);
+  transition: transform .15s ease, border-color .15s ease;
+}
+.cross:hover { transform: translateY(-3px); border-color: var(--gold); }
+.cross .k { font-size: 12px; font-weight: 800; letter-spacing: .1em; color: var(--gold-deep); }
+.cross h3 { margin: 0; font-size: 21px; font-weight: 900; letter-spacing: -.025em; color: var(--green); }
+.cross p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.6; }
+.cross .go { margin-top: 8px; font-size: 14.5px; font-weight: 800; color: var(--gold-deep); }
+.cross.darkly { background: var(--green); border-color: rgba(212, 178, 84, .5); }
+.cross.darkly .k { color: var(--gold-2); }
+.cross.darkly h3 { color: var(--cream); }
+.cross.darkly p { color: rgba(250, 246, 236, .78); }
+.cross.darkly .go { color: var(--gold); }
+@media (max-width: 720px) { .cross-grid { grid-template-columns: 1fr; } }
+
+/* footer */
+footer.site { background: var(--green-3); color: rgba(250, 246, 236, .7); padding: 34px 0 38px; border-top: 1px solid rgba(212, 178, 84, .3); }
+.foot-in { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; }
+.foot-brand { font-family: var(--serif); font-weight: 700; font-size: 15px; letter-spacing: .14em; color: var(--gold); }
+.foot-links { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13px; font-weight: 600; }
+.foot-links a { color: rgba(250, 246, 236, .8); text-decoration: none; }
+.foot-links a:hover { color: var(--gold-2); }
+.foot-note { width: 100%; margin-top: 6px; font-size: 12px; color: rgba(250, 246, 236, .48); line-height: 1.6; }
+
+/* lightbox */
+.lightbox { position: fixed; inset: 0; z-index: 80; background: rgba(8, 18, 14, .92); display: none; align-items: center; justify-content: center; padding: 20px; }
+.lightbox.open { display: flex; }
+.lightbox img { max-width: min(760px, 94vw); max-height: 90vh; width: auto; height: auto; border-radius: 8px; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .8); }
+.lightbox .lb-close {
+  position: absolute; top: 16px; right: 16px; width: 46px; height: 46px; border-radius: 50%;
+  border: 1px solid rgba(212, 178, 84, .6); background: rgba(19, 42, 34, .9); color: var(--gold-2); font-size: 22px; cursor: pointer;
+}
+.lightbox .lb-cap { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; font-size: 13px; font-weight: 700; color: rgba(250, 246, 236, .82); padding: 0 20px; }
+body.lb-open { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+<a class="sr-only" href="#intro">본문으로 바로 가기</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/real" aria-label="TOEIC REAL PICK 홈">
+      <b>TOEIC REAL PICK</b><span>@toeic.real.pick</span>
+    </a>
+    <nav class="top-nav" aria-label="페이지 내 이동">
+      <a class="tl" href="#intro">책 소개</a>
+      <a class="tl" href="#formula">공식 미리보기</a>
+      <a class="tl" href="#toc">목차</a>
+      <a class="tl" href="#preview">샘플</a>
+      <a class="tl" href="#buy">구매</a>
+      <a class="btn btn-gold btn-sm" href="https://pf.kakao.com/_FxgJDX/chat" target="_blank" rel="noopener">카톡 구매·문의</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">@TOEIC.REAL.PICK · 실전 LC · RC</span>
+        <div class="hero-brand">TOEIC REAL PICK</div>
+        <div class="hero-en" aria-hidden="true">REAL <span>PICK</span></div>
+        <h1 id="hero-title">토익 LC/RC<br><span class="g">3초컷 실전 바이블</span></h1>
+        <p class="hero-sub">질문 유형별 우회답변 · 패러프레이징 · 지도/표 그래픽 · 문장삽입 지시어. 망설이는 3초를 없애는 실전 공식 24개와 실전 확인 모의 20문항, 빨간펜 해설을 한 권의 PDF에 담았습니다.</p>
+        <div class="hero-chips" aria-label="구성 요약">
+          <span class="chip">LC Part 2·3·4 공식 14</span>
+          <span class="chip">RC Part 5·6 공식 10</span>
+          <span class="chip">실전 모의 20문항</span>
+          <span class="chip">빨간펜 해설</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="https://pf.kakao.com/_FxgJDX/chat" target="_blank" rel="noopener">카톡 채널로 구매·문의하기</a>
+          <a class="btn btn-ghost" href="#preview">샘플 미리보기</a>
+        </div>
+        <div class="hero-price">
+          <span class="tag">런칭 특가</span>
+          <span class="now">12,900원</span>
+          <span class="meta">PDF 51쪽 · 모바일·태블릿·PC에서 바로 열람</span>
+        </div>
+      </div>
+      <div class="book-stage">
+        <div class="book-cover">
+          <img src="/real/preview/real_preview_01_cover.jpg" width="1157" height="1638" alt="《토익 LC/RC 3초컷 실전 바이블》 표지 — 딥 그린 칠판 배경에 머스타드 골드 제목">
+          <span class="book-badge">런칭 특가 12,900원</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO / FEATURES -->
+  <section class="sec" id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <span class="eyebrow">ABOUT THE BOOK</span>
+      <h2 class="sec-title" id="intro-title">토익은 많이 풀어서 맞히는 시험이 아니라,<br>3초 안에 ‘무엇을 볼지’를 아는 시험입니다</h2>
+      <p class="sec-lead">@toeic.real.pick이 LC·RC를 관통하는 정답 신호만 추려 <strong>3초컷 공식 24개</strong>로 정리했습니다. 공식마다 ‘3초컷 공식 → 실전 예문 → 함정 한 줄 → 미니 체크’가 한 페이지에 담겨 있어, 하루 3개씩 일주일이면 한 바퀴를 돌 수 있습니다.</p>
+
+      <div class="feat-grid">
+        <article class="feat">
+          <div class="n">01</div>
+          <h3>LC Part 2<br>우회답변 공식 7</h3>
+          <p>Who·When·Where·Why부터 Yes/No 의문문, 선택의문, 제안·요청까지 질문 유형별로 정답이 나오는 자리를 고정합니다.</p>
+          <div class="tags"><span>공식 7</span><span>함정 표현 한 장</span></div>
+        </article>
+        <article class="feat">
+          <div class="n">02</div>
+          <h3>LC Part 3·4<br>패러프레이징 · 그래픽 공식 7</h3>
+          <p>질문 순서 예측, 동의어 짝 매칭, 장소·직업 판별, 지도·표 그래픽 시선 이동까지 대화·담화의 정답 신호를 정리합니다.</p>
+          <div class="tags"><span>공식 7</span><span>지도·표 실전 예제</span></div>
+        </article>
+        <article class="feat">
+          <div class="n">03</div>
+          <h3>RC Part 5·6<br>문법 · 문장삽입 공식 10</h3>
+          <p>접속사/전치사 동사 유무 판별, 시제 단서, 수일치·태·품사 자리, 동명사, 비교급, 문장삽입 지시어까지 빈칸 앞뒤만 보는 법을 익힙니다.</p>
+          <div class="tags"><span>공식 10</span><span>연결어·지시어 한 장</span></div>
+        </article>
+        <article class="feat">
+          <div class="n">04</div>
+          <h3>실전 확인 모의 20문항<br>+ 빨간펜 해설</h3>
+          <p>LC 10문항 + RC 10문항을 권장 20분에 풀고, 정답표·점수대 진단·문항별 빨간펜 해설과 오답 노트로 마무리합니다.</p>
+          <div class="tags"><span>모의 20문항</span><span>해설 20문항</span></div>
+        </article>
+      </div>
+
+      <div class="stats" aria-label="교재 구성 숫자">
+        <div class="stat"><b>51쪽</b><span>A4 PDF · 표지·목차 포함</span></div>
+        <div class="stat"><b>24개</b><span>3초컷 공식 (LC 14 + RC 10)</span></div>
+        <div class="stat"><b>20문항</b><span>실전 확인 모의고사</span></div>
+        <div class="stat"><b>20문항</b><span>빨간펜 해설 + 오답 노트</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULA SAMPLER -->
+  <section class="sec dark" id="formula" aria-labelledby="formula-title">
+    <div class="wrap">
+      <span class="eyebrow">3-SECOND CUT FORMULA</span>
+      <h2 class="sec-title" id="formula-title">책 속 공식, 먼저 맛보기</h2>
+      <p class="sec-lead">각 공식 페이지의 ‘3초컷 공식’ 한 줄만 모아 봤습니다. 실제 책에는 페이지마다 실전 예문과 함정 한 줄, 미니 체크가 함께 들어 있습니다.</p>
+      <div class="formula-grid">
+        <article class="fcard">
+          <span class="pill">LC PART 2 · 공식 05</span>
+          <h3>Yes/No 의문문<small>DO · DID · HAVE</small></h3>
+          <div class="big">Do / Did / Have → I thought I did · I’m about to · I haven’t had a chance / 같은 동사 echo Yes/No는 함정</div>
+          <div class="ex">
+            <b>Q. Did you book the conference room for Friday?</b>
+            <span class="ok">I’m about to do that now.</span>
+            <span class="no">Yes, the conference was great.</span>
+          </div>
+        </article>
+        <article class="fcard">
+          <span class="pill">LC PART 3·4 · 공식 06</span>
+          <h3>지도형 그래픽<small>MAP GRAPHIC</small></h3>
+          <div class="big">출발점(You are here · entrance) → 방향(turn left · go straight) → 랜드마크(across from · next to · on the corner of)</div>
+          <div class="ex">
+            <b>Script. Go straight past the bank, and it’s the second building on your left.</b>
+            <span class="ok">은행을 지나 왼쪽 두 번째 건물</span>
+            <span class="no">은행 오른쪽 두 번째 건물</span>
+          </div>
+        </article>
+        <article class="fcard">
+          <span class="pill">RC PART 5·6 · 공식 01</span>
+          <h3>접속사 vs 전치사<small>CONJUNCTION vs PREPOSITION</small></h3>
+          <div class="big">뒤에 S + V → Although · Because · While / 뒤에 (형용사+) 명사 → Despite · Because of · During</div>
+          <div class="ex">
+            <b>___ the unexpected delay, the project was completed on time.</b>
+            <span class="ok">Despite — 뒤에 명사구 the unexpected delay</span>
+            <span class="no">Although — 뒤에 S + V가 와야 함</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOC -->
+  <section class="sec alt" id="toc" aria-labelledby="toc-title">
+    <div class="wrap">
+      <span class="eyebrow">CONTENTS</span>
+      <h2 class="sec-title" id="toc-title">한 권의 목차</h2>
+      <p class="sec-lead">LC Part 2·3·4 공식 14개 + RC Part 5·6 공식 10개 + 실전 모의 20문항과 빨간펜 해설. 각 공식은 한 페이지 = 한 공식으로 구성되어 있습니다.</p>
+      <div class="toc-grid">
+        <article class="toc-card">
+          <div class="toc-head"><span class="b">LC PART 2</span><h3>질의응답 — 우회답변 공식 7</h3><span class="pg">05–14</span></div>
+          <ul class="toc-list">
+            <li><span class="n">0</span>Part 2 한눈에 — 질문 유형 지도<span class="p">06</span></li>
+            <li><span class="n">01</span>Who · Whose — 사람을 묻는 질문<span class="p">07</span></li>
+            <li><span class="n">02</span>When · How long — 시간·기간<span class="p">08</span></li>
+            <li><span class="n">03</span>Where — 장소<span class="p">09</span></li>
+            <li><span class="n">04</span>Why — 이유<span class="p">10</span></li>
+            <li><span class="n">05</span>Yes/No 의문문 — Do · Did · Have<span class="p">11</span></li>
+            <li><span class="n">06</span>선택의문 · 의향 — A or B?<span class="p">12</span></li>
+            <li><span class="n">07</span>제안 · 요청 · 부탁 — Would you mind~?<span class="p">13</span></li>
+            <li><span class="n">N</span>Part 2 함정 표현 한 장<span class="p">14</span></li>
+          </ul>
+        </article>
+        <article class="toc-card">
+          <div class="toc-head"><span class="b">LC PART 3·4</span><h3>짧은 대화 · 담화 — 공식 7</h3><span class="pg">15–25</span></div>
+          <ul class="toc-list">
+            <li><span class="n">0</span>Part 3·4 한눈에 — 패러프레이징 &amp; 시선 이동<span class="p">16</span></li>
+            <li><span class="n">01</span>질문 순서 예측<span class="p">17</span></li>
+            <li><span class="n">02</span>패러프레이징 동의어 짝 — hear → see<span class="p">18</span></li>
+            <li><span class="n">03</span>장소 · 직업 · 화자 관계 3초 판별<span class="p">19</span></li>
+            <li><span class="n">04</span>Why · 원인 · 결과<span class="p">20</span></li>
+            <li><span class="n">05</span>다음 행동 · 제안<span class="p">21</span></li>
+            <li><span class="n">06</span>지도형 그래픽 — 출발점 → 방향 → 랜드마크<span class="p">22</span></li>
+            <li><span class="n">07</span>표 · 도표형 그래픽 — 축 · 단위 먼저<span class="p">23</span></li>
+            <li><span class="n">D</span>지도 그래픽 · 표 실전 예제<span class="p">24–25</span></li>
+          </ul>
+        </article>
+        <article class="toc-card wide">
+          <div class="toc-head"><span class="b">RC PART 5·6</span><h3>단문 · 장문 빈칸 — 문법·문장삽입 공식 10</h3><span class="pg">26–38</span></div>
+          <ul class="toc-list two">
+            <li><span class="n">0</span>Part 5 한눈에 — 빈칸 뒤 3초 스캔<span class="p">27</span></li>
+            <li><span class="n">01</span>접속사 vs 전치사 — 동사 유무 판별<span class="p">28</span></li>
+            <li><span class="n">02</span>시제 단서 — 시간 표현이 시제를 정한다<span class="p">29</span></li>
+            <li><span class="n">03</span>주어-동사 수일치 — 주어 찾기 3초컷<span class="p">30</span></li>
+            <li><span class="n">04</span>능동 vs 수동 — 목적어 유무 · by<span class="p">31</span></li>
+            <li><span class="n">05</span>품사 자리 — 명사 · 형용사 · 부사<span class="p">32</span></li>
+            <li><span class="n">06</span>형용사 vs 부사 — 무엇을 꾸미는가<span class="p">33</span></li>
+            <li><span class="n">07</span>동명사 vs to부정사 — 전치사 뒤<span class="p">34</span></li>
+            <li><span class="n">08</span>비교급 · 최상급 · 배수<span class="p">35</span></li>
+            <li><span class="n">09</span>문장삽입 — 지시어 · 연결어로 흐름 잡기<span class="p">36</span></li>
+            <li><span class="n">10</span>지시어 지칭 대상 — This · These · They<span class="p">37</span></li>
+            <li><span class="n">N</span>Part 6 연결어 · 지시어 한 장<span class="p">38</span></li>
+          </ul>
+        </article>
+        <article class="toc-card">
+          <div class="toc-head"><span class="b">실전 확인</span><h3>모의고사 20문항</h3><span class="pg">39–44</span></div>
+          <ul class="toc-list">
+            <li><span class="n">LC</span>Part 2 [1–4] · Part 3 [5–7] · Part 4 [8–10]<span class="p">39–41</span></li>
+            <li><span class="n">RC</span>Part 5 [11–16] · Part 6 [17–20]<span class="p">42–43</span></li>
+            <li><span class="n">K</span>정답표 &amp; 점수대 진단<span class="p">44</span></li>
+          </ul>
+        </article>
+        <article class="toc-card">
+          <div class="toc-head"><span class="b">빨간펜 해설</span><h3>해설 &amp; 부록</h3><span class="pg">45–51</span></div>
+          <ul class="toc-list">
+            <li><span class="n">R</span>빨간펜 해설 — LC [1–4] · [5–8]<span class="p">45–46</span></li>
+            <li><span class="n">R</span>빨간펜 해설 — LC [9–10] · RC [11–12]<span class="p">47</span></li>
+            <li><span class="n">R</span>빨간펜 해설 — RC [13–16] · [17–20]<span class="p">48–49</span></li>
+            <li><span class="n">A</span>시험장 3초컷 체크리스트<span class="p">50</span></li>
+            <li><span class="n">E</span>맺음말 · 구매 및 1:1 문의 안내<span class="p">51</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAMPLE PREVIEW -->
+  <section class="sec" id="preview" aria-labelledby="preview-title">
+    <div class="wrap">
+      <span class="eyebrow">SAMPLE PAGES</span>
+      <h2 class="sec-title" id="preview-title">샘플 미리보기</h2>
+      <p class="sec-lead">실제 PDF 페이지를 그대로 담았습니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+      <div class="prev-grid">
+        <figure class="prev-item" style="margin:0">
+          <button type="button" class="prev-btn" data-src="/real/preview/real_preview_01_cover.jpg" data-cap="표지 — 토익 LC/RC 3초컷 실전 바이블">
+            <img src="/real/preview/real_preview_01_cover.jpg" width="1157" height="1638" loading="lazy" alt="표지 미리보기">
+          </button>
+          <figcaption class="prev-cap">표지<span>토익 LC/RC 3초컷 실전 바이블</span></figcaption>
+        </figure>
+        <figure class="prev-item" style="margin:0">
+          <button type="button" class="prev-btn" data-src="/real/preview/real_preview_02_lc2_formula.jpg" data-cap="LC Part 2 공식 01 — Who · Whose">
+            <img src="/real/preview/real_preview_02_lc2_formula.jpg" width="1157" height="1638" loading="lazy" alt="LC Part 2 공식 페이지 미리보기">
+          </button>
+          <figcaption class="prev-cap">LC Part 2 공식 01<span>3초컷 공식 → 예문 → 함정 → 미니 체크</span></figcaption>
+        </figure>
+        <figure class="prev-item" style="margin:0">
+          <button type="button" class="prev-btn" data-src="/real/preview/real_preview_03_map_drill.jpg" data-cap="LC Part 3·4 — 지도 그래픽 실전 예제">
+            <img src="/real/preview/real_preview_03_map_drill.jpg" width="1157" height="1638" loading="lazy" alt="지도 그래픽 실전 예제 페이지 미리보기">
+          </button>
+          <figcaption class="prev-cap">지도 그래픽 실전 예제<span>출발점 → 방향 → 랜드마크</span></figcaption>
+        </figure>
+        <figure class="prev-item" style="margin:0">
+          <button type="button" class="prev-btn" data-src="/real/preview/real_preview_04_rc_conjunction.jpg" data-cap="RC Part 5·6 공식 01 — 접속사 vs 전치사">
+            <img src="/real/preview/real_preview_04_rc_conjunction.jpg" width="1157" height="1638" loading="lazy" alt="RC Part 5·6 접속사 vs 전치사 페이지 미리보기">
+          </button>
+          <figcaption class="prev-cap">RC Part 5·6 공식 01<span>접속사 vs 전치사 — 동사 유무 판별</span></figcaption>
+        </figure>
+        <figure class="prev-item" style="margin:0">
+          <button type="button" class="prev-btn" data-src="/real/preview/real_preview_05_sentence_insertion.jpg" data-cap="RC Part 5·6 공식 09 — 문장삽입">
+            <img src="/real/preview/real_preview_05_sentence_insertion.jpg" width="1157" height="1638" loading="lazy" alt="문장삽입 공식 페이지 미리보기">
+          </button>
+          <figcaption class="prev-cap">RC Part 5·6 공식 09<span>문장삽입 — 지시어 · 연결어로 흐름 잡기</span></figcaption>
+        </figure>
+        <figure class="prev-item" style="margin:0">
+          <button type="button" class="prev-btn" data-src="/real/preview/real_preview_06_red_pen.jpg" data-cap="빨간펜 해설 — LC [1–4]">
+            <img src="/real/preview/real_preview_06_red_pen.jpg" width="1157" height="1638" loading="lazy" alt="빨간펜 해설 페이지 미리보기">
+          </button>
+          <figcaption class="prev-cap">빨간펜 해설<span>정답 근거 · 오답 함정 · 3초컷 한 줄 정리</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUY -->
+  <section class="sec alt" id="buy" aria-labelledby="buy-title">
+    <div class="wrap">
+      <span class="eyebrow">LAUNCH PRICE</span>
+      <h2 class="sec-title" id="buy-title">런칭 특가 <span style="color:var(--gold-deep)">12,900원</span></h2>
+      <p class="sec-lead">구매와 1:1 문의는 모두 카카오톡 채널에서 받습니다. 1:1 채팅을 열면 입금 안내부터 PDF 전달까지 순서대로 안내해 드립니다.</p>
+      <div class="buy-wrap">
+        <div class="price-card">
+          <div class="lab">LAUNCH PRICE · 런칭 특가</div>
+          <div class="price">12,900<small>원</small></div>
+          <div class="desc">《토익 LC/RC 3초컷 실전 바이블》 전자책 PDF 1종 (51쪽)</div>
+          <ul>
+            <li>LC Part 2 우회답변 공식 7 + 함정 표현 한 장</li>
+            <li>LC Part 3·4 패러프레이징 · 지도/표 그래픽 공식 7 + 실전 예제</li>
+            <li>RC Part 5·6 문법 · 문장삽입 공식 10 + 연결어 한 장</li>
+            <li>실전 확인 모의 20문항 + 정답표 + 빨간펜 해설 + 오답 노트</li>
+            <li>시험장 3초컷 체크리스트 · 시간 배분 가이드</li>
+          </ul>
+          <a class="btn btn-gold" href="https://pf.kakao.com/_FxgJDX/chat" target="_blank" rel="noopener">카톡 채널에서 구매·문의하기</a>
+          <p class="note">카카오톡 채널 1:1 채팅 · pf.kakao.com/_FxgJDX/chat</p>
+        </div>
+        <div>
+          <div class="buy-steps">
+            <h3>구매 진행 순서</h3>
+            <ol class="steps">
+              <li><span class="num">01</span><div><b>카카오톡 채널 1:1 채팅</b><span class="d">아래 채널 주소로 들어가 1:1 채팅을 엽니다. 구매와 문의를 모두 이 채팅에서 받습니다.</span></div></li>
+              <li><span class="num">02</span><div><b>입금 안내 받기</b><span class="d">채널에서 안내하는 방법으로 입금합니다. 1:1 채팅이라 다른 사람에게 내역이 보이지 않습니다.</span></div></li>
+              <li><span class="num">03</span><div><b>PDF 파일 받기</b><span class="d">입금 확인 후 《토익 LC/RC 3초컷 실전 바이블》 PDF를 받습니다. 스마트폰·태블릿·PC에서 바로 열람할 수 있습니다.</span></div></li>
+            </ol>
+            <div class="kakao-url">
+              <span class="k">KAKAO CHANNEL 1:1</span>
+              <a class="u" href="https://pf.kakao.com/_FxgJDX/chat" target="_blank" rel="noopener">https://pf.kakao.com/_FxgJDX/chat</a>
+            </div>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>어떤 기기에서 볼 수 있나요?</summary>
+              <p>PDF 파일이라 스마트폰, 태블릿, PC 등 PDF를 열 수 있는 기기라면 어디서든 볼 수 있습니다. 별도 앱 설치는 필요하지 않습니다.</p>
+            </details>
+            <details>
+              <summary>출력해서 공부해도 되나요?</summary>
+              <p>네. 개인 학습용으로 출력해 사용하실 수 있습니다. 재판매·배포·공유는 금지합니다.</p>
+            </details>
+            <details>
+              <summary>결제 전 궁금한 점이 있어요.</summary>
+              <p>카카오톡 채널 1:1 채팅(<a href="https://pf.kakao.com/_FxgJDX/chat" target="_blank" rel="noopener" style="color:var(--gold-deep);font-weight:800">pf.kakao.com/_FxgJDX/chat</a>)으로 문의해 주세요. 구매·입금·파일 전달까지 모두 채널에서 안내합니다.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CROSS LINKS -->
+  <section class="sec" aria-labelledby="more-title">
+    <div class="wrap">
+      <span class="eyebrow">3-SECOND CUT TOOLS</span>
+      <h2 class="sec-title" id="more-title">책과 함께 쓰면 좋은 무료 3초컷 도구</h2>
+      <p class="sec-lead">@toeic.real.pick 전용 페이지에서 이어서 연습해 보세요. 두 도구 모두 무료로 체험할 수 있습니다.</p>
+      <div class="cross-grid">
+        <a class="cross darkly" href="/quiz?source=real">
+          <span class="k">FREE · 3문항 체험</span>
+          <h3>3초컷 함정 모의고사</h3>
+          <p>짝 단어 함정 + Part 5 함정 3문항을 풀고 바로 해설을 확인합니다. 책의 공식을 문제로 복습해 보세요.</p>
+          <span class="go">모의고사 풀러 가기 →</span>
+        </a>
+        <a class="cross" href="/?source=real">
+          <span class="k">2주 스터디 · 1기 모집</span>
+          <h3>2주 토익 RC 3초컷 함정 챌린지</h3>
+          <p>매일 10문항(워밍업 3 + 드릴 7)과 빨간펜 해설, 주말 누적 모의고사로 2주 동안 꾸준히 푸는 스터디입니다.</p>
+          <span class="go">스터디 안내 보기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-in">
+    <div class="foot-brand">@TOEIC.REAL.PICK</div>
+    <nav class="foot-links" aria-label="하단 링크">
+      <a href="/quiz?source=real">3초컷 모의고사</a>
+      <a href="/?source=real">2주 스터디</a>
+      <a href="https://pf.kakao.com/_FxgJDX/chat" target="_blank" rel="noopener">카톡 채널 1:1 문의</a>
+    </nav>
+    <p class="foot-note">이 페이지의 예시 인물·회사·금액은 모두 가상(홍길동)이며 실제 인물·기업과 무관합니다. 《토익 LC/RC 3초컷 실전 바이블》의 저작권은 @toeic.real.pick에 있습니다.</p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="샘플 페이지 크게 보기" aria-hidden="true">
+  <button type="button" class="lb-close" aria-label="닫기">×</button>
+  <img src="" alt="">
+  <div class="lb-cap"></div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var lb = document.getElementById("lightbox");
+  var lbImg = lb.querySelector("img");
+  var lbCap = lb.querySelector(".lb-cap");
+  var lbClose = lb.querySelector(".lb-close");
+  var lastTrigger = null;
+
+  function openLightbox(btn) {
+    lastTrigger = btn;
+    lbImg.src = btn.getAttribute("data-src");
+    lbImg.alt = btn.getAttribute("data-cap") || "샘플 페이지";
+    lbCap.textContent = btn.getAttribute("data-cap") || "";
+    lb.classList.add("open");
+    lb.setAttribute("aria-hidden", "false");
+    document.body.classList.add("lb-open");
+    lbClose.focus();
+  }
+  function closeLightbox() {
+    lb.classList.remove("open");
+    lb.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("lb-open");
+    lbImg.src = "";
+    if (lastTrigger) { lastTrigger.focus(); lastTrigger = null; }
+  }
+  var btns = document.querySelectorAll(".prev-btn");
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener("click", function () { openLightbox(this); });
+  }
+  lbClose.addEventListener("click", closeLightbox);
+  lb.addEventListener("click", function (e) { if (e.target === lb) closeLightbox(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && lb.classList.contains("open")) closeLightbox();
+  });
+})();
+</script>
+</body>
+</html>
