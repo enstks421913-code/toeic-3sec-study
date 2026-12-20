@@ -132,7 +132,12 @@ ALLOWED_MIME = {
 # Seed content (also written to data/store.json so it ships pre-populated)
 # ---------------------------------------------------------------------------
 
-SEED_UPDATED_AT = "2026-12-20T08:45:00+09:00"
+# 1기 카카오톡 오픈채팅방 (출석 인증 · 분위기방). 입금 안내는 별도로
+# 카카오톡 채널 1:1 채팅(https://pf.kakao.com/_FxgJDX/chat)에서만 진행합니다.
+OPEN_CHAT_URL = "https://open.kakao.com/o/sB0KSe2i"
+OPEN_CHAT_LABEL = "1기 오픈채팅방 (출석 인증 · 분위기방)"
+
+SEED_UPDATED_AT = "2026-12-20T10:45:00+09:00"
 
 
 def _day1_note() -> str:
@@ -293,6 +298,8 @@ SEED = {
         "total_questions": 160,
         "open_days_label": "Day 1–3 무료 맛보기 공개 중",
         "enrollment_label": "1기 얼리버드 모집 중 · 스터디 단독 19,900원 / 69쪽 함정 노트 포함 24,900원 · 입금 안내는 카카오톡 채널 1:1 채팅으로",
+        "open_chat_url": OPEN_CHAT_URL,
+        "open_chat_label": OPEN_CHAT_LABEL,
         "handles": ["@voca.moigosa", "@toeic.voca.pick"],
     },
     "days": {

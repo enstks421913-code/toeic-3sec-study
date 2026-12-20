@@ -27,6 +27,7 @@
 - **합계** — 12일 × 10문항(120문항) + 모의고사 2일 × 20문항(40문항) = **160문항**. Day 1–3은 무료 맛보기로 공개, Day 4–14는 전 차수 콘텐츠가 미리 채워진 잠금 상태(운영 콘솔에서 순차 공개)
 - **1기 얼리버드 모집 중** — 스터디 단독 **19,900원** / 69쪽 함정 노트(PDF) 포함 패키지 **24,900원**
 - **입금 안내** — 계좌번호를 페이지에 노출하지 않고, 카카오톡 채널 1:1 채팅(`https://pf.kakao.com/_FxgJDX/chat`)으로만 안내합니다. 신청 완료 화면과 신청 섹션에 카톡 채널 1:1 버튼이 있습니다.
+- **1기 오픈채팅방 (출석 인증 · 분위기방)** — 카카오톡 오픈채팅방 [`https://open.kakao.com/o/sB0KSe2i`](https://open.kakao.com/o/sB0KSe2i)을 자료실 출석 현황 바, 신청 섹션, 신청 완료 화면, 운영 콘솔 사이드바의 **`💬 1기 오픈채팅방 (출석 인증 · 분위기방)`** 버튼(새 창 + `noopener`)으로 연결합니다. 한 줄 과제 제출 후 오픈채팅방에 `Day N 완료!` 한 줄을 남기면 출석 인증이 됩니다. `app.py`의 `OPEN_CHAT_URL`/`OPEN_CHAT_LABEL`이 `SEED["program"]`의 `open_chat_url`·`open_chat_label`로 들어가고(`data/store.json`·`GET /api/load`에도 노출), 기존 v2 store는 첫 읽기 때 `program` 자동 갱신으로 함께 채워집니다. 입금 안내는 기존처럼 카톡 채널 1:1에서만 받습니다.
 
 ## 실행 (standalone)
 
@@ -119,7 +120,7 @@ v2 store 중 Day 4–14가 빈 예고 스텁(문항 0개)인 기존 데이터(�
 |---|---|
 | `GET /quiz`, `GET /quiz.html` | 3초컷 함정 모의고사 페이지 (`quiz.html`). `?source=pick`·`?source=moigosa` 테마 전환은 클라이언트 JS에서 처리 |
 | `GET /healthz` | 헬스체크. 인증 없이 `200 OK` `{"ok": true, "status": "ok"}` (store를 읽지 않음) |
-| `GET /api/load` | 학생 페이지 초기 데이터 (공개 Day 1–14 자료만, 신청자·과제 제출 제외). 미니앱 호스팅의 `window.initialData`와 호환 |
+| `GET /api/load` | 학생 페이지 초기 데이터 (공개 Day 1–14 자료만, 신청자·과제 제출 제외). `program`에 `open_chat_url`(`https://open.kakao.com/o/sB0KSe2i`)·`open_chat_label`(`1기 오픈채팅방 (출석 인증 · 분위기방)`) 포함. 미니앱 호스팅의 `window.initialData`와 호환 |
 | `GET /api/days`, `GET /api/days/<n>` | Day 1–14 자료 목록/단건 (잠긴 Day는 문항·짝꿍 노트·과제 질문 숨김) |
 | `GET /api/days/<n>/attachment` | 해당 Day 짝꿍 노트(.md) 또는 첨부 파일 다운로드 (잠긴 Day는 403) |
 | `POST /api/days/<n>/assignment` | 데일리 한 줄 과제 제출 `{name_or_id?, text}` · 공개 Day만 가능(잠긴 Day 403) · 같은 이름/ID 재제출은 수정(200), 신규는 201 |
@@ -189,4 +190,4 @@ cd projects/toeic-study
 python3 test_api.py
 ```
 
-정적 검사(개인정보 마커 0건, 외부 네트워크 호출 0건, `alert/confirm/prompt` 미사용, `홍길동` 플레이스홀더, 계정별 테마 토큰·전환·기본 `pick`·골드 배지/원형 번호 정적 검사, 1:1 문의 폼/콘솔 정적 검사), `/quiz`(3초컷 함정 모의고사) 정적·quickjs 동작 검사(`?source=pick`/`moigosa` 테마 전환·CTA `/?source=...`), API 동작, v1→v2 마이그레이션, 기존 v2 store의 Day 4–14 자동 보완 머지(관리자 편집·삭제 Day 보존 포함), Day 1–14 전 차수 완결성 검사(160문항 = 평일 12일×10 + 모의고사 2일×20, 문항별 해설·정답 알파벳 일치, 14개 짝꿍 노트 5쌍·중복 없음, 플레이스홀더 0건), 1:1 문의 API·권한·비공개 검사, 인라인 JS 테마·문의 폼 동작 검사(quickjs로 URL 쿼리·칩 전환·localStorage·새로고침 복원·문의 제출 시나리오 실행), 실제 서버 기동 스모크 테스트, 프로덕션 배포 패키지 검사(`requirements.txt`/`Procfile`/`render.yaml` 내용·YAML 파싱, `GET /healthz`, 모든 관리자 엔드포인트의 PIN 검증·역할 헤더 우회 불가, 공개 호스팅에서 `ADMIN_PIN` 미설정 시 503 fail-closed와 미니앱 기본 호환 유지, `STORE_PATH` 마운트 디렉터리·명시적 `.json` 파일 경로, `ADMIN_PIN`+`STORE_PATH` 라이브 서버 스모크), `DATABASE_URL` PostgreSQL KV 백엔드 검사(인메모리 가짜 커넥션으로 어댑터 SQL·직렬화 왕복·첫 시드 적재·신청/과제/문의 영속·재시작 복원·트랜잭션 롤백·DB 저장소 v1→v2 마이그레이션 및 Day 4–14 자동 머지·손상 루트 복구·`DATABASE_URL` 미설정 시 `store.json` 폴백까지 검증)까지 포함합니다(총 530개 체크). 타이포그래피 검사(자체 호스팅 Pretendard 링크·폰트 스택, 세리프/모노 참조 제거, 제목 800~900/-0.03em, `GET /fonts/...` 200·경로 이탈 차단)도 포함됩니다.
+정적 검사(개인정보 마커 0건, 외부 네트워크 호출 0건, `alert/confirm/prompt` 미사용, `홍길동` 플레이스홀더, 계정별 테마 토큰·전환·기본 `pick`·골드 배지/원형 번호 정적 검사, 1:1 문의 폼/콘솔 정적 검사), `/quiz`(3초컷 함정 모의고사) 정적·quickjs 동작 검사(`?source=pick`/`moigosa` 테마 전환·CTA `/?source=...`), API 동작, v1→v2 마이그레이션, 기존 v2 store의 Day 4–14 자동 보완 머지(관리자 편집·삭제 Day 보존 포함), Day 1–14 전 차수 완결성 검사(160문항 = 평일 12일×10 + 모의고사 2일×20, 문항별 해설·정답 알파벳 일치, 14개 짝꿍 노트 5쌍·중복 없음, 플레이스홀더 0건), 1:1 문의 API·권한·비공개 검사, 인라인 JS 테마·문의 폼 동작 검사(quickjs로 URL 쿼리·칩 전환·localStorage·새로고침 복원·문의 제출 시나리오 실행), 실제 서버 기동 스모크 테스트, 프로덕션 배포 패키지 검사(`requirements.txt`/`Procfile`/`render.yaml` 내용·YAML 파싱, `GET /healthz`, 모든 관리자 엔드포인트의 PIN 검증·역할 헤더 우회 불가, 공개 호스팅에서 `ADMIN_PIN` 미설정 시 503 fail-closed와 미니앱 기본 호환 유지, `STORE_PATH` 마운트 디렉터리·명시적 `.json` 파일 경로, `ADMIN_PIN`+`STORE_PATH` 라이브 서버 스모크), `DATABASE_URL` PostgreSQL KV 백엔드 검사(인메모리 가짜 커넥션으로 어댑터 SQL·직렬화 왕복·첫 시드 적재·신청/과제/문의 영속·재시작 복원·트랜잭션 롤백·DB 저장소 v1→v2 마이그레이션 및 Day 4–14 자동 머지·손상 루트 복구·`DATABASE_URL` 미설정 시 `store.json` 폴백까지 검증)까지 포함합니다(총 541개 체크). 타이포그래피 검사(자체 호스팅 Pretendard 링크·폰트 스택, 세리프/모노 참조 제거, 제목 800~900/-0.03em, `GET /fonts/...` 200·경로 이탈 차단), 카카오톡 오픈채팅방 링크 검사(자료실 출석 바·신청 섹션·신청 완료 화면·운영 콘솔 사이드바 버튼, `SEED`/`data/store.json`/`/api/load`의 `open_chat_url`·`open_chat_label`, 기존 v2 store의 `program` 자동 갱신, 카톡 채널 1:1 입금 안내 유지)도 포함됩니다.

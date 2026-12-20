@@ -521,6 +521,32 @@ def main():
           idx.count('href="https://pf.kakao.com/_FxgJDX/chat" target="_blank" rel="noopener"') >= 3
           and "💬 카톡 채널 1:1로 입금 안내받기" in idx
           and "https://pf.kakao.com/_FxgJDX/chat" in idx)
+    # ---- Kakao open-chat room: 1기 오픈채팅방 (출석 인증 · 분위기방) --------
+    print("[0e] Kakao open-chat room link: 1기 오픈채팅방 (출석 인증 · 분위기방)")
+    open_chat_url = "https://open.kakao.com/o/sB0KSe2i"
+    open_chat_label = "1기 오픈채팅방 (출석 인증 · 분위기방)"
+    open_chat_a = f'href="{open_chat_url}" target="_blank" rel="noopener"'
+    check("index: open-chat link buttons in attend bar + apply section + apply done (new tab + noopener)",
+          idx.count(open_chat_a) >= 3 and open_chat_label in idx and open_chat_url in idx,
+          str(idx.count(open_chat_a)))
+    check("index: open-chat guidance in study attend bar (Day N 완료! 출석 인증)",
+          'class="attend-chat"' in idx and 'class="btn ghost sm attend-chat-btn"' in idx
+          and "Day N 완료!" in idx and "출석 인증" in idx)
+    check("index: apply section has a separate open-chat guide block (not mixed with deposit guidance)",
+          'class="pay-guide open-chat-guide"' in idx
+          and '<a class="btn ghost block" href="https://pf.kakao.com/_FxgJDX/chat" target="_blank" rel="noopener">💬 카톡 채널 1:1로 입금 안내받기</a>' in idx)
+    check("index: apply-done screen adds open-chat button after Kakao channel deposit button",
+          "'<a class=\"btn ghost block\" href=\"https://pf.kakao.com/_FxgJDX/chat\" target=\"_blank\" rel=\"noopener\">💬 카톡 채널 1:1로 입금 안내받기</a>' +" in idx
+          and "'<p class=\"done-chat-note\">" in idx
+          and f"'<a class=\"btn ghost block\" {open_chat_a}>💬 {open_chat_label}</a>' +" in idx)
+    check("index: open-chat link does not replace or alter Kakao channel deposit guidance / no bank account",
+          idx.count('pf.kakao.com/_FxgJDX/chat') >= 3
+          and not re.search(r"예금주|계좌\s*번호|입금\s*계좌|송금|이체|\b\d{2,3}-\d{2,6}-\d{2,7}\b", idx))
+    check("admin: sidebar open-chat room shortcut link (new tab + noopener)",
+          open_chat_a in adm and open_chat_label in adm)
+    check("app.py: SEED program exposes OPEN_CHAT_URL / OPEN_CHAT_LABEL",
+          'OPEN_CHAT_URL = "https://open.kakao.com/o/sB0KSe2i"' in texts.get("app.py", "")
+          and 'OPEN_CHAT_LABEL = "1기 오픈채팅방 (출석 인증 · 분위기방)"' in texts.get("app.py", ""))
 
     # ---- 1:1 inquiry static checks ----------------------------------------
     print("[0a] 1:1 inquiry: static checks (student form + admin tab)")
@@ -754,6 +780,10 @@ def main():
     check("GET /api/load -> 200", r.status_code == 200)
     check("load returns 14 days", len(data.get("days", [])) == 14, str(len(data.get("days", []))))
     check("load.open_days == [1,2,3]", data.get("open_days") == [1, 2, 3], str(data.get("open_days")))
+    check("load.program exposes open_chat_url + open_chat_label",
+          data.get("program", {}).get("open_chat_url") == "https://open.kakao.com/o/sB0KSe2i"
+          and data.get("program", {}).get("open_chat_label") == "1기 오픈채팅방 (출석 인증 · 분위기방)",
+          str(data.get("program", {}).get("open_chat_url")))
     check("load keys only program/days/open_days", sorted(data.keys()) == ["days", "open_days", "program"], str(sorted(data.keys())))
     check("load never exposes applicants/assignments", "applicants" not in json.dumps(data) and "assignments" not in json.dumps(data))
     for n in (1, 2, 3):
@@ -1401,6 +1431,12 @@ var clearTimeout = function () {};
     check("shipped store day 7/14 mock titles", shipped["days"]["7"]["title"] == "1주차 누적 모의고사 (20문항)" and shipped["days"]["14"]["title"] == "파이널 누적 모의고사 (20문항)")
     check("shipped store has 14 days, 0 applicants, 0 assignments", len(shipped["days"]) == 14 and shipped.get("applicants") == [] and shipped.get("assignments") == {})
     check("shipped store keeps version 2 and has inquiries: []", shipped.get("version") == 2 and shipped.get("inquiries") == [])
+    check("shipped store program.open_chat_url + label = 1기 오픈채팅방 (출석 인증 · 분위기방)",
+          shipped.get("program", {}).get("open_chat_url") == "https://open.kakao.com/o/sB0KSe2i"
+          and shipped.get("program", {}).get("open_chat_label") == "1기 오픈채팅방 (출석 인증 · 분위기방)",
+          str(shipped.get("program", {}).get("open_chat_url")))
+    check("shipped store program matches SEED program (incl. open_chat_url)",
+          shipped.get("program") == m.SEED["program"])
 
     # ---- Day 1–14 full curriculum completeness (160 questions) -------------
     print("[8b] Day 1–14 curriculum completeness (160 questions / 14 notes / prompts)")
@@ -1619,6 +1655,9 @@ var clearTimeout = function () {};
         lr = c4.get("/api/load").get_json()
         check("merge: open_days stays [1,2,3] + admin's open Day 5 (merged Day 4–14 stay locked)", lr.get("open_days") == [1, 2, 3, 5], str(lr.get("open_days")))
         check("merge: program refreshed to 160 questions", lr["program"].get("total_questions") == 160 and lr["program"].get("open_days_label") == shipped["program"].get("open_days_label"), str(lr["program"].get("total_questions")))
+        check("merge: existing store gains program.open_chat_url (1기 오픈채팅방)",
+              lr["program"].get("open_chat_url") == "https://open.kakao.com/o/sB0KSe2i"
+              and lr["program"].get("open_chat_label") == "1기 오픈채팅방 (출석 인증 · 분위기방)", str(lr["program"].get("open_chat_url")))
         adm = {d["day"]: d for d in c4.get("/api/admin/days").get_json()["days"]}
         check("merge: Day 4–14 placeholder stubs backfilled (10 weekday / 20 mock, incl. missing Day 8)",
               all(adm[d]["question_count"] == (20 if d in (7, 14) else 10) for d in (4, 7, 8, 9, 10, 11, 12, 13, 14)),
