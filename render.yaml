@@ -1,0 +1,36 @@
+# Render Blueprint — 2주 토익 RC 3초컷 함정 챌린지 (toeic-study)
+#
+# 사용법: Render 대시보드 > New > Blueprint > 이 저장소 선택.
+# 저장소 루트가 곧 서비스 루트(projects/toeic-study 폴더 내용)이므로 rootDir 는 지정하지 않습니다.
+# Blueprint 생성(승인) 화면에서 ADMIN_PIN 값을 입력하세요. (값은 이 파일에 저장하지 않습니다: sync: false)
+#
+# 주의: Render 무료(Free) 웹 서비스는 파일 시스템이 임시(ephemeral)입니다.
+#   재배포·재시작 또는 15분 유휴 스핀다운 때마다 store.json 변경분(신청자·문의·과제)이 사라집니다.
+#   서버비 0원으로 데이터를 영구 보존하려면 아래 DATABASE_URL 에 Supabase 또는 Neon 의
+#   무료 PostgreSQL 연결 문자열을 입력하세요. (테이블 toeic_study_store 는 첫 요청 때 자동 생성)
+#   외부 DB 를 쓰지 않고 유료 인스턴스 + Persistent Disk 를 붙이려면
+#   STORE_PATH 에 마운트 경로(예: /var/data)를 지정하세요. (아래 주석 참고)
+
+services:
+  - type: web
+    name: toeic-rc-study
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 1 --threads 4 app:app
+    healthCheckPath: /api/load   # 경량 프로브 GET /healthz 도 200 OK 를 반환합니다.
+    envVars:
+      - key: ADMIN_PIN
+        sync: false              # Render 승인 화면/대시보드에서 직접 입력 (필수)
+      - key: REQUIRE_ADMIN_PIN
+        value: "1"               # ADMIN_PIN 미설정 시 관리자 API를 503으로 차단 (fail-closed)
+      - key: DATABASE_URL
+        sync: false              # (선택) Supabase / Neon 무료 PostgreSQL 연결 문자열 — 입력하면 Render Free 에서도 데이터 영구 보존
+      # --- 유료 Persistent Disk 를 붙인 경우에만 아래 두 곳의 주석을 해제하세요 ---
+      # - key: STORE_PATH
+      #   value: /var/data
+    # disk:
+    #   name: toeic-data
+    #   mountPath: /var/data
+    #   sizeGB: 1

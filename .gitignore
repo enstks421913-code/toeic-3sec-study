@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+data/store.lock
+data/store.*.tmp
+data/store.json.corrupt.*

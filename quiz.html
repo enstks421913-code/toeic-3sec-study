@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#FAF2E1" />
+  <title>토익 RC 3초컷 함정 모의고사</title>
+  <style>
+    /* ==========================================================================
+       Account themes (source channel → page tone), matching projects/toeic-study
+         - @toeic.voca.pick (default · pick): cream #FAF2E1 → sky #E8F1F9 pastel
+           gradient + soft white cards #FFFFFF + warm gold/bronze #B07A3A point +
+           deep navy #1A2332 ink + round gold 1~4 option numbers
+         - @voca.moigosa (moigosa): exam-paper cream #F4EFE0 + #FAF6EB cards +
+           ink #1F1E1C straight exam boxes + red-pen #B91C1C + A~D option keys
+       ========================================================================== */
+    :root {
+      color-scheme: light dark;
+      /* default = @toeic.voca.pick (light) */
+      --bg: #FAF2E1;
+      --surface: #FFFFFF;
+      --surface-muted: #F6F1E7;
+      --opt-bg: #FFFFFF;
+      --ink: #1A2332;
+      --ink-sub: #465165;
+      --line: #E4E8EE;
+      --red: #B07A3A;
+      --red-strong: #96632A;
+      --accent-ink: #8A5C22;
+      --red-soft: #F7ECDB;
+      --green: #256F52;
+      --green-soft: #E7F3EE;
+      --on-red: #FFFFFF;
+      --on-green: #FFFFFF;
+      --hard-shadow: #1A2332;
+      --shadow: 0 18px 38px -28px rgba(26, 35, 50, .34), 0 5px 14px -10px rgba(176, 122, 58, .28);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141C28;
+        --surface: #1F2A3B;
+        --surface-muted: #26344A;
+        --opt-bg: #1F2A3B;
+        --ink: #F3EEE2;
+        --ink-sub: #C4C9D2;
+        --line: #33445C;
+        --red: #D2A464;
+        --red-strong: #C2904F;
+        --accent-ink: #E0B87C;
+        --red-soft: #33291C;
+        --green: #4ADE80;
+        --green-soft: #11281D;
+        --on-red: #1A2332;
+        --on-green: #06281A;
+        --hard-shadow: #3E4A5C;
+        --shadow: 0 20px 44px -30px rgba(0, 0, 0, .7);
+      }
+    }
+
+    /* ---------- @voca.moigosa : exam paper (light) ---------- */
+    html[data-theme="moigosa"] {
+      --bg: #F4EFE0;
+      --surface: #FAF6EB;
+      --surface-muted: #EFE8D6;
+      --opt-bg: #FFFFFF;
+      --ink: #1F1E1C;
+      --ink-sub: #4A4640;
+      --line: #DCD4BF;
+      --red: #B91C1C;
+      --red-strong: #B91C1C;
+      --accent-ink: #B91C1C;
+      --red-soft: #FBEAE7;
+      --green: #0E7A4B;
+      --green-soft: #E9F5EE;
+      --on-red: #FFFFFF;
+      --on-green: #FFFFFF;
+      --hard-shadow: #1F1E1C;
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html[data-theme="moigosa"] {
+        --bg: #15130F;
+        --surface: #201D18;
+        --surface-muted: #2A251E;
+        --opt-bg: #201D18;
+        --ink: #F4EFE0;
+        --ink-sub: #C2B9A6;
+        --line: #37312A;
+        --red: #F87171;
+        --red-strong: #F87171;
+        --accent-ink: #F87171;
+        --red-soft: #33130F;
+        --green: #4ADE80;
+        --green-soft: #11281D;
+        --on-red: #1A0A08;
+        --on-green: #06281A;
+        --hard-shadow: #3E382F;
+        --shadow: 0 20px 44px -30px rgba(0, 0, 0, .8);
+      }
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    /* ---------- background cross-fade layers ---------- */
+    html { background-color: var(--bg); }
+    .bg-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      transition: opacity .38s ease;
+    }
+    .bg-pick {
+      background-color: #FAF2E1;
+      background-image: linear-gradient(168deg, #FAF2E1 0%, #F8F2E8 40%, #E8F1F9 100%);
+      opacity: 1;
+    }
+    .bg-moigosa {
+      background-color: #F4EFE0;
+      opacity: 0;
+    }
+    html[data-theme="moigosa"] .bg-moigosa { opacity: 1; }
+    @media (prefers-color-scheme: dark) {
+      .bg-pick {
+        background-color: #141C28;
+        background-image: linear-gradient(168deg, #1B2536 0%, #172231 42%, #101A27 100%);
+      }
+      .bg-moigosa { background-color: #15130F; }
+    }
+
+    body {
+      margin: 0;
+      background: transparent;
+      color: var(--ink);
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+      padding: 20px 18px calc(36px + env(safe-area-inset-bottom));
+    }
+
+    .wrap {
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1.5px solid var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .brand {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .deadline-pill {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--red);
+      background: var(--red-soft);
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid color-mix(in srgb, var(--red) 30%, transparent);
+      white-space: nowrap;
+    }
+
+    /* ---------- account style switcher ---------- */
+    .theme-bar {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      margin: 0 0 16px;
+    }
+    .theme-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-sub);
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+    .theme-chips {
+      display: inline-flex;
+      gap: 6px;
+    }
+    .theme-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-sub);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: border-color .15s ease, background-color .15s ease, color .15s ease, transform .1s ease, box-shadow .15s ease;
+    }
+    .theme-chip:hover { border-color: var(--ink-sub); }
+    .theme-chip[aria-pressed="true"] {
+      border-color: var(--red);
+      background: var(--red-soft);
+      color: var(--ink);
+      font-weight: 800;
+    }
+    .theme-chip[aria-pressed="true"]::before {
+      content: "✓";
+      color: var(--accent-ink);
+      margin-right: 4px;
+      font-weight: 800;
+    }
+    .theme-chip:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 3px var(--surface-muted);
+      border-color: var(--ink);
+    }
+    .theme-chip:active { transform: translateY(1px); }
+
+    .hero-title {
+      font-family: 'Hahmlet', serif;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-sub {
+      font-size: 14px;
+      color: var(--ink-sub);
+      margin: 0 0 22px;
+    }
+
+    .progress-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .prog-seg {
+      flex: 1;
+      height: 5px;
+      border-radius: 999px;
+      background: var(--line);
+      transition: background 0.25s ease;
+    }
+
+    .prog-seg.done-ok { background: var(--green); }
+    .prog-seg.done-bad { background: var(--red); }
+    .prog-seg.active { background: var(--ink); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--ink-sub);
+      margin-bottom: 12px;
+    }
+
+    .q-tag {
+      color: var(--red);
+      font-weight: 700;
+    }
+
+    .q-stem {
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.6;
+      margin: 0 0 18px;
+      letter-spacing: -0.01em;
+    }
+
+    .blank {
+      display: inline-block;
+      min-width: 78px;
+      border-bottom: 2px solid var(--ink);
+      text-align: center;
+      color: var(--red);
+      font-weight: 700;
+      padding: 0 4px;
+    }
+
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .opt-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      min-height: 50px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--line);
+      background: var(--opt-bg);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 500;
+      text-align: left;
+      cursor: pointer;
+      transition: transform 0.08s ease, border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .opt-btn:active { transform: scale(0.99); }
+    .opt-btn:disabled { cursor: default; }
+
+    .opt-key {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background: var(--surface-muted);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .opt-key .opt-no { display: none; }
+
+    .opt-btn.correct {
+      border-color: var(--green);
+      background: var(--green-soft);
+      color: var(--green);
+      font-weight: 700;
+    }
+    .opt-btn.correct .opt-key {
+      background: var(--green);
+      border-color: var(--green);
+      color: var(--on-green);
+    }
+
+    .opt-btn.wrong {
+      border-color: var(--red);
+      background: var(--red-soft);
+      color: var(--red);
+      text-decoration: line-through;
+    }
+    .opt-btn.wrong .opt-key {
+      background: var(--red);
+      border-color: var(--red);
+      color: var(--on-red);
+    }
+
+    .explain-box {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 12px;
+      background: var(--surface-muted);
+      border-left: 3.5px solid var(--red);
+      font-size: 14px;
+      line-height: 1.6;
+      display: none;
+    }
+
+    .explain-box.show { display: block; }
+
+    .explain-title {
+      font-weight: 700;
+      color: var(--red);
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+
+    .next-btn, .cta-btn {
+      width: 100%;
+      min-height: 52px;
+      border-radius: 12px;
+      border: none;
+      background: var(--ink);
+      color: var(--bg);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      margin-top: 14px;
+      transition: transform 0.08s ease, box-shadow 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+    .next-btn:active, .cta-btn:active { transform: translateY(1px); }
+    .next-btn:focus-visible, .cta-btn:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 3px var(--surface-muted), 0 0 0 5px var(--ink);
+    }
+
+    .cta-btn.primary {
+      background: var(--red);
+      color: var(--on-red);
+    }
+
+    .score-hero {
+      text-align: center;
+      padding: 10px 0 18px;
+      border-bottom: 1px dashed var(--line);
+      margin-bottom: 18px;
+    }
+
+    .score-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 46px;
+      font-weight: 800;
+      color: var(--red);
+      line-height: 1.1;
+    }
+
+    .score-grade {
+      font-size: 16px;
+      font-weight: 700;
+      margin-top: 6px;
+    }
+
+    .offer-box {
+      background: var(--surface-muted);
+      border-radius: 14px;
+      padding: 18px;
+      margin-top: 14px;
+    }
+
+    /* ---------- study application CTA (same-domain / with ?source=) ---------- */
+    .study-offer {
+      background: var(--red-soft);
+      border: 1.5px solid var(--red);
+      border-radius: 14px;
+      padding: 16px 16px 14px;
+      margin-top: 14px;
+    }
+    .study-offer-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--on-red);
+      background: var(--red);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+    .study-offer-title {
+      font-size: 16px;
+      font-weight: 800;
+      margin: 0 0 8px;
+    }
+    .study-offer .offer-list { margin: 0; }
+    .study-offer-link {
+      display: block;
+      text-align: center;
+      margin-top: 12px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .study-offer-link:hover { border-color: var(--red); color: var(--red-strong); }
+    .study-offer-note { margin: 8px 0 0; font-size: 12px; color: var(--ink-sub); text-align: center; line-height: 1.5; }
+    html[data-theme="moigosa"] .study-offer { border-radius: 6px; }
+    html[data-theme="moigosa"] .study-offer-link { border-radius: 5px; }
+    html[data-theme="pick"] .study-offer {
+      border: 1px solid #D8B17A;
+      border-radius: 16px;
+      background: #FBF7EE;
+    }
+    html[data-theme="pick"] .study-offer-badge {
+      background: #8A5C22;
+      color: #FFFFFF;
+    }
+
+    .cta-btn.secondary {
+      background: transparent;
+      color: var(--ink);
+      border: 1.5px solid var(--ink);
+    }
+    html[data-theme="pick"] .cta-btn.secondary {
+      background: #FFFFFF;
+      color: #1A2332;
+      border: 1.5px solid #C99B5E;
+      box-shadow: none;
+    }
+
+    .offer-head {
+      font-size: 16px;
+      font-weight: 800;
+      margin: 0 0 8px;
+    }
+
+    .offer-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: var(--ink-sub);
+    }
+
+    .offer-list li { margin-bottom: 4px; }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .price-now {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--red);
+    }
+
+    .price-old {
+      font-size: 14px;
+      color: var(--ink-sub);
+      text-decoration: line-through;
+    }
+
+    .reset-link {
+      display: block;
+      text-align: center;
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--ink-sub);
+      background: none;
+      border: none;
+      width: 100%;
+      cursor: pointer;
+      padding: 8px;
+    }
+    .reset-link:hover { color: var(--ink); }
+
+    /* ---------- @voca.moigosa : straight exam-paper boxes + red pen ---------- */
+    html[data-theme="moigosa"] .card {
+      border: 1.5px solid var(--ink);
+      border-radius: 6px;
+      background: var(--surface);
+      box-shadow: none;
+    }
+    html[data-theme="moigosa"] .theme-chip[aria-pressed="true"] {
+      border-color: var(--red);
+      background: var(--red-soft);
+    }
+    html[data-theme="moigosa"] .opt-btn {
+      border-radius: 8px;
+      background: var(--opt-bg);
+    }
+    html[data-theme="moigosa"] .opt-btn:not(:disabled):hover { border-color: var(--ink); }
+    html[data-theme="moigosa"] .opt-key {
+      border: 1.5px solid var(--ink);
+      border-radius: 5px;
+      background: transparent;
+      font-weight: 800;
+    }
+    html[data-theme="moigosa"] .opt-btn.correct .opt-key {
+      background: var(--green);
+      border-color: var(--green);
+      color: var(--on-green);
+    }
+    html[data-theme="moigosa"] .opt-btn.wrong .opt-key {
+      background: var(--red);
+      border-color: var(--red);
+      color: var(--on-red);
+    }
+    html[data-theme="moigosa"] .explain-box {
+      border-radius: 4px;
+      background: var(--surface-muted);
+      border-left: 3.5px solid var(--red);
+    }
+    html[data-theme="moigosa"] .next-btn,
+    html[data-theme="moigosa"] .cta-btn { border-radius: 6px; }
+    html[data-theme="moigosa"] .cta-btn.primary {
+      background: var(--red);
+      color: var(--on-red);
+    }
+    html[data-theme="moigosa"] .offer-box {
+      border: 1.5px solid var(--ink);
+      border-radius: 6px;
+      background: var(--surface-muted);
+    }
+
+    /* ---------- @toeic.voca.pick : soft white cards, gold point, navy ink (light) ---------- */
+    html[data-theme="pick"] .topbar { border-bottom-color: #E2D6BF; }
+    html[data-theme="pick"] .theme-chip {
+      background: #FCF8F0;
+      border-color: #E4D8C2;
+    }
+    html[data-theme="pick"] .theme-chip:hover { border-color: #B5A283; }
+    html[data-theme="pick"] .theme-chip[aria-pressed="true"] {
+      border-color: #B07A3A;
+      background: #F7ECDB;
+      box-shadow: 0 4px 10px -7px rgba(176, 122, 58, .55);
+    }
+    html[data-theme="pick"] .deadline-pill {
+      background: #FFFBF3;
+      border-color: #D8B17A;
+      color: #7C5422;
+      box-shadow: 0 4px 10px -7px rgba(176, 122, 58, .55);
+    }
+    html[data-theme="pick"] .card {
+      border: 1px solid rgba(214, 196, 164, .72);
+      border-radius: 20px;
+      background: #FFFFFF;
+      box-shadow: var(--shadow);
+    }
+    html[data-theme="pick"] .q-tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 24px;
+      padding: 2px 10px;
+      border: 1px solid #D8B17A;
+      border-radius: 999px;
+      background: #FFFBF3;
+      color: #7C5422;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: -0.005em;
+      box-shadow: 0 4px 10px -7px rgba(176, 122, 58, .55);
+    }
+    html[data-theme="pick"] .blank {
+      border-bottom-color: #B07A3A;
+      color: #8A5C22;
+      border-radius: 4px 4px 0 0;
+      background: linear-gradient(180deg, transparent 62%, rgba(250, 242, 225, .72) 62%);
+    }
+    html[data-theme="pick"] .opt-btn {
+      border: 1px solid #E6DFD3;
+      border-radius: 16px;
+      background: #FFFFFF;
+      padding: 10px 14px;
+      box-shadow: 0 8px 18px -15px rgba(26, 35, 50, .34), 0 2px 6px -5px rgba(176, 122, 58, .25);
+    }
+    html[data-theme="pick"] .opt-btn:not(:disabled):hover {
+      border-color: #D3AE78;
+      box-shadow: 0 10px 20px -14px rgba(176, 122, 58, .5);
+    }
+    html[data-theme="pick"] .opt-key {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid #C99B5E;
+      background: #FFFDF8;
+      color: #8A5C22;
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      box-shadow: 0 5px 10px -7px rgba(176, 122, 58, .55), inset 0 0 0 2px rgba(255, 255, 255, .9);
+    }
+    html[data-theme="pick"] .opt-key .opt-no { display: inline; }
+    html[data-theme="pick"] .opt-key .opt-letter { display: none; }
+    html[data-theme="pick"] .opt-btn.correct { border-color: var(--green); background: var(--green-soft); }
+    html[data-theme="pick"] .opt-btn.correct .opt-key {
+      background: var(--green);
+      border-color: var(--green);
+      color: var(--on-green);
+      box-shadow: none;
+    }
+    html[data-theme="pick"] .opt-btn.wrong {
+      border-color: #C99B5E;
+      background: #F7ECDB;
+      color: #8A5C22;
+    }
+    html[data-theme="pick"] .opt-btn.wrong .opt-key {
+      background: var(--red-strong);
+      border-color: var(--red-strong);
+      color: var(--on-red);
+      box-shadow: none;
+    }
+    html[data-theme="pick"] .explain-box {
+      border-radius: 14px;
+      background: #FBF7EE;
+      border-left: 3.5px solid #C99B5E;
+    }
+    html[data-theme="pick"] .explain-title { color: #8A5C22; }
+    html[data-theme="pick"] .next-btn {
+      border-radius: 14px;
+      background: #1A2332;
+      color: #FAF2E1;
+      box-shadow: 0 12px 22px -14px rgba(26, 35, 50, .55);
+    }
+    html[data-theme="pick"] .cta-btn.primary {
+      border-radius: 14px;
+      background: #8A5C22;
+      color: #FFFFFF;
+      box-shadow: 0 12px 22px -14px rgba(176, 122, 58, .6);
+    }
+    html[data-theme="pick"] .score-hero { border-bottom-color: #E0D5C0; }
+    html[data-theme="pick"] .score-num { color: #8A5C22; }
+    html[data-theme="pick"] .offer-box {
+      border: 1px solid #E7E1D4;
+      border-radius: 16px;
+      background: #FBF7EE;
+    }
+    html[data-theme="pick"] .price-now { color: #8A5C22; }
+
+    /* ---------- @toeic.voca.pick (dark) ---------- */
+    @media (prefers-color-scheme: dark) {
+      html[data-theme="pick"] .topbar { border-bottom-color: #35445C; }
+      html[data-theme="pick"] .theme-chip {
+        background: #172231;
+        border-color: #33405A;
+      }
+      html[data-theme="pick"] .theme-chip:hover { border-color: #5E7394; }
+      html[data-theme="pick"] .theme-chip[aria-pressed="true"] {
+        border-color: #D2A464;
+        background: #33291C;
+        box-shadow: none;
+      }
+      html[data-theme="pick"] .deadline-pill {
+        background: #33291C;
+        border-color: #C2904F;
+        color: #E0B87C;
+        box-shadow: none;
+      }
+      html[data-theme="pick"] .card {
+        border-color: #33405A;
+        background: #1F2A3B;
+        box-shadow: 0 20px 44px -30px rgba(0, 0, 0, .7);
+      }
+      html[data-theme="pick"] .q-tag {
+        background: #33291C;
+        border-color: #C2904F;
+        color: #E0B87C;
+        box-shadow: none;
+      }
+      html[data-theme="pick"] .blank {
+        border-bottom-color: #D2A464;
+        color: #E0B87C;
+        background: linear-gradient(180deg, transparent 62%, rgba(210, 164, 100, .12) 62%);
+      }
+      html[data-theme="pick"] .opt-btn {
+        border-color: #33405A;
+        background: #1F2A3B;
+        box-shadow: 0 10px 22px -18px rgba(0, 0, 0, .8);
+      }
+      html[data-theme="pick"] .opt-btn:not(:disabled):hover {
+        border-color: #D2A464;
+        box-shadow: 0 10px 22px -16px rgba(210, 164, 100, .25);
+      }
+      html[data-theme="pick"] .opt-key {
+        background: #26344A;
+        border-color: #C2904F;
+        color: #E0B87C;
+        box-shadow: 0 5px 10px -7px rgba(0, 0, 0, .7), inset 0 0 0 2px rgba(255, 255, 255, .04);
+      }
+      html[data-theme="pick"] .opt-btn.correct { border-color: var(--green); background: var(--green-soft); }
+      html[data-theme="pick"] .opt-btn.correct .opt-key {
+        background: var(--green);
+        border-color: var(--green);
+        color: var(--on-green);
+        box-shadow: none;
+      }
+      html[data-theme="pick"] .opt-btn.wrong {
+        border-color: #C2904F;
+        background: var(--red-soft);
+        color: var(--accent-ink);
+      }
+      html[data-theme="pick"] .opt-btn.wrong .opt-key {
+        background: var(--red-strong);
+        border-color: var(--red-strong);
+        color: var(--on-red);
+        box-shadow: none;
+      }
+      html[data-theme="pick"] .explain-box {
+        background: #1B2536;
+        border-left-color: #C2904F;
+      }
+      html[data-theme="pick"] .explain-title { color: #E0B87C; }
+      html[data-theme="pick"] .next-btn {
+        background: #C2904F;
+        color: #141C28;
+        box-shadow: none;
+      }
+      html[data-theme="pick"] .cta-btn.primary {
+        background: #D9AE70;
+        color: #1A2332;
+        box-shadow: none;
+      }
+      html[data-theme="pick"] .score-hero { border-bottom-color: #3A4A63; }
+      html[data-theme="pick"] .score-num { color: #E0B87C; }
+      html[data-theme="pick"] .offer-box {
+        border-color: #33405A;
+        background: #1B2536;
+      }
+      html[data-theme="pick"] .price-now { color: #E0B87C; }
+    }
+
+    /* ---------- theme switch: soft color cross-fade (only while switching) ---------- */
+    html.theme-switching,
+    html.theme-switching *,
+    html.theme-switching *::before,
+    html.theme-switching *::after {
+      transition: background-color .38s ease, color .38s ease, border-color .38s ease, box-shadow .38s ease, outline-color .38s ease, opacity .38s ease !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+      html.theme-switching, html.theme-switching *, html.theme-switching *::before, html.theme-switching *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+  <script>
+    /* Account theme bootstrap — runs before first paint so the right account tone
+       is on the page at once (no flash). URL ?source= wins over localStorage. */
+    (function () {
+      "use strict";
+      var ALIASES = {
+        "toeic_voca_pick": "pick", "pick": "pick",
+        "@toeic.voca.pick": "pick", "toeic.voca.pick": "pick", "toeicvocapick": "pick",
+        "voca_moigosa": "moigosa", "moigosa": "moigosa",
+        "@voca.moigosa": "moigosa", "voca.moigosa": "moigosa", "vocamoigosa": "moigosa"
+      };
+      function norm(raw) {
+        if (raw == null) return "";
+        var s = String(raw).trim().toLowerCase();
+        if (!s) return "";
+        if (ALIASES[s]) return ALIASES[s];
+        var k = s.replace(/^@/, "").replace(/[\s._\-]+/g, "");
+        if (k === "pick" || k === "toeicvocapick") return "pick";
+        if (k === "moigosa" || k === "vocamoigosa") return "moigosa";
+        return "";
+      }
+      var theme = "";
+      try {
+        var q = (window.location.search || "") + "&" + (window.location.hash || "");
+        var m = /[?&]source=([^&#]*)/.exec(q);
+        if (m) theme = norm(decodeURIComponent(m[1].replace(/\+/g, " ")));
+      } catch (e) { theme = ""; }
+      if (!theme) {
+        try { theme = norm(localStorage.getItem("toeic:theme:source")); } catch (e) { theme = ""; }
+      }
+      if (theme !== "moigosa") theme = "pick";
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) {
+        var dark = false;
+        try { dark = !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches); } catch (e) {}
+        meta.setAttribute("content", theme === "pick" ? (dark ? "#141C28" : "#FAF2E1") : (dark ? "#15130F" : "#F4EFE0"));
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div class="bg-layer bg-pick" aria-hidden="true"></div>
+  <div class="bg-layer bg-moigosa" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <div class="topbar">
+      <span class="brand">@voca.moigosa × @toeic.voca.pick</span>
+      <span class="deadline-pill">얼리버드 12/21(월) 23:00 마감</span>
+    </div>
+
+    <div class="theme-bar" role="group" aria-label="계정 스타일 전환">
+      <span class="theme-label">계정 스타일</span>
+      <div class="theme-chips">
+        <button type="button" class="theme-chip" data-theme-choice="pick" aria-pressed="true">@toeic.voca.pick</button>
+        <button type="button" class="theme-chip" data-theme-choice="moigosa" aria-pressed="false">@voca.moigosa</button>
+      </div>
+    </div>
+
+    <h1 class="hero-title">토익 RC 3초컷 함정 모의고사</h1>
+    <p class="hero-sub">800+ 수험생도 70%가 낚이는 빈출 짝 단어 · Part 5 함정 3문항</p>
+
+    <div class="progress-row" id="progressRow">
+      <div class="prog-seg active"></div>
+      <div class="prog-seg"></div>
+      <div class="prog-seg"></div>
+    </div>
+
+    <div id="quizContainer"></div>
+  </div>
+
+  <script>
+    var THEME_STORAGE_KEY = "toeic:theme:source";
+    var DEFAULT_THEME = "pick";
+    var SOURCE_THEMES = {
+      toeic_voca_pick: { theme: "pick", label: "@toeic.voca.pick" },
+      voca_moigosa: { theme: "moigosa", label: "@voca.moigosa" }
+    };
+    var themeTimer = null;
+
+    function normalizeSource(raw) {
+      if (raw == null) return "";
+      var s = String(raw).trim().toLowerCase();
+      if (!s) return "";
+      if (SOURCE_THEMES[s]) return s;
+      var k = s.replace(/^@/, "").replace(/[\s._\-]+/g, "");
+      if (k === "pick" || k === "toeicvocapick") return "toeic_voca_pick";
+      if (k === "moigosa" || k === "vocamoigosa") return "voca_moigosa";
+      return "";
+    }
+    function querySource() {
+      var q = (window.location.search || "") + "&" + (window.location.hash || "");
+      var m = /[?&]source=([^&#]*)/.exec(q);
+      if (!m) return "";
+      try { return normalizeSource(decodeURIComponent(m[1].replace(/\+/g, " "))); }
+      catch (e) { return normalizeSource(m[1]); }
+    }
+    function themeMetaColor(theme) {
+      var dark = false;
+      try { dark = !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches); } catch (e) {}
+      if (theme === "pick") return dark ? "#141C28" : "#FAF2E1";
+      return dark ? "#15130F" : "#F4EFE0";
+    }
+    function setTheme(theme, animate) {
+      if (theme !== "pick" && theme !== "moigosa") theme = DEFAULT_THEME;
+      var root = document.documentElement;
+      var changed = root.getAttribute("data-theme") !== theme;
+      if (animate && changed) {
+        root.classList.add("theme-switching");
+        if (themeTimer) clearTimeout(themeTimer);
+        themeTimer = setTimeout(function () {
+          root.classList.remove("theme-switching");
+          themeTimer = null;
+        }, 480);
+      }
+      root.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", themeMetaColor(theme));
+      var chips = document.querySelectorAll(".theme-chip");
+      for (var i = 0; i < chips.length; i++) {
+        chips[i].setAttribute("aria-pressed", chips[i].getAttribute("data-theme-choice") === theme ? "true" : "false");
+      }
+      syncStudyLinks();
+    }
+    function rememberTheme(theme) {
+      try { localStorage.setItem(THEME_STORAGE_KEY, theme === "moigosa" ? "voca_moigosa" : "toeic_voca_pick"); } catch (e) {}
+    }
+    /* Same-domain study application page (/): carry the active account theme as ?source= */
+    function studyApplyHref(hash) {
+      var theme = document.documentElement.getAttribute("data-theme") === "moigosa" ? "moigosa" : "pick";
+      return "/?source=" + theme + (hash || "");
+    }
+    function syncStudyLinks() {
+      var links = document.querySelectorAll(".study-apply-link");
+      for (var j = 0; j < links.length; j++) {
+        links[j].setAttribute("href", studyApplyHref(links[j].getAttribute("data-study-hash") || ""));
+      }
+    }
+    function syncUrlSource(theme) {
+      try {
+        if (!window.history || !window.history.replaceState) return;
+        var href = window.location.href;
+        if (!/[?&]source=/.test(href)) return;
+        var url = new URL(href);
+        url.searchParams.set("source", theme);
+        window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+      } catch (e) {}
+    }
+    function initTheme() {
+      var fromUrl = querySource();
+      var stored = "";
+      try { stored = normalizeSource(localStorage.getItem(THEME_STORAGE_KEY)); } catch (e) { stored = ""; }
+      if (fromUrl) {
+        setTheme(SOURCE_THEMES[fromUrl].theme, false);
+        rememberTheme(SOURCE_THEMES[fromUrl].theme);
+      } else if (stored) {
+        setTheme(SOURCE_THEMES[stored].theme, false);
+      } else {
+        setTheme(DEFAULT_THEME, false);
+      }
+      var chips = document.querySelectorAll(".theme-chip");
+      for (var i = 0; i < chips.length; i++) {
+        chips[i].addEventListener("click", function () {
+          var theme = this.getAttribute("data-theme-choice");
+          setTheme(theme, true);
+          rememberTheme(theme);
+          syncUrlSource(theme);
+        });
+      }
+      try {
+        var mq = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)");
+        if (mq && mq.addEventListener) {
+          mq.addEventListener("change", function () {
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute("content", themeMetaColor(document.documentElement.getAttribute("data-theme")));
+          });
+        }
+      } catch (e) {}
+    }
+
+    const QUESTIONS = [
+      {
+        tag: "헷갈리는 짝 단어 · 오답률 72%",
+        stem: "The hotel offers _______ breakfast to all guests staying more than two nights.",
+        options: [
+          { key: "A", text: "complementary (보완하는)" },
+          { key: "B", text: "complimentary (무료의)" },
+          { key: "C", text: "compliant (준수하는)" },
+          { key: "D", text: "complicated (복잡한)" }
+        ],
+        answer: 1,
+        explain: "철자 하나(e vs i) 차이로 토익에 매달 출제되는 대표 함정이에요. complimentary는 '무료의/칭찬의', complementary는 '상호 보완적인' 뜻입니다. hotel + breakfast 조합은 3초 컷으로 B!"
+      },
+      {
+        tag: "유사 어휘 함정 · 오답률 68%",
+        stem: "Ms. Park is always _______ toward junior staff members during busy project weeks.",
+        options: [
+          { key: "A", text: "considerable" },
+          { key: "B", text: "considerate" },
+          { key: "C", text: "considering" },
+          { key: "D", text: "considered" }
+        ],
+        answer: 1,
+        explain: "사람 주어 + toward 전치사가 보이면 1초 만에 considerate(사려 깊은)를 고르셔야 해요. 상당수 수험생이 익숙한 considerable(상당한, 양·정도가 큰)을 골라 감점됩니다."
+      },
+      {
+        tag: "Part 5 전치사·접속사 함정 · 오답률 74%",
+        stem: "_______ the updated safety guidelines, all visitors must wear identification badges.",
+        options: [
+          { key: "A", text: "According to" },
+          { key: "B", text: "In addition" },
+          { key: "C", text: "Although" },
+          { key: "D", text: "Because" }
+        ],
+        answer: 0,
+        explain: "빈칸 뒤에 명사구(the updated safety guidelines)가 왔으므로 접속사 Although/Because는 탈락! In addition은 단독 부사로 명사를 못 받으니 '규정에 따르면' 뜻의 전치사구 According to가 정답입니다."
+      }
+    ];
+
+    let current = 0;
+    let results = [];
+
+    function saveProgress() {
+      try {
+        localStorage.setItem("voca_quiz_results", JSON.stringify(results));
+      } catch (e) {}
+    }
+
+    function loadProgress() {
+      try {
+        const saved = localStorage.getItem("voca_quiz_results");
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length > 0 && parsed.length <= QUESTIONS.length) {
+            results = parsed;
+            current = parsed.length;
+          }
+        }
+      } catch (e) {}
+    }
+
+    function renderProgress() {
+      const segs = document.querySelectorAll(".prog-seg");
+      segs.forEach((seg, idx) => {
+        seg.className = "prog-seg";
+        if (idx < results.length) {
+          seg.classList.add(results[idx] ? "done-ok" : "done-bad");
+        } else if (idx === current) {
+          seg.classList.add("active");
+        }
+      });
+    }
+
+    function renderQuestion() {
+      renderProgress();
+      const container = document.getElementById("quizContainer");
+
+      if (current >= QUESTIONS.length) {
+        const score = results.filter(Boolean).length;
+        const msg =
+          score === 3
+            ? "완벽해요! 함정 포인트를 정확히 읽고 계시네요."
+            : score === 2
+            ? "아깝게 1개 함정에 걸리셨어요. 800→900 구간 핵심 보강 타이밍!"
+            : "시험장에서도 딱 이 함정들에서 점수가 새고 있을 확률이 높아요.";
+
+        container.innerHTML = `
+          <div class="card">
+            <div class="score-hero">
+              <div class="score-num">${score} / 3</div>
+              <div class="score-grade">${msg}</div>
+            </div>
+
+            <div class="study-offer">
+              <span class="study-offer-badge">2주 스터디 · 1기 모집</span>
+              <h3 class="study-offer-title">📚 2주 토익 RC 3초컷 함정 챌린지</h3>
+              <ul class="offer-list">
+                <li>매일 오전 8시 · 워밍업 3문항 + 실전 드릴 7문항 + 빨간펜 해설</li>
+                <li>14일 완주 · 하루 5쌍 짝꿍 노트 · 데일리 한 줄 과제</li>
+                <li>Day 7 · Day 14 누적 모의고사 포함 총 160문항</li>
+                <li>1기 얼리버드 <strong>스터디 단독 19,900원</strong> · <strong>69쪽 함정 노트 포함 24,900원</strong></li>
+              </ul>
+              <a class="cta-btn primary study-apply-link" id="studyApplyLink" href="${studyApplyHref()}">
+                2주 스터디 1기 신청하러 가기 →
+              </a>
+              <p class="study-offer-note">입금 안내는 카카오톡 채널 1:1 채팅으로 안내드립니다.</p>
+              <a class="study-offer-link study-apply-link" data-study-hash="#inquiry" href="${studyApplyHref('#inquiry')}">스터디 관련 질문 · 개선점 보내기</a>
+            </div>
+
+            <div class="offer-box">
+              <h3 class="offer-head">📕 토익 RC 함정 노트 (PDF 69쪽)</h3>
+              <ul class="offer-list">
+                <li>헷갈리는 짝 단어 135 · 800+ 빈출 어휘 160</li>
+                <li>Part 5 함정 40 · 함정 문법 요약표 · RC 3초컷</li>
+                <li>미니 실전 2회 58문항 + 전 문항 빨간펜 해설</li>
+              </ul>
+              <div class="price-row">
+                <span class="price-now">9,900원</span>
+                <span class="price-old">정가 16,900원</span>
+              </div>
+            </div>
+
+            <a class="cta-btn secondary" href="https://link.inpock.co.kr/toeic.voca.pick" target="_blank" rel="noopener">
+              얼리버드 9,900원 바로 받기 (12/21 마감)
+            </a>
+            <button class="reset-link" onclick="resetQuiz()">다시 풀어보기</button>
+          </div>
+        `;
+        return;
+      }
+
+      const q = QUESTIONS[current];
+      const stemHtml = q.stem.replace("_______", `<span class="blank" id="blankSlot">_______</span>`);
+
+      container.innerHTML = `
+        <div class="card">
+          <div class="q-meta">
+            <span>QUESTION 0${current + 1} / 0${QUESTIONS.length}</span>
+            <span class="q-tag">${q.tag}</span>
+          </div>
+          <p class="q-stem">${stemHtml}</p>
+          <div class="options" id="optionsWrap">
+            ${q.options
+              .map(
+                (opt, idx) => `
+              <button class="opt-btn" onclick="pickOption(${idx})">
+                <span class="opt-key"><span class="opt-letter">${opt.key}</span><span class="opt-no">${idx + 1}</span></span>
+                <span>${opt.text}</span>
+              </button>
+            `
+              )
+              .join("")}
+          </div>
+          <div class="explain-box" id="explainBox">
+            <div class="explain-title">✏️ 빨간펜 채점 해설</div>
+            <div>${q.explain}</div>
+          </div>
+          <button class="next-btn" id="nextBtn" style="display:none" onclick="goNext()">
+            ${current === QUESTIONS.length - 1 ? "채점 결과 확인하기" : "다음 문항으로 →"}
+          </button>
+        </div>
+      `;
+    }
+
+    window.pickOption = function (idx) {
+      const q = QUESTIONS[current];
+      const btns = document.querySelectorAll(".opt-btn");
+      btns.forEach((b, i) => {
+        b.disabled = true;
+        if (i === q.answer) b.classList.add("correct");
+        else if (i === idx && idx !== q.answer) b.classList.add("wrong");
+      });
+
+      const blank = document.getElementById("blankSlot");
+      if (blank) blank.textContent = q.options[q.answer].text.split(" ")[0];
+
+      results[current] = idx === q.answer;
+      saveProgress();
+      renderProgress();
+
+      document.getElementById("explainBox").classList.add("show");
+      document.getElementById("nextBtn").style.display = "flex";
+    };
+
+    window.goNext = function () {
+      current += 1;
+      renderQuestion();
+    };
+
+    window.resetQuiz = function () {
+      current = 0;
+      results = [];
+      try { localStorage.removeItem("voca_quiz_results"); } catch (e) {}
+      renderQuestion();
+    };
+
+    initTheme();
+    loadProgress();
+    renderQuestion();
+  </script>
+</body>
+</html>

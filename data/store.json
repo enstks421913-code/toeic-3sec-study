@@ -1,0 +1,2719 @@
+{
+  "version": 2,
+  "updated_at": "2026-12-20T08:45:00+09:00",
+  "program": {
+    "title": "2주 토익 RC 3초컷 함정 챌린지",
+    "cohort": "1기",
+    "tagline": "매일 오전 8시, 3초컷 워밍업 3문항 + 실전 드릴 7문항 + 빨간펜 해설지",
+    "duration_days": 14,
+    "daily_questions": 10,
+    "warmup_questions": 3,
+    "drill_questions": 7,
+    "total_questions": 160,
+    "open_days_label": "Day 1–3 무료 맛보기 공개 중",
+    "enrollment_label": "1기 얼리버드 모집 중 · 스터디 단독 19,900원 / 69쪽 함정 노트 포함 24,900원 · 입금 안내는 카카오톡 채널 1:1 채팅으로",
+    "handles": [
+      "@voca.moigosa",
+      "@toeic.voca.pick"
+    ]
+  },
+  "days": {
+    "1": {
+      "day": 1,
+      "week": 1,
+      "topic": "철자 짝 단어",
+      "title": "한 끗 철자 짝꿍 5쌍",
+      "summary": "철자 e/i, a/o 한 끗으로 뜻이 갈리는 빈출 짝 5쌍을 오전 8시 워밍업 3문항과 실전 드릴 7문항으로 완전히 손에 익히는 날입니다.",
+      "locked": false,
+      "upcoming": false,
+      "assignment_prompt": "오늘 가장 헷갈렸던 어휘 쌍 1개를 골라 3초컷 구분 기준을 한 줄로 적어 보세요.",
+      "note_md": "# Day 1 · 한 끗 철자 짝꿍 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. complimentary (무료의) vs complementary (상호 보완적인)\n   - 호텔·식사·서비스가 '무료' -> i가 들어간 complimentary\n   - \"A is complementary to B\" (A는 B를 보완한다) -> e\n   - 동사 complement(보완하다) vs compliment(칭찬하다): 보완은 e, 칭찬은 i\n   - 3초컷: 공짜는 complimentary(i), 짝꿍은 complementary(e)\n\n2. adopt (채택하다) vs adapt (적응하다) vs adept (능숙한)\n   - adopt + 목적어(제안·예산·정책) -> ~을 채택하다\n   - adapt to + 환경/변화 -> ~에 적응하다\n   - be adept at ~ -> ~에 능숙한 (형용사) / aptitude -> 적성 (명사)\n   - 3초컷: 예산·정책을 통과시키는 건 a-d-o-p-t, 새 환경에 적응하는 건 adapt to\n\n3. personnel (직원들·인사과) vs personal (개인의)\n   - personnel department = 인사과 / personnel files = 인사 기록\n   - personal belongings = 개인 소지품 / personal online shopping = 개인 용무\n   - personnel은 '직원들' 뜻일 때 복수 취급 (personnel are ...)\n   - 3초컷: 회사 '인사과'는 personnel, '개인의'는 personal\n\n4. quite (꽤) vs quiet (조용한) vs quit (그만두다)\n   - quite + 형용사/부사 -> '꽤, 상당히' (quite unusual)\n   - quiet = 조용한 (발음 [콰이엇]) / quit = 그만두다, 중단하다 (quit production)\n   - 3초컷: 형용사 앞 '꽤'는 quite, '중단하다'는 동사 quit\n\n5. principal (주된·교장·원금) vs principle (원칙)\n   - principal = 주된 (the principal reason), 교장, 원금\n   - principle = 원칙, 원리 (a matter of principle, in principle)\n   - 3초컷: '주된'은 principal(a), '원칙'은 principle(e)\n\n## 셀프 체크\n- \"무료 조식\" -> ( i / e )가 들어간 complimentary\n- \"예산안을 채택하다\" -> adopt\n- \"인사과\" -> personnel department\n- \"주된 이유\" -> principal / \"원칙\" -> principle\n",
+      "quiz": [
+        {
+          "id": "d1q1",
+          "section": "warmup",
+          "trap": "철자 한 끗 · 오답률 72%",
+          "stem": "The hotel offers _______ breakfast to all guests staying more than two nights.",
+          "options": [
+            "complementary",
+            "complimentary",
+            "compliant",
+            "complicated"
+          ],
+          "answer": 1,
+          "cut": "호텔 무료 조식 = 공짜(i) complimentary. '보완하는'은 complementary(e).",
+          "explain": "complimentary는 '무료의·칭찬하는', complementary는 '상호 보완적인'입니다. 철자 e와 i 한 끗 차이라 시험장에서 매번 낚이는 대표 함정이죠. '호텔이 제공하는 공짜 조식'이므로 i가 들어간 complimentary(B)가 정답입니다."
+        },
+        {
+          "id": "d1q2",
+          "section": "warmup",
+          "trap": "a/o 한 끗 · 오답률 64%",
+          "stem": "The committee voted to _______ the proposed budget without any revisions.",
+          "options": [
+            "adopt",
+            "adapt",
+            "adept",
+            "aptitude"
+          ],
+          "answer": 0,
+          "cut": "예산·정책을 '채택' → adopt. '적응'은 adapt to.",
+          "explain": "adopt는 뒤에 목적어를 바로 받아 '~을 채택하다'. adapt는 'adapt to(~에 적응하다)'로 전치사 to가 함께 오고, adept는 '~에 능숙한(be adept at)' 형용사, aptitude는 '적성·소질' 명사입니다. '예산안을 수정 없이 채택하다'이므로 adopt(A)가 정답입니다."
+        },
+        {
+          "id": "d1q3",
+          "section": "warmup",
+          "trap": "인사 vs 개인 · 오답률 58%",
+          "stem": "Please contact the _______ department if you need to update your direct deposit information.",
+          "options": [
+            "person",
+            "personal",
+            "personnel",
+            "personally"
+          ],
+          "answer": 2,
+          "cut": "회사 '인사과'는 personnel department.",
+          "explain": "personnel은 '직원들·인사과', personal은 '개인의'입니다. personnel department는 '인사과'라는 굳어진 표현으로, 직원 급여 계좌 정보를 바꾸려면 인사과에 연락해야 하죠. personal이 들어가면 '개인 부서'라는 말이 되어 어색합니다. 따라서 personnel(C)가 정답입니다."
+        },
+        {
+          "id": "d1q4",
+          "section": "drill",
+          "trap": "꽤 vs 조용한 · 오답률 63%",
+          "stem": "The client's request was _______ unusual, so the manager asked for more details before approving it.",
+          "options": [
+            "quiet",
+            "quite",
+            "quit",
+            "quietly"
+          ],
+          "answer": 1,
+          "cut": "형용사 unusual 앞을 꾸미는 '꽤' → quite. quiet는 '조용한', quit은 '그만두다'.",
+          "explain": "unusual는 형용사이므로 이를 꾸미는 부사 quite('꽤, 상당히')가 와야 합니다. quiet는 '조용한'이라는 형용사라서 형용사 unusual를 꾸밀 수 없고, quietly('조용히')도 문맥에 맞지 않습니다. quit은 동사 원형 '그만두다'입니다. 따라서 quite(B)가 정답입니다."
+        },
+        {
+          "id": "d1q5",
+          "section": "drill",
+          "trap": "원칙 vs 주된 · 오답률 68%",
+          "stem": "Before approving the loan, the bank will review the borrower's credit history as a matter of _______.",
+          "options": [
+            "principal",
+            "principle",
+            "principled",
+            "principally"
+          ],
+          "answer": 1,
+          "cut": "'원칙·원리'는 principle(e). '주된·교장·원금'은 principal(a).",
+          "explain": "as a matter of principle은 '원칙상, 원칙 문제로'라는 굳어진 표현입니다. principal은 '주된·교장·원금'이라는 뜻의 형용사·명사이고, principled는 '원칙을 지키는' 형용사, principally는 '주로'라는 부사입니다. 전치사 of 뒤에는 명사 principle(B)이 와야 합니다."
+        },
+        {
+          "id": "d1q6",
+          "section": "drill",
+          "trap": "주된 vs 원칙 · 오답률 61%",
+          "stem": "The _______ reason for relocating the warehouse was its close proximity to the port.",
+          "options": [
+            "principal",
+            "principle",
+            "principally",
+            "principled"
+          ],
+          "answer": 0,
+          "cut": "명사 reason을 꾸미는 '주된' → principal. '원칙'은 principle(e).",
+          "explain": "명사 reason 앞에서 '주된, 주요한'이라는 뜻을 전하는 형용사 자리이므로 principal(A)이 정답입니다. principle은 '원칙'이라는 명사여서 명사를 꾸밀 수 없고, principally는 부사, principled는 '원칙을 지키는'이라는 뜻이라 문맥과 맞지 않습니다."
+        },
+        {
+          "id": "d1q7",
+          "section": "drill",
+          "trap": "보완 vs 칭찬 · 오답률 66%",
+          "stem": "The new lighting system was designed to _______ the historic architecture of the lobby.",
+          "options": [
+            "complement",
+            "compliment",
+            "compliant",
+            "compete"
+          ],
+          "answer": 0,
+          "cut": "서로 '보완하다'는 complement(e), '칭찬하다'는 compliment(i).",
+          "explain": "to 뒤에 동사 원형이 오는 자리입니다. complement는 '~을 보완하다, 어울리다'라는 뜻으로 조명이 역사적인 건축 양식을 보완하도록 설계됐다는 문맥에 맞습니다. compliment는 '칭찬하다', compete는 '경쟁하다'라서 어색하고, compliant는 '준수하는'이라는 형용사라 동사 자리에 올 수 없습니다. e는 보완, i는 칭찬으로 기억하세요. 따라서 complement(A)가 정답입니다."
+        },
+        {
+          "id": "d1q8",
+          "section": "drill",
+          "trap": "a/o 한 끗 · 적응 · 오답률 64%",
+          "stem": "All new hires are expected to _______ quickly to the company's project-based workflow.",
+          "options": [
+            "adopt",
+            "adapt",
+            "adept",
+            "aptitude"
+          ],
+          "answer": 1,
+          "cut": "to 앞에서 '~에 적응하다' → adapt. 채택은 adopt.",
+          "explain": "뒤에 오는 to와 함께 'adapt to(~에 적응하다)' 패턴을 이루는 동사가 필요합니다. adopt는 '채택하다'라서 to와 자연스럽게 연결되지 않고, adept는 '능숙한' 형용사, aptitude는 '적성' 명사입니다. 신입 사원이 업무 방식에 적응해야 한다는 문맥이므로 adapt(B)가 정답입니다."
+        },
+        {
+          "id": "d1q9",
+          "section": "drill",
+          "trap": "개인 vs 인사 · 오답률 59%",
+          "stem": "Employees are reminded not to use company computers for _______ online shopping during work hours.",
+          "options": [
+            "personnel",
+            "personal",
+            "person",
+            "personally"
+          ],
+          "answer": 1,
+          "cut": "'개인의·개인 용무의' → personal. 직원·인사과는 personnel.",
+          "explain": "명사 online shopping을 꾸미는 '개인의, 개인적인'이라는 형용사 자리이므로 personal(B)이 정답입니다. personnel은 '직원들·인사과'라는 명사, person은 '사람', personally는 '개인적으로'라는 부사입니다. '개인 용무'는 personal use/shopping으로 기억해 두세요."
+        },
+        {
+          "id": "d1q10",
+          "section": "drill",
+          "trap": "중단 vs 꽤 vs 조용한 · 오답률 62%",
+          "stem": "The factory will _______ production of the older model once the new line is fully operational.",
+          "options": [
+            "quiet",
+            "quite",
+            "quit",
+            "quietly"
+          ],
+          "answer": 2,
+          "cut": "조동사 will 뒤 '중단하다' → 동사 원형 quit. quite는 '꽤', quiet는 '조용한'.",
+          "explain": "조동사 will 뒤에는 동사 원형이 와야 합니다. quit은 '그만두다, 중단하다'라는 뜻으로 생산을 중단한다는 문맥에 맞습니다. quite는 '꽤'라는 부사, quiet는 '조용한' 형용사, quietly는 '조용히' 부사라 모두 동사 자리에 올 수 없습니다. 따라서 quit(C)이 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 1 짝꿍 노트 · 한 끗 철자 짝꿍 5쌍",
+        "filename": "Day1_짝꿍노트.md",
+        "content": "# Day 1 · 한 끗 철자 짝꿍 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. complimentary (무료의) vs complementary (상호 보완적인)\n   - 호텔·식사·서비스가 '무료' -> i가 들어간 complimentary\n   - \"A is complementary to B\" (A는 B를 보완한다) -> e\n   - 동사 complement(보완하다) vs compliment(칭찬하다): 보완은 e, 칭찬은 i\n   - 3초컷: 공짜는 complimentary(i), 짝꿍은 complementary(e)\n\n2. adopt (채택하다) vs adapt (적응하다) vs adept (능숙한)\n   - adopt + 목적어(제안·예산·정책) -> ~을 채택하다\n   - adapt to + 환경/변화 -> ~에 적응하다\n   - be adept at ~ -> ~에 능숙한 (형용사) / aptitude -> 적성 (명사)\n   - 3초컷: 예산·정책을 통과시키는 건 a-d-o-p-t, 새 환경에 적응하는 건 adapt to\n\n3. personnel (직원들·인사과) vs personal (개인의)\n   - personnel department = 인사과 / personnel files = 인사 기록\n   - personal belongings = 개인 소지품 / personal online shopping = 개인 용무\n   - personnel은 '직원들' 뜻일 때 복수 취급 (personnel are ...)\n   - 3초컷: 회사 '인사과'는 personnel, '개인의'는 personal\n\n4. quite (꽤) vs quiet (조용한) vs quit (그만두다)\n   - quite + 형용사/부사 -> '꽤, 상당히' (quite unusual)\n   - quiet = 조용한 (발음 [콰이엇]) / quit = 그만두다, 중단하다 (quit production)\n   - 3초컷: 형용사 앞 '꽤'는 quite, '중단하다'는 동사 quit\n\n5. principal (주된·교장·원금) vs principle (원칙)\n   - principal = 주된 (the principal reason), 교장, 원금\n   - principle = 원칙, 원리 (a matter of principle, in principle)\n   - 3초컷: '주된'은 principal(a), '원칙'은 principle(e)\n\n## 셀프 체크\n- \"무료 조식\" -> ( i / e )가 들어간 complimentary\n- \"예산안을 채택하다\" -> adopt\n- \"인사과\" -> personnel department\n- \"주된 이유\" -> principal / \"원칙\" -> principle\n",
+        "size": 1959
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "2": {
+      "day": 2,
+      "week": 1,
+      "topic": "품사 함정",
+      "title": "품사·자리 함정 5쌍",
+      "summary": "빈칸의 자리만 보면 형용사·명사·부사가 갈립니다. economic/economical, comply·compliance, considerate/considerable, efficient/effective, historic/historical 5쌍을 자리 공식으로 정리합니다.",
+      "locked": false,
+      "upcoming": false,
+      "assignment_prompt": "오늘 배운 품사 자리 공식 중 하나를 골라, 헷갈렸던 문장과 함께 한 줄로 정리해 보세요.",
+      "note_md": "# Day 2 · 품사·자리 함정 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. economic (경제의) vs economical (비용이 절약되는)\n   - economic growth / economic downturn = 경제의\n   - an economical car / more economical than = 절약되는, 경제적인\n   - economy = 경제 (명사) / economically = 경제적으로 (부사)\n   - 3초컷: 'more + ___ + than' 자리 + 비용 절약 -> economical\n\n2. comply (동사) / compliant (형용사) / compliance (명사)\n   - comply with + 목적어 -> 준수하다 (must comply with)\n   - be compliant with -> 준수하는 (형용사)\n   - in full compliance with -> ~에 따라 (전치사 in 뒤 명사 compliance)\n   - 3초컷: 조동사 뒤는 동사 원형 comply, in 뒤는 명사 compliance\n\n3. considerate (사려 깊은) vs considerable (상당한)\n   - considerate = 사람·태도의 배려 (be considerate toward/of)\n   - considerable = 양·정도가 상당한 (a considerable amount of)\n   - consideration = 고려, 배려 (명사) / considering = ~을 고려하면 (전치사)\n   - 3초컷: 사람 + toward -> considerate, 양 + amount -> considerable\n\n4. efficient (효율적인) vs effective (효과적인)\n   - efficient = 적은 노력·낭비 없이 일을 해내는 (more efficient workflow)\n   - effective = 원하는 결과·성과를 내는 (highly effective in boosting sales)\n   - efficiency = 효율 (명사) / effectively = 효과적으로 (부사)\n   - 3초컷: 결과가 나오면 effective, 낭비를 줄이면 efficient\n\n5. historic (역사적으로 중요한) vs historical (역사와 관련된)\n   - historic building / historic decision = 역사적으로 의미 있는\n   - historical documents / historical research = 역사 기록·연구와 관련된\n   - historian = 역사학자 / historically = 역사적으로\n   - 3초컷: '기념비적·역사적 사건'은 historic, '역사 자료·연구'는 historical\n\n## 자리별 품사 공식\n- 관사(a/the) + ___ + 명사 -> 형용사 자리\n- be + more ___ + than -> 형용사 자리\n- 전치사(in/with/by) + ___ -> 명사 자리\n- 조동사(must/will) + ___ -> 동사 원형 자리\n\n## 셀프 체크\n- \"비용이 절약되는 프린터\" -> economical\n- \"in full compliance with\" -> 명사 compliance\n- \"환자 가족에게 사려 깊은\" -> considerate\n- \"역사적으로 중요한 건물\" -> historic\n",
+      "quiz": [
+        {
+          "id": "d2q1",
+          "section": "warmup",
+          "trap": "품사 자리 · 오답률 69%",
+          "stem": "The new printing system is far more _______ than the previous one, cutting paper costs in half.",
+          "options": [
+            "economy",
+            "economic",
+            "economical",
+            "economically"
+          ],
+          "answer": 2,
+          "cut": "more + ___ + than 자리 + '비용 절약' → economical.",
+          "explain": "more ___ than은 형용사 자리입니다. economy는 '경제(명사)', economically는 '경제적으로(부사)'라 탈락. economic은 '경제의(경제와 관련된)', economical은 '비용이 절약되는, 경제적인'이라는 뜻으로, 종이값을 절반으로 줄였다는 문맥에는 economical(C)이 정답입니다."
+        },
+        {
+          "id": "d2q2",
+          "section": "warmup",
+          "trap": "전치사+명사 · 오답률 71%",
+          "stem": "The audit revealed that the branch had been operating in full _______ with local regulations.",
+          "options": [
+            "compliant",
+            "compliance",
+            "comply",
+            "compliantly"
+          ],
+          "answer": 1,
+          "cut": "in full compliance with = 통째로 외우는 명사 compliance.",
+          "explain": "in이 전치사이므로 뒤에는 명사가 와야 합니다. comply는 동사(comply with), compliant는 형용사(be compliant with), compliantly는 부사. 'in compliance with(~에 따라, ~을 준수하여)'는 통째로 외워두면 1초 만에 풀리는 표현입니다. 따라서 compliance(B)가 정답입니다."
+        },
+        {
+          "id": "d2q3",
+          "section": "warmup",
+          "trap": "형용사 혼동 · 오답률 66%",
+          "stem": "The nursing team was very _______ toward patients' families during visiting hours.",
+          "options": [
+            "considerate",
+            "considerable",
+            "considering",
+            "considered"
+          ],
+          "answer": 0,
+          "cut": "사람 성향 + toward → considerate. considerable은 '상당한'.",
+          "explain": "considerable은 '상당한(양·정도)'으로 사물·수량을 꾸미고, considerate는 사람의 성향이나 태도가 '사려 깊은'이라는 뜻입니다. toward 뒤에 사람이 있고 주어가 nursing team(사람들)이므로 considerate(A)가 자연스럽습니다."
+        },
+        {
+          "id": "d2q4",
+          "section": "drill",
+          "trap": "효과 vs 효율 · 오답률 67%",
+          "stem": "The sales team's new strategy proved highly _______ in boosting customer retention, raising renewal rates by 15 percent.",
+          "options": [
+            "efficient",
+            "effective",
+            "efficiency",
+            "effectively"
+          ],
+          "answer": 1,
+          "cut": "원하는 '결과·성과'를 냄 → effective. 적은 낭비로 일을 해내면 efficient.",
+          "explain": "be highly effective in ~ing는 '~하는 데 매우 효과적이다'라는 굳어진 표현입니다. 재방문율이 15% 올랐다는 결과에 초점이 있으므로 effective(B)가 정답입니다. efficient는 '효율적인(적은 노력·낭비로 일을 해냄)', efficiency는 명사, effectively는 부사입니다."
+        },
+        {
+          "id": "d2q5",
+          "section": "drill",
+          "trap": "historic vs historical · 오답률 62%",
+          "stem": "The city council voted to preserve the _______ building, which has stood in the town square for more than two centuries.",
+          "options": [
+            "historic",
+            "historical",
+            "historian",
+            "historically"
+          ],
+          "answer": 0,
+          "cut": "역사적으로 '중요한' 건물·사건 → historic. 역사 기록·연구와 관련되면 historical.",
+          "explain": "2백 년 넘게 광장을 지켜온 보존 가치가 있는 건물이므로 '역사적으로 중요한'이라는 뜻의 historic(A)이 알맞습니다. historical은 '역사와 관련된, 역사 연구의(historical documents)'라는 뜻이고, historian은 '역사학자', historically는 '역사적으로'라는 부사입니다."
+        },
+        {
+          "id": "d2q6",
+          "section": "drill",
+          "trap": "economic vs economical · 오답률 65%",
+          "stem": "The central bank lowered interest rates in an effort to stimulate _______ growth.",
+          "options": [
+            "economy",
+            "economic",
+            "economical",
+            "economically"
+          ],
+          "answer": 1,
+          "cut": "'경제의 성장' → economic growth. '절약되는'은 economical.",
+          "explain": "명사 growth 앞에서 '경제의'라는 뜻을 전하는 형용사 자리이므로 economic(B)이 정답입니다. economy는 '경제' 명사, economically는 '경제적으로' 부사, economical은 '비용이 절약되는'이라는 뜻이라 '경제 성장'을 뜻할 수 없습니다. economic growth(경제 성장)는 통째로 외워 두세요."
+        },
+        {
+          "id": "d2q7",
+          "section": "drill",
+          "trap": "동사 vs 명사 · 오답률 63%",
+          "stem": "All contractors must _______ with the company's new safety guidelines before entering the construction site.",
+          "options": [
+            "comply",
+            "compliant",
+            "compliance",
+            "complying"
+          ],
+          "answer": 0,
+          "cut": "조동사 must 뒤 동사 원형 comply with = ~을 준수하다.",
+          "explain": "조동사 must 뒤에는 동사 원형이 와야 합니다. comply with는 '~을 준수하다'라는 동사 표현으로 comply(A)가 정답입니다. compliant는 형용사(be compliant with), compliance는 명사(in compliance with), complying은 현재분사라서 must 뒤에 바로 올 수 없습니다."
+        },
+        {
+          "id": "d2q8",
+          "section": "drill",
+          "trap": "상당한 vs 사려 깊은 · 오답률 64%",
+          "stem": "The renovation required a _______ amount of time and money, far more than the owner had originally expected.",
+          "options": [
+            "considerate",
+            "considerable",
+            "considering",
+            "considered"
+          ],
+          "answer": 1,
+          "cut": "양·정도가 '상당한' → considerable amount of. 사람 향한 배려는 considerate.",
+          "explain": "a considerable amount of는 '상당한 양의'라는 뜻으로 시간과 돈이 예상보다 훨씬 많이 들었다는 문맥에 맞습니다. considerate는 사람의 성향·태도가 '사려 깊은'이라는 뜻이라 사물·분량을 꾸미지 않습니다. considering은 '~을 고려하면'이라는 전치사, considered는 '고려된'이라는 뜻입니다. 따라서 considerable(B)가 정답입니다."
+        },
+        {
+          "id": "d2q9",
+          "section": "drill",
+          "trap": "historic vs historical · 오답률 60%",
+          "stem": "The museum's archives contain a rare collection of _______ documents from the early nineteenth century.",
+          "options": [
+            "historic",
+            "historical",
+            "historian",
+            "historically"
+          ],
+          "answer": 1,
+          "cut": "역사 연구·기록물과 관련된 자료 → historical. 역사적으로 중요한 사건·건물은 historic.",
+          "explain": "19세기 초의 기록물을 가리키므로 '역사와 관련된, 역사 연구용의'라는 뜻의 historical(B)이 알맞습니다. historic은 '역사적으로 중요한'이라는 뜻이라 historic documents라고 하면 '역사적으로 의미 있는 문서'라는 다른 뉘앙스가 됩니다. 박물관 기록보관소에 보관된 역사 자료라는 점에서 historical이 가장 자연스럽습니다."
+        },
+        {
+          "id": "d2q10",
+          "section": "drill",
+          "trap": "효율 vs 효과 · 오답률 58%",
+          "stem": "The new sorting machine is far more _______ than manual labor because it processes twice as many packages with fewer workers.",
+          "options": [
+            "efficient",
+            "effective",
+            "efficiency",
+            "effectively"
+          ],
+          "answer": 0,
+          "cut": "적은 인력·노력으로 두 배의 처리량 → more efficient.",
+          "explain": "more ___ than은 형용사 자리입니다. 적은 인력으로 더 많은 물량을 처리한다는 것은 낭비를 줄이고 효율이 높다는 뜻이므로 efficient(A)가 정답입니다. effective는 '원하는 결과를 내는'이라는 뜻이라 이 문맥의 '효율'과 구별됩니다. efficiency는 명사, effectively는 부사입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 2 짝꿍 노트 · 품사·자리 함정 5쌍",
+        "filename": "Day2_짝꿍노트.md",
+        "content": "# Day 2 · 품사·자리 함정 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. economic (경제의) vs economical (비용이 절약되는)\n   - economic growth / economic downturn = 경제의\n   - an economical car / more economical than = 절약되는, 경제적인\n   - economy = 경제 (명사) / economically = 경제적으로 (부사)\n   - 3초컷: 'more + ___ + than' 자리 + 비용 절약 -> economical\n\n2. comply (동사) / compliant (형용사) / compliance (명사)\n   - comply with + 목적어 -> 준수하다 (must comply with)\n   - be compliant with -> 준수하는 (형용사)\n   - in full compliance with -> ~에 따라 (전치사 in 뒤 명사 compliance)\n   - 3초컷: 조동사 뒤는 동사 원형 comply, in 뒤는 명사 compliance\n\n3. considerate (사려 깊은) vs considerable (상당한)\n   - considerate = 사람·태도의 배려 (be considerate toward/of)\n   - considerable = 양·정도가 상당한 (a considerable amount of)\n   - consideration = 고려, 배려 (명사) / considering = ~을 고려하면 (전치사)\n   - 3초컷: 사람 + toward -> considerate, 양 + amount -> considerable\n\n4. efficient (효율적인) vs effective (효과적인)\n   - efficient = 적은 노력·낭비 없이 일을 해내는 (more efficient workflow)\n   - effective = 원하는 결과·성과를 내는 (highly effective in boosting sales)\n   - efficiency = 효율 (명사) / effectively = 효과적으로 (부사)\n   - 3초컷: 결과가 나오면 effective, 낭비를 줄이면 efficient\n\n5. historic (역사적으로 중요한) vs historical (역사와 관련된)\n   - historic building / historic decision = 역사적으로 의미 있는\n   - historical documents / historical research = 역사 기록·연구와 관련된\n   - historian = 역사학자 / historically = 역사적으로\n   - 3초컷: '기념비적·역사적 사건'은 historic, '역사 자료·연구'는 historical\n\n## 자리별 품사 공식\n- 관사(a/the) + ___ + 명사 -> 형용사 자리\n- be + more ___ + than -> 형용사 자리\n- 전치사(in/with/by) + ___ -> 명사 자리\n- 조동사(must/will) + ___ -> 동사 원형 자리\n\n## 셀프 체크\n- \"비용이 절약되는 프린터\" -> economical\n- \"in full compliance with\" -> 명사 compliance\n- \"환자 가족에게 사려 깊은\" -> considerate\n- \"역사적으로 중요한 건물\" -> historic\n",
+        "size": 2365
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "3": {
+      "day": 3,
+      "week": 1,
+      "topic": "닮은꼴 어휘",
+      "title": "닮은꼴 어휘 구별 5쌍",
+      "summary": "respectful/respective/respectable, sensible/sensitive, affect/effect, expand/expend/expense, employ 가족 5쌍 — 뜻까지 갈라내는 3초컷 기준을 세웁니다.",
+      "locked": false,
+      "upcoming": false,
+      "assignment_prompt": "닮은꼴 어휘 중 시험장에서 가장 자주 낚이는 쌍 1개와 구별 기준을 한 줄로 적어 보세요.",
+      "note_md": "# Day 3 · 닮은꼴 어휘 구별 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. respectful / respective / respectable\n   - respectful = 존경·예의를 갖춘 (be respectful to/toward)\n   - respective = 각자의, 각각의 (+ 복수명사: their respective departments)\n   - respectable = 존경할 만한, 괜찮은 (a respectable reputation)\n   - 3초컷: '각자의' -> respective, 뒤에 복수명사가 온다\n\n2. sensible vs sensitive\n   - sensible = 현명한, 분별 있는 (a sensible decision)\n   - sensitive = 민감한 (sensitive to / sensitive topics)\n   - senseless = 무의미한, 어리석은 / sensory = 감각의\n   - 3초컷: '현명한 판단' -> sensible, '민감한 정보·주제' -> sensitive\n\n3. affect vs effect\n   - affect = ~에 영향을 주다 (동사: will affect costs)\n   - effect = 결과, 영향 (명사: have a direct effect on)\n   - effective = 효과적인 / effectively = 효과적으로\n   - 3초컷: 조동사 뒤 동사는 affect, a/the + ___ + on은 명사 effect\n\n4. expand vs expend vs expense\n   - expand = 확장하다 (expand its operations)\n   - expend = 돈·시간·노력을 쓰다, 소비하다 (expend additional funds)\n   - expense = 비용 (명사) / expensive = 값비싼 (형용사)\n   - 3초컷: 규모를 키우면 expand, 돈을 쓰면 expend\n\n5. employ / employee / employer / employment\n   - employ = 고용하다 (동사)\n   - employee = 직원 (-ee: 고용되는 사람)\n   - employer = 고용주 (-er: 고용하는 사람)\n   - employment = 고용, 일자리 (명사)\n   - 3초컷: '-ee는 직원, -er은 사장'\n\n## 셀프 체크\n- \"각 부서장이 각자의 매출 수치를\" -> respective\n- \"현명한 결정\" -> sensible\n- \"생산성에 직접적인 영향\" -> (a) effect on\n- \"사업을 확장하다\" -> expand / \"자금을 쓰다\" -> expend\n",
+      "quiz": [
+        {
+          "id": "d3q1",
+          "section": "warmup",
+          "trap": "닮은꼴 3형제 · 오답률 74%",
+          "stem": "Each department head will present _______ sales figures at the morning briefing.",
+          "options": [
+            "respectful",
+            "respective",
+            "respectable",
+            "respecting"
+          ],
+          "answer": 1,
+          "cut": "복수명사 앞 '각자의' → respective.",
+          "explain": "respective는 '각자의, 각각의'로 뒤에 복수명사가 옵니다. respectful은 '존경하는·예의 바른', respectable은 '존경할 만한', respecting은 전치사 '~에 관하여'입니다. 각 부서장이 각자의 매출 수치를 발표한다는 문맥이므로 respective(B)가 정답입니다."
+        },
+        {
+          "id": "d3q2",
+          "section": "warmup",
+          "trap": "뜻 혼동 · 오답률 62%",
+          "stem": "It would be _______ to book the flights early, before the conference rates rise.",
+          "options": [
+            "sensible",
+            "sensitive",
+            "senseless",
+            "sensory"
+          ],
+          "answer": 0,
+          "cut": "'현명한 결정' → sensible. '민감한'은 sensitive.",
+          "explain": "sensible은 '현명한, 분별 있는', sensitive는 '민감한', senseless는 '무의미한·어리석은', sensory는 '감각의'입니다. 항공권을 미리 예약하는 것이 현명하다는 조언 문맥이므로 sensible(A)이 정답입니다."
+        },
+        {
+          "id": "d3q3",
+          "section": "warmup",
+          "trap": "명사 vs 동사 · 오답률 68%",
+          "stem": "The manager's decision had a direct _______ on the team's productivity.",
+          "options": [
+            "affect",
+            "effect",
+            "effective",
+            "effectively"
+          ],
+          "answer": 1,
+          "cut": "a/the + ___ + on → 명사 effect. have an effect on = 영향을 미치다.",
+          "explain": "affect는 동사 '~에 영향을 주다', effect는 명사 '결과·영향'입니다. a direct ___ on 구조에서 관사 a 뒤이므로 명사 effect(B)가 정답. 'have an effect on(~에 영향을 미치다)'로 통째로 기억하세요."
+        },
+        {
+          "id": "d3q4",
+          "section": "drill",
+          "trap": "respectful vs respectable · 오답률 65%",
+          "stem": "All staff members are expected to remain _______ toward customers, even when handling difficult complaints.",
+          "options": [
+            "respectful",
+            "respective",
+            "respectable",
+            "respecting"
+          ],
+          "answer": 0,
+          "cut": "사람을 향해 '예의·존경을 갖춘' → respectful (to/toward).",
+          "explain": "remain 뒤에 오는 형용사 자리이고, toward customers(고객을 향해)라는 방향 표현과 함께 '존경심·예의를 갖춘'이라는 뜻의 respectful(A)이 정답입니다. respective는 '각자의'(뒤에 복수명사), respectable은 '존경할 만한·괜찮은', respecting은 전치사 '~에 관하여'입니다."
+        },
+        {
+          "id": "d3q5",
+          "section": "drill",
+          "trap": "respectable vs respectful · 오답률 61%",
+          "stem": "The restaurant has built a _______ reputation over the years for its fresh ingredients and attentive service.",
+          "options": [
+            "respectful",
+            "respective",
+            "respectable",
+            "respecting"
+          ],
+          "answer": 2,
+          "cut": "'존경할 만한·괜찮은' 평판 → respectable. respectful은 '예의 바른'.",
+          "explain": "a respectable reputation은 '존경할 만한 평판'이라는 뜻으로 수년간 쌓아 온 레스토랑의 좋은 평판을 나타내기에 알맞습니다. respectful은 '존경하는·예의 바른'이라는 뜻으로 사람의 태도를 꾸미고, respective는 '각자의', respecting은 전치사입니다. 따라서 respectable(C)가 정답입니다."
+        },
+        {
+          "id": "d3q6",
+          "section": "drill",
+          "trap": "sensitive vs sensible · 오답률 63%",
+          "stem": "Employees should avoid discussing _______ topics such as politics or religion during business meals.",
+          "options": [
+            "sensible",
+            "sensitive",
+            "senseless",
+            "sensory"
+          ],
+          "answer": 1,
+          "cut": "'민감한 주제' → sensitive topics. '현명한'은 sensible.",
+          "explain": "정치나 종교처럼 다루기 조심스러운 '민감한' 주제라는 문맥이므로 sensitive(B)가 정답입니다. sensible은 '현명한, 분별 있는', senseless는 '무의미한·어리석은', sensory는 '감각의'라는 뜻입니다."
+        },
+        {
+          "id": "d3q7",
+          "section": "drill",
+          "trap": "affect vs effect · 오답률 60%",
+          "stem": "The sudden increase in fuel prices will undoubtedly _______ the company's transportation costs.",
+          "options": [
+            "affect",
+            "effect",
+            "effective",
+            "effectively"
+          ],
+          "answer": 0,
+          "cut": "조동사 will 뒤 동사 → affect(~에 영향을 주다). 명사 effect는 a/the effect on.",
+          "explain": "조동사 will과 부사 undoubtedly 뒤에는 동사 원형이 와야 합니다. affect는 '~에 영향을 주다'라는 타동사로 목적어 the company's transportation costs를 바로 받으므로 affect(A)가 정답입니다. effect는 명사 '결과·영향', effective는 형용사, effectively는 부사입니다."
+        },
+        {
+          "id": "d3q8",
+          "section": "drill",
+          "trap": "expend vs expand · 오답률 62%",
+          "stem": "The committee decided not to _______ additional funds on a project with such uncertain returns.",
+          "options": [
+            "expand",
+            "expend",
+            "expense",
+            "expensive"
+          ],
+          "answer": 1,
+          "cut": "돈·노력을 '쓰다(소비하다)' → expend. 규모를 '확장하다'는 expand.",
+          "explain": "to 뒤에 동사 원형이 오는 자리로, additional funds(추가 자금)를 '쓰다, 소비하다'라는 뜻의 expend(B)가 문맥에 맞습니다. expand는 '확장하다', expense는 명사 '비용', expensive는 형용사 '값비싼'입니다. '돈을 expend, 사업을 expand'로 묶어 기억하세요."
+        },
+        {
+          "id": "d3q9",
+          "section": "drill",
+          "trap": "expand vs expend · 오답률 58%",
+          "stem": "The retailer plans to _______ its operations into three Southeast Asian markets next year.",
+          "options": [
+            "expand",
+            "expend",
+            "expense",
+            "expansion"
+          ],
+          "answer": 0,
+          "cut": "사업·규모를 '확장하다' → expand. '돈을 쓰다'는 expend, 명사는 expansion/expense.",
+          "explain": "plans to 뒤에는 동사 원형이 와야 합니다. 사업 영역을 동남아 3개 시장으로 넓힌다는 문맥이므로 '확장하다'라는 뜻의 expand(A)가 정답입니다. expend는 '소비하다', expense와 expansion은 명사입니다."
+        },
+        {
+          "id": "d3q10",
+          "section": "drill",
+          "trap": "employee vs employer · 오답률 66%",
+          "stem": "Every new _______ is required to complete a confidentiality agreement before receiving access to client files.",
+          "options": [
+            "employee",
+            "employer",
+            "employment",
+            "employ"
+          ],
+          "answer": 0,
+          "cut": "고용되는 사람 '직원'은 employee(-ee), 고용하는 사람은 employer(-er).",
+          "explain": "비밀유지계약서를 작성하고 고객 파일에 접근하는 주체는 '직원'이므로 employee(A)가 정답입니다. employer는 '고용주', employment는 '고용·일자리'라는 명사, employ는 '고용하다'라는 동사입니다. -ee는 당하는 사람(직원), -er은 하는 사람(고용주)으로 구별하세요."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 3 짝꿍 노트 · 닮은꼴 어휘 구별 5쌍",
+        "filename": "Day3_짝꿍노트.md",
+        "content": "# Day 3 · 닮은꼴 어휘 구별 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. respectful / respective / respectable\n   - respectful = 존경·예의를 갖춘 (be respectful to/toward)\n   - respective = 각자의, 각각의 (+ 복수명사: their respective departments)\n   - respectable = 존경할 만한, 괜찮은 (a respectable reputation)\n   - 3초컷: '각자의' -> respective, 뒤에 복수명사가 온다\n\n2. sensible vs sensitive\n   - sensible = 현명한, 분별 있는 (a sensible decision)\n   - sensitive = 민감한 (sensitive to / sensitive topics)\n   - senseless = 무의미한, 어리석은 / sensory = 감각의\n   - 3초컷: '현명한 판단' -> sensible, '민감한 정보·주제' -> sensitive\n\n3. affect vs effect\n   - affect = ~에 영향을 주다 (동사: will affect costs)\n   - effect = 결과, 영향 (명사: have a direct effect on)\n   - effective = 효과적인 / effectively = 효과적으로\n   - 3초컷: 조동사 뒤 동사는 affect, a/the + ___ + on은 명사 effect\n\n4. expand vs expend vs expense\n   - expand = 확장하다 (expand its operations)\n   - expend = 돈·시간·노력을 쓰다, 소비하다 (expend additional funds)\n   - expense = 비용 (명사) / expensive = 값비싼 (형용사)\n   - 3초컷: 규모를 키우면 expand, 돈을 쓰면 expend\n\n5. employ / employee / employer / employment\n   - employ = 고용하다 (동사)\n   - employee = 직원 (-ee: 고용되는 사람)\n   - employer = 고용주 (-er: 고용하는 사람)\n   - employment = 고용, 일자리 (명사)\n   - 3초컷: '-ee는 직원, -er은 사장'\n\n## 셀프 체크\n- \"각 부서장이 각자의 매출 수치를\" -> respective\n- \"현명한 결정\" -> sensible\n- \"생산성에 직접적인 영향\" -> (a) effect on\n- \"사업을 확장하다\" -> expand / \"자금을 쓰다\" -> expend\n",
+        "size": 1835
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "4": {
+      "day": 4,
+      "week": 1,
+      "topic": "분사 함정",
+      "title": "분사 한 끗: -ing vs -ed 5쌍",
+      "summary": "-ing(능동·대상)와 -ed(수동·사람)를 가르는 분사 형용사 5쌍과 분사구문의 주체를 확인해, Part 5 분사 문제를 3초 만에 끊는 날입니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "오늘 배운 분사 짝 1쌍을 골라 '-ing는 능동, -ed는 수동' 기준을 예문과 함께 한 줄로 적어 보세요.",
+      "note_md": "# Day 4 · 분사 한 끗 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. interesting (흥미로운) vs interested (흥미를 느끼는)\n   - The seminar was interesting. (세미나가 흥미롭다) / Guests are interested in the offer. (손님이 관심 있다)\n   - be interested in ~ = ~에 관심이 있다\n   - 3초컷: 사람이 느끼면 interested, 대상이 흥미를 주면 interesting\n\n2. satisfying (만족스러운) vs satisfied (만족한)\n   - a satisfying result (만족스러운 결과) / be satisfied with ~ (~에 만족하다)\n   - 3초컷: 사람 주어 + be satisfied with, 만족감을 주는 대상은 satisfying\n\n3. encouraging (고무적인) vs encouraged (고무된)\n   - encouraging sales figures (고무적인 판매 수치) / be encouraged to do (~하도록 고무되다)\n   - 3초컷: 사람이 용기를 얻으면 encouraged, 분위기·수치는 encouraging\n\n4. disappointing (실망스러운) vs disappointed (실망한)\n   - disappointing earnings (실망스러운 실적) / be disappointed with ~ (~에 실망하다)\n   - 3초컷: 사람의 감정은 -ed, 원인·대상은 -ing\n\n5. concerning (걱정되는·~에 관하여) vs concerned (걱정하는)\n   - a concerning trend (걱정스러운 추세) / be concerned about ~ / questions concerning the policy\n   - 3초컷: 사람이 걱정하면 concerned, 걱정을 주는 대상이나 '~에 관한'은 concerning\n\n## 분사구문 3초컷 공식\n- 주어가 '하는' 일 → -ing (Following the guide, ...)\n- 주어가 '당하는' 일 → -ed (Located near the airport, ... / Based on the data, ... / Written in 1998, ...)\n- be located / be based / be written / be founded → 분사구문은 Located / Based / Written / Founded\n\n## 셀프 체크\n- \"흥미로운 세미나\" → interesting / \"관심 있는 고객\" → interested\n- \"만족스러운 결과\" → satisfying / \"고객은 만족했다\" → be satisfied with\n- \"실망스러운 실적\" → disappointing / \"실망한 직원\" → disappointed\n- \"~에 관한 질문\" → questions concerning\n- \"공항 근처에 위치한\" → Located near the airport\n",
+      "quiz": [
+        {
+          "id": "d4q1",
+          "section": "warmup",
+          "trap": "사물이 주는 감정 · 오답률 71%",
+          "stem": "The seminar on investment strategies was so _______ that many attendees stayed after the session to ask questions.",
+          "options": [
+            "interest",
+            "interesting",
+            "interested",
+            "interestingly"
+          ],
+          "answer": 1,
+          "cut": "세미나가 '흥미롭게 만드는' 대상 → interesting(-ing). 사람이 느끼면 interested.",
+          "explain": "be so ___ that 구문에서 세미나(seminar)가 참석자들에게 흥미를 주는 대상이므로 현재분사 interesting(B)이 정답입니다. interested는 사람이 '흥미를 느끼는' 상태를 나타내고, interest는 명사·동사, interestingly는 부사입니다. 따라서 interesting(B)이 정답입니다."
+        },
+        {
+          "id": "d4q2",
+          "section": "warmup",
+          "trap": "사람이 느끼는 감정 · 오답률 64%",
+          "stem": "Several clients were _______ in the extended warranty program before the promotion ended.",
+          "options": [
+            "interest",
+            "interesting",
+            "interested",
+            "interestingly"
+          ],
+          "answer": 2,
+          "cut": "be interested in = ~에 관심이 있다. 주어가 사람·고객이면 -ed.",
+          "explain": "be interested in은 '~에 관심이 있다'는 굳어진 표현입니다. 주어 Several clients(고객들)가 관심을 느끼는 사람들이므로 과거분사 interested(C)가 정답입니다. interesting은 사물·상황이 '흥미로운'이라는 뜻이고, interest는 동사·명사, interestingly는 부사입니다. 따라서 interested(C)가 정답입니다."
+        },
+        {
+          "id": "d4q3",
+          "section": "warmup",
+          "trap": "be satisfied with · 오답률 68%",
+          "stem": "The manager was _______ with the quality of the prototype and approved mass production immediately.",
+          "options": [
+            "satisfy",
+            "satisfying",
+            "satisfactory",
+            "satisfied"
+          ],
+          "answer": 3,
+          "cut": "be satisfied with = ~에 만족하다. 주어가 사람이면 -ed.",
+          "explain": "be satisfied with는 '~에 만족하다'라는 표현으로, 주어 The manager(사람)가 만족을 느끼는 주체이므로 satisfied(D)가 정답입니다. satisfying은 '만족스러운' 대상, satisfactory는 '만족스러운·충분한'이라는 형용사, satisfy는 '만족시키다'라는 동사입니다. 따라서 satisfied(D)가 정답입니다."
+        },
+        {
+          "id": "d4q4",
+          "section": "drill",
+          "trap": "encouraging vs encouraged · 오답률 63%",
+          "stem": "The survey results were not _______ enough to convince the board to approve the expansion.",
+          "options": [
+            "encourage",
+            "encouraging",
+            "encouraged",
+            "encouragingly"
+          ],
+          "answer": 1,
+          "cut": "결과·수치가 '고무적인' → encouraging(-ing). 사람이 '고무된'은 encouraged.",
+          "explain": "설문 결과(results)가 이사회를 설득할 만큼 '고무적인'지 말하는 문맥이므로 현재분사 encouraging(B)이 정답입니다. encouraged는 사람이 '고무된, 용기를 얻은' 상태를 나타냅니다. encourage는 동사, encouragingly는 부사입니다. 따라서 encouraging(B)이 정답입니다."
+        },
+        {
+          "id": "d4q5",
+          "section": "drill",
+          "trap": "be encouraged to do · 오답률 60%",
+          "stem": "New employees are often _______ to suggest improvements during their first month on the job.",
+          "options": [
+            "encourage",
+            "encouraging",
+            "encouraged",
+            "encouragement"
+          ],
+          "answer": 2,
+          "cut": "be encouraged to + 동사원형 = ~하도록 고무되다. 주어가 사람.",
+          "explain": "be encouraged to do는 '~하도록 장려되다, 고무되다'라는 표현입니다. 주어 New employees(사람)가 용기를 얻는 대상이므로 과거분사 encouraged(C)가 정답입니다. encouraging은 사물이 '고무적인'이라는 뜻이고, encourage는 동사, encouragement는 명사입니다. 따라서 encouraged(C)가 정답입니다."
+        },
+        {
+          "id": "d4q6",
+          "section": "drill",
+          "trap": "실망스러운 실적 · 오답률 65%",
+          "stem": "The company reported _______ fourth-quarter earnings, which fell well below analysts' expectations and caused the stock to fall.",
+          "options": [
+            "disappoint",
+            "disappointing",
+            "disappointed",
+            "disappointment"
+          ],
+          "answer": 1,
+          "cut": "실적·결과가 '실망스러운' → disappointing(-ing). 사람이 '실망한'은 disappointed.",
+          "explain": "명사 earnings(실적)를 꾸미며 '실망스러운'이라는 뜻이 필요한 자리이므로 현재분사 disappointing(B)이 정답입니다. disappointed는 사람이 '실망한' 상태를 나타내고, disappoint는 동사, disappointment는 명사입니다. 따라서 disappointing(B)이 정답입니다."
+        },
+        {
+          "id": "d4q7",
+          "section": "drill",
+          "trap": "be disappointed with · 오답률 62%",
+          "stem": "Customers were clearly _______ with the long delivery delay, and many asked for refunds.",
+          "options": [
+            "disappoint",
+            "disappointing",
+            "disappointed",
+            "disappointedly"
+          ],
+          "answer": 2,
+          "cut": "사람 주어 + be disappointed with = ~에 실망한.",
+          "explain": "주어 Customers(사람들)가 배송 지연에 실망을 느끼는 주체이므로 과거분사 disappointed(C)가 정답입니다. with와 함께 be disappointed with(~에 실망하다) 패턴을 이룹니다. disappointing은 대상이 '실망스러운'이라는 뜻이고, disappoint는 동사, disappointedly는 부사입니다. 따라서 disappointed(C)가 정답입니다."
+        },
+        {
+          "id": "d4q8",
+          "section": "drill",
+          "trap": "concerned views · 오답률 61%",
+          "stem": "Economists have expressed _______ views about the rapid rise in housing prices.",
+          "options": [
+            "concern",
+            "concerning",
+            "concerned",
+            "concernedly"
+          ],
+          "answer": 2,
+          "cut": "사람(Economists)이 '걱정하는' → concerned. 대상이 '걱정되는'은 concerning.",
+          "explain": "Economists(사람들)가 주택 가격 급등에 대해 '걱정하는' 시각을 표했다는 문맥이므로 과거분사 concerned(C)가 정답입니다. concerning은 사물이 '걱정스러운'이라는 뜻이거나 '~에 관하여'라는 전치사로 쓰입니다. concern은 동사·명사, concernedly는 부사입니다. 따라서 concerned(C)가 정답입니다."
+        },
+        {
+          "id": "d4q9",
+          "section": "drill",
+          "trap": "전치사 concerning · 오답률 58%",
+          "stem": "Please direct any questions _______ the new overtime policy to the human resources department.",
+          "options": [
+            "concern",
+            "concerning",
+            "concerned",
+            "to concern"
+          ],
+          "answer": 1,
+          "cut": "'~에 관한' = 전치사 concerning. 명사 뒤에서 꾸미는 자리.",
+          "explain": "명사 questions 뒤에서 '~에 관한'이라는 뜻으로 명사를 꾸미는 전치사 concerning(B)이 정답입니다. concerning은 '걱정되는'이라는 분사 형용사로도 쓰이지만, 여기서는 questions concerning(~에 관한 질문) 구조의 전치사입니다. concerned는 '걱정하는' 형용사, concern은 동사·명사, to concern은 부정사입니다. 따라서 concerning(B)이 정답입니다."
+        },
+        {
+          "id": "d4q10",
+          "section": "drill",
+          "trap": "분사구문 수동 · 오답률 66%",
+          "stem": "_______ near the international airport, the hotel is a popular choice for business travelers on tight schedules.",
+          "options": [
+            "Locate",
+            "Located",
+            "Locating",
+            "To locate"
+          ],
+          "answer": 1,
+          "cut": "호텔이 '위치해진' → 과거분사 Located. be located in/near.",
+          "explain": "분사구문의 주어 the hotel이 공항 근처에 '위치해 있는' 수동 관계이므로 과거분사 Located(B)가 정답입니다. be located near/in(~에 위치하다)로 쓰이는 수동 표현을 분사구문으로 줄인 형태입니다. Locating은 능동의 현재분사, Locate는 동사 원형, To locate는 부정사입니다. 따라서 Located(B)가 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 4 짝꿍 노트 · 분사 한 끗 5쌍",
+        "filename": "Day4_짝꿍노트.md",
+        "content": "# Day 4 · 분사 한 끗 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. interesting (흥미로운) vs interested (흥미를 느끼는)\n   - The seminar was interesting. (세미나가 흥미롭다) / Guests are interested in the offer. (손님이 관심 있다)\n   - be interested in ~ = ~에 관심이 있다\n   - 3초컷: 사람이 느끼면 interested, 대상이 흥미를 주면 interesting\n\n2. satisfying (만족스러운) vs satisfied (만족한)\n   - a satisfying result (만족스러운 결과) / be satisfied with ~ (~에 만족하다)\n   - 3초컷: 사람 주어 + be satisfied with, 만족감을 주는 대상은 satisfying\n\n3. encouraging (고무적인) vs encouraged (고무된)\n   - encouraging sales figures (고무적인 판매 수치) / be encouraged to do (~하도록 고무되다)\n   - 3초컷: 사람이 용기를 얻으면 encouraged, 분위기·수치는 encouraging\n\n4. disappointing (실망스러운) vs disappointed (실망한)\n   - disappointing earnings (실망스러운 실적) / be disappointed with ~ (~에 실망하다)\n   - 3초컷: 사람의 감정은 -ed, 원인·대상은 -ing\n\n5. concerning (걱정되는·~에 관하여) vs concerned (걱정하는)\n   - a concerning trend (걱정스러운 추세) / be concerned about ~ / questions concerning the policy\n   - 3초컷: 사람이 걱정하면 concerned, 걱정을 주는 대상이나 '~에 관한'은 concerning\n\n## 분사구문 3초컷 공식\n- 주어가 '하는' 일 → -ing (Following the guide, ...)\n- 주어가 '당하는' 일 → -ed (Located near the airport, ... / Based on the data, ... / Written in 1998, ...)\n- be located / be based / be written / be founded → 분사구문은 Located / Based / Written / Founded\n\n## 셀프 체크\n- \"흥미로운 세미나\" → interesting / \"관심 있는 고객\" → interested\n- \"만족스러운 결과\" → satisfying / \"고객은 만족했다\" → be satisfied with\n- \"실망스러운 실적\" → disappointing / \"실망한 직원\" → disappointed\n- \"~에 관한 질문\" → questions concerning\n- \"공항 근처에 위치한\" → Located near the airport\n",
+        "size": 2113
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "5": {
+      "day": 5,
+      "week": 1,
+      "topic": "혼동 동사",
+      "title": "목적어 하나로 갈리는 혼동 동사 5쌍",
+      "summary": "raise vs rise, lay vs lie, set vs sit, borrow vs lend, remind vs remember — 목적어 유무와 방향 하나로 갈리는 혼동 동사를 10문항으로 완전히 분리합니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "오늘 배운 혼동 동사 중 목적어 유무로 갈리는 짝 1개를 골라 실제 문장으로 한 줄 적어 보세요.",
+      "note_md": "# Day 5 · 혼동 동사 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. raise (타동사: ~을 올리다·인상하다) vs rise (자동사: 오르다)\n   - The bank raised interest rates. (목적어 있음) / Prices rose sharply. (목적어 없음)\n   - raise a question (질문을 제기하다) / raise awareness (인식을 높이다)\n   - 3초컷: 뒤에 '~을' 목적어가 있으면 raise, 없으면 rise\n\n2. lay (타동사: ~을 놓다·두다) vs lie (자동사: 눕다·놓여 있다)\n   - Lay the files on the desk. / The files are lying on the desk.\n   - lay–laid–laid (놓다) vs lie–lay–lain (놓여 있다), lie–lied–lied (거짓말하다)\n   - 3초컷: '~을 놓다'면 lay, 스스로 놓여 있으면 lie\n\n3. set (타동사: ~을 두다·설정하다) vs sit (자동사: 앉다)\n   - set the alarm / set a deadline / The files are sitting on the desk.\n   - 3초컷: 목적어를 받으면 set, 사람이 앉으면 sit\n\n4. borrow (~을 빌리다) vs lend (~에게 빌려주다)\n   - borrow a book from the library / lend a book to a friend\n   - lend–lent–lent / borrow + from, lend + to\n   - 3초컷: from이면 borrow, to이면 lend\n\n5. remind (~에게 상기시키다) vs remember (~을 기억하다)\n   - remind A of B / remind A to do / remember the password\n   - 3초컷: 사람 목적어 뒤에 of·to가 오면 remind, '내가 기억'하면 remember\n\n## 셀프 체크\n- \"금리를 올리다\" → raise / \"금리가 오르다\" → rise\n- \"파일을 책상에 놓다\" → lay / \"파일이 놓여 있다\" → lie\n- \"경보를 설정하다\" → set\n- \"도서관에서 빌리다\" → borrow / \"친구에게 빌려주다\" → lend\n- \"회의 시간을 상기시키다\" → remind Ms. Park of the meeting time\n",
+      "quiz": [
+        {
+          "id": "d5q1",
+          "section": "warmup",
+          "trap": "타동사 raise · 오답률 69%",
+          "stem": "The central bank announced plans to _______ interest rates by a quarter-point next month.",
+          "options": [
+            "raise",
+            "rise",
+            "arise",
+            "be risen"
+          ],
+          "answer": 0,
+          "cut": "뒤에 목적어 interest rates → 타동사 raise. 목적어가 없으면 rise.",
+          "explain": "to 뒤에 동사 원형이 오는 자리이며, 뒤에 목적어 interest rates(금리를)가 있으므로 타동사 raise(A)가 정답입니다. rise는 자동사로 목적어를 받지 못하고, arise는 '발생하다', be risen은 수동태로 어색합니다. '금리를 인상하다'는 raise interest rates로 기억하세요. 따라서 raise(A)가 정답입니다."
+        },
+        {
+          "id": "d5q2",
+          "section": "warmup",
+          "trap": "자동사 rise · 오답률 63%",
+          "stem": "Housing prices in the city are expected to _______ sharply during the second half of the year.",
+          "options": [
+            "raise",
+            "rise",
+            "arise",
+            "lift"
+          ],
+          "answer": 1,
+          "cut": "목적어 없는 '오르다' → 자동사 rise. '~을 올리다'는 raise.",
+          "explain": "주어 Housing prices 뒤에 목적어 없이 '오르다'라는 뜻이 필요하므로 자동사 rise(B)가 정답입니다. raise는 타동사라 목적어가 필요하고, arise는 '일어나다·발생하다', lift는 '~을 들어 올리다'라는 타동사입니다. 따라서 rise(B)가 정답입니다."
+        },
+        {
+          "id": "d5q3",
+          "section": "warmup",
+          "trap": "타동사 lay · 오답률 67%",
+          "stem": "Before leaving for the conference, please make sure to _______ your presentation files on the front desk.",
+          "options": [
+            "lie",
+            "lay",
+            "lain",
+            "lying"
+          ],
+          "answer": 1,
+          "cut": "뒤에 목적어 your files → '~을 놓다' lay. '눕다·놓여 있다'는 lie.",
+          "explain": "to 뒤에 동사 원형이 오고, 목적어 your presentation files(발표 파일을)가 바로 뒤에 있으므로 타동사 lay(B)가 정답입니다. lie는 자동사로 '눕다·놓여 있다'라는 뜻이고, lain은 lie의 과거분사, lying은 현재분사입니다. '~을 놓다'는 lay–laid–laid로 익히세요. 따라서 lay(B)가 정답입니다."
+        },
+        {
+          "id": "d5q4",
+          "section": "drill",
+          "trap": "자동사 lie · 오답률 64%",
+          "stem": "Several confidential documents were found _______ on a table in the empty meeting room.",
+          "options": [
+            "laid",
+            "lain",
+            "lying",
+            "laying"
+          ],
+          "answer": 2,
+          "cut": "문서가 스스로 '놓여 있는' 상태 → lying. '~을 놓아둔'은 laid.",
+          "explain": "find + 목적어 + 현재분사 구문으로, 문서들이 탁자 위에 '놓여 있는' 상태를 나타내야 하므로 자동사 lie의 현재분사 lying(C)이 정답입니다. laid는 '~을 놓았다'는 타동사의 과거분사, lain은 lie의 과거분사, laying은 '~을 놓는 중인'이라는 타동사 lay의 현재분사입니다. 따라서 lying(C)이 정답입니다."
+        },
+        {
+          "id": "d5q5",
+          "section": "drill",
+          "trap": "타동사 set · 오답률 61%",
+          "stem": "The supervisor asked the technician to _______ the alarm system before testing the fire doors.",
+          "options": [
+            "sit",
+            "seat",
+            "set",
+            "settle"
+          ],
+          "answer": 2,
+          "cut": "'~을 설정하다·두다' → 타동사 set. '앉다'는 sit.",
+          "explain": "to 뒤에 동사 원형이 오고 목적어 the alarm system(경보 시스템을)이 있으므로 '설정하다·두다'라는 타동사 set(C)이 정답입니다. sit은 자동사 '앉다', seat는 '~을 앉히다'라는 타동사, settle은 '정착하다·해결하다'라는 뜻입니다. 따라서 set(C)이 정답입니다."
+        },
+        {
+          "id": "d5q6",
+          "section": "drill",
+          "trap": "borrow vs lend · 오답률 66%",
+          "stem": "Visitors are welcome to _______ reference books from the company library for up to two weeks.",
+          "options": [
+            "borrow",
+            "lend",
+            "rent",
+            "loan"
+          ],
+          "answer": 0,
+          "cut": "from the library = '빌리다' → borrow. '빌려주다'는 lend.",
+          "explain": "도서관에서(from the company library) 책을 '빌리다'라는 문맥이므로 borrow(A)가 정답입니다. lend는 '~에게 빌려주다'(lend a book to someone)로 방향이 반대이고, rent는 보통 돈을 내고 임대하다, loan은 '대출금·대출하다'로 주로 쓰입니다. from이 보이면 borrow로 기억하세요. 따라서 borrow(A)가 정답입니다."
+        },
+        {
+          "id": "d5q7",
+          "section": "drill",
+          "trap": "lend + 사람 + 사물 · 오답률 62%",
+          "stem": "The bank agreed to _______ the small business an additional 50 million won for equipment upgrades.",
+          "options": [
+            "borrow",
+            "lend",
+            "owe",
+            "rent"
+          ],
+          "answer": 1,
+          "cut": "은행이 사업체'에게' 빌려주다 → lend A B. '빌리다'는 borrow.",
+          "explain": "은행이 그 사업체에게 추가 자금을 '빌려주다'라는 문맥이고, lend + 사람 + 사물(lend the business an additional 50 million won) 구조이므로 lend(B)가 정답입니다. borrow는 '빌리다'로 주어가 받는 쪽일 때 쓰며, owe는 '빚지다', rent는 '임대하다'입니다. 따라서 lend(B)가 정답입니다."
+        },
+        {
+          "id": "d5q8",
+          "section": "drill",
+          "trap": "remind A of B · 오답률 68%",
+          "stem": "Please _______ Ms. Park of the meeting time change before she leaves the office.",
+          "options": [
+            "remember",
+            "remind",
+            "recall",
+            "memorize"
+          ],
+          "answer": 1,
+          "cut": "사람 목적어 + of → remind A of B (~에게 상기시키다).",
+          "explain": "remind A of B는 'A에게 B를 상기시키다'라는 표현으로, 사람 목적어 Ms. Park과 전치사 of가 함께 있으므로 remind(B)가 정답입니다. remember는 '기억하다', recall은 '회상하다·기억해내다', memorize는 '암기하다'라는 뜻으로 모두 직접 목적어를 받습니다. 따라서 remind(B)가 정답입니다."
+        },
+        {
+          "id": "d5q9",
+          "section": "drill",
+          "trap": "remember vs remind · 오답률 60%",
+          "stem": "I can't _______ where I left the spare office key after the meeting.",
+          "options": [
+            "remind",
+            "remember",
+            "memorize",
+            "recall to"
+          ],
+          "answer": 1,
+          "cut": "'내가 기억하다' → remember. '~에게 상기시키다'는 remind.",
+          "explain": "주어 I가 열쇠를 어디에 두었는지 '기억하다'라는 문맥이므로 remember(B)가 정답입니다. remind는 '~에게 상기시키다'로 사람 목적어가 필요하며, memorize는 '암기하다', recall to는 어색한 표현입니다. 내가 기억하는 것은 remember, 남에게 알려주는 것은 remind로 구별하세요. 따라서 remember(B)가 정답입니다."
+        },
+        {
+          "id": "d5q10",
+          "section": "drill",
+          "trap": "raise vs arouse · 오답률 59%",
+          "stem": "The new filing cabinet is too heavy to _______ on the top shelf without help.",
+          "options": [
+            "raise",
+            "rise",
+            "arise",
+            "arouse"
+          ],
+          "answer": 0,
+          "cut": "무거운 캐비닛을 '들어 올리다' → 타동사 raise.",
+          "explain": "to 뒤에 동사 원형이 오고 목적어 the new filing cabinet이 앞에 있으므로 '들어 올리다'라는 타동사 raise(A)가 정답입니다. rise는 자동사, arise는 '발생하다', arouse는 '감정을 불러일으키다'로 주로 감정·관심을 목적어로 받습니다. 따라서 raise(A)가 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 5 짝꿍 노트 · 혼동 동사 5쌍",
+        "filename": "Day5_짝꿍노트.md",
+        "content": "# Day 5 · 혼동 동사 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. raise (타동사: ~을 올리다·인상하다) vs rise (자동사: 오르다)\n   - The bank raised interest rates. (목적어 있음) / Prices rose sharply. (목적어 없음)\n   - raise a question (질문을 제기하다) / raise awareness (인식을 높이다)\n   - 3초컷: 뒤에 '~을' 목적어가 있으면 raise, 없으면 rise\n\n2. lay (타동사: ~을 놓다·두다) vs lie (자동사: 눕다·놓여 있다)\n   - Lay the files on the desk. / The files are lying on the desk.\n   - lay–laid–laid (놓다) vs lie–lay–lain (놓여 있다), lie–lied–lied (거짓말하다)\n   - 3초컷: '~을 놓다'면 lay, 스스로 놓여 있으면 lie\n\n3. set (타동사: ~을 두다·설정하다) vs sit (자동사: 앉다)\n   - set the alarm / set a deadline / The files are sitting on the desk.\n   - 3초컷: 목적어를 받으면 set, 사람이 앉으면 sit\n\n4. borrow (~을 빌리다) vs lend (~에게 빌려주다)\n   - borrow a book from the library / lend a book to a friend\n   - lend–lent–lent / borrow + from, lend + to\n   - 3초컷: from이면 borrow, to이면 lend\n\n5. remind (~에게 상기시키다) vs remember (~을 기억하다)\n   - remind A of B / remind A to do / remember the password\n   - 3초컷: 사람 목적어 뒤에 of·to가 오면 remind, '내가 기억'하면 remember\n\n## 셀프 체크\n- \"금리를 올리다\" → raise / \"금리가 오르다\" → rise\n- \"파일을 책상에 놓다\" → lay / \"파일이 놓여 있다\" → lie\n- \"경보를 설정하다\" → set\n- \"도서관에서 빌리다\" → borrow / \"친구에게 빌려주다\" → lend\n- \"회의 시간을 상기시키다\" → remind Ms. Park of the meeting time\n",
+        "size": 1754
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "6": {
+      "day": 6,
+      "week": 1,
+      "topic": "부사 함정",
+      "title": "형용사와 모양이 같은 부사 5쌍",
+      "summary": "hard vs hardly, late vs lately, near vs nearly, high vs highly, most vs mostly — 뜻이 뒤집히거나 미묘하게 갈리는 부사 5쌍을 문맥으로 구별합니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "뜻이 완전히 달라지는 부사 짝 1개를 골라 혼동하기 쉬운 예문과 함께 한 줄로 적어 보세요.",
+      "note_md": "# Day 6 · 부사 한 끗 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. hard (열심히·세게) vs hardly (거의 ~않다)\n   - work hard / It hardly matters. / hardly any time\n   - 3초컷: '열심히'면 hard, '거의 ~않다'면 hardly\n\n2. late (늦게) vs lately (최근에)\n   - arrive late / Have you seen him lately?\n   - 3초컷: '늦게'면 late, '최근에'면 lately\n\n3. near (가까이) vs nearly (거의)\n   - stay near the entrance / nearly finished\n   - 3초컷: '가까이'면 near, '거의'면 nearly\n\n4. high (높이) vs highly (매우·높이 평가하여)\n   - fly high / highly recommend / be highly regarded\n   - 3초컷: 눈에 보이는 높이는 high, '매우·대단히'면 highly\n\n5. most (가장) vs mostly (대부분·주로)\n   - the most popular / mostly based on facts\n   - 3초컷: '가장'이면 most, '대부분'이면 mostly\n\n## 셀프 체크\n- \"열심히 일하다\" → work hard / \"거의 없다\" → hardly any\n- \"늦게 도착하다\" → arrive late / \"최근에\" → lately\n- \"거의 끝났다\" → nearly finished\n- \"매우 추천하다\" → highly recommend\n- \"대부분 ~이다\" → be mostly\n",
+      "quiz": [
+        {
+          "id": "d6q1",
+          "section": "warmup",
+          "trap": "hard vs hardly · 오답률 70%",
+          "stem": "The team worked _______ to complete the client's order before the holiday weekend.",
+          "options": [
+            "hard",
+            "hardly",
+            "hardy",
+            "hardness"
+          ],
+          "answer": 0,
+          "cut": "'열심히 일하다' → work hard. hardly는 '거의 ~않다'.",
+          "explain": "동사 worked를 꾸미며 '열심히'라는 뜻이 필요한 자리이므로 hard(A)가 정답입니다. hardly는 '거의 ~않다'라는 부정의 뜻이라 '주말 전에 주문을 끝내려고 거의 일하지 않았다'가 되어 문맥과 정반대입니다. hardy는 '강인한' 형용사, hardness는 명사입니다. 따라서 hard(A)가 정답입니다."
+        },
+        {
+          "id": "d6q2",
+          "section": "warmup",
+          "trap": "hardly = 거의 ~않다 · 오답률 66%",
+          "stem": "The company's sales have _______ recovered from the drop caused by the supply shortage.",
+          "options": [
+            "hard",
+            "hardly",
+            "harder",
+            "hardest"
+          ],
+          "answer": 1,
+          "cut": "'거의 회복하지 못했다' → hardly recovered. hard는 '열심히·세게'.",
+          "explain": "공급 부족으로 인한 매출 하락에서 '거의 회복하지 못했다'라는 문맥이 자연스러우므로 '거의 ~않다'라는 뜻의 hardly(B)가 정답입니다. hard는 '열심히·세게'라는 부사, harder와 hardest는 비교급·최상급입니다. 부정의 의미를 살리는 hardly를 기억하세요. 따라서 hardly(B)가 정답입니다."
+        },
+        {
+          "id": "d6q3",
+          "section": "warmup",
+          "trap": "late vs lately · 오답률 65%",
+          "stem": "Ms. Park arrived _______ to the presentation because her train was delayed for thirty minutes.",
+          "options": [
+            "late",
+            "lately",
+            "later",
+            "latest"
+          ],
+          "answer": 0,
+          "cut": "'늦게 도착하다' → arrived late. lately는 '최근에'.",
+          "explain": "기차가 30분 지연되어 발표에 '늦게' 도착했다는 문맥이므로 late(A)가 정답입니다. lately는 '최근에'라는 뜻이라 문맥에 맞지 않습니다. later는 '나중에', latest는 '가장 최근의·최신의'라는 뜻입니다. 따라서 late(A)가 정답입니다."
+        },
+        {
+          "id": "d6q4",
+          "section": "drill",
+          "trap": "lately = 최근에 · 오답률 60%",
+          "stem": "Have you had a chance to review the revised contract _______?",
+          "options": [
+            "late",
+            "lately",
+            "later",
+            "hardly"
+          ],
+          "answer": 1,
+          "cut": "현재완료 + '최근에' → lately. '늦게'는 late.",
+          "explain": "현재완료 Have you had와 함께 '최근에, 요즘'이라는 뜻이 필요한 자리이므로 lately(B)가 정답입니다. late는 '늦게', later는 '나중에', hardly는 '거의 ~않다'라는 뜻입니다. lately는 recently와 바꿔 쓸 수 있다고 기억하세요. 따라서 lately(B)가 정답입니다."
+        },
+        {
+          "id": "d6q5",
+          "section": "drill",
+          "trap": "near vs nearly · 오답률 63%",
+          "stem": "The two offices are _______ enough that employees can walk between them in five minutes.",
+          "options": [
+            "near",
+            "nearly",
+            "nearby",
+            "nearest"
+          ],
+          "answer": 0,
+          "cut": "enough 앞 '가까운' → near. nearly는 '거의'.",
+          "explain": "enough가 뒤에서 형용사·부사를 꾸미는 구조로, 두 사무실이 걸어갈 수 있을 만큼 '가까운' 위치에 있다는 뜻이므로 near(A)가 정답입니다. nearly는 '거의'라는 부사라 '충분히 거의'라는 어색한 의미가 됩니다. nearby는 '근처에·인근의', nearest는 최상급입니다. 따라서 near(A)가 정답입니다."
+        },
+        {
+          "id": "d6q6",
+          "section": "drill",
+          "trap": "nearly = 거의 · 오답률 68%",
+          "stem": "The construction project is _______ complete, and the building should open to tenants next month.",
+          "options": [
+            "near",
+            "nearly",
+            "nearby",
+            "nearer"
+          ],
+          "answer": 1,
+          "cut": "형용사 complete 앞 '거의' → nearly. '가까이'는 near.",
+          "explain": "형용사 complete(완료된)를 꾸미며 '거의'라는 뜻이 필요한 자리이므로 nearly(B)가 정답입니다. near는 '가까이'라는 부사·전치사·형용사이고, nearby는 '근처에', nearer는 비교급입니다. almost와 바꿔 쓸 수 있는 nearly로 기억하세요. 따라서 nearly(B)가 정답입니다."
+        },
+        {
+          "id": "d6q7",
+          "section": "drill",
+          "trap": "highly = 매우 · 오답률 64%",
+          "stem": "The airline is _______ recommended by business travelers for its punctual service and spacious seats.",
+          "options": [
+            "high",
+            "highly",
+            "higher",
+            "highest"
+          ],
+          "answer": 1,
+          "cut": "recommend 앞 '매우·높이' → highly. 눈에 보이는 높이는 high.",
+          "explain": "과거분사 recommended를 꾸미며 '매우, 높이'라는 추상적인 뜻이 필요한 자리이므로 highly(B)가 정답입니다. high는 물리적으로 '높이'라는 부사로 쓰여 '높게 추천받다'라는 어색한 의미가 되고, higher·highest는 비교급·최상급입니다. 따라서 highly(B)가 정답입니다."
+        },
+        {
+          "id": "d6q8",
+          "section": "drill",
+          "trap": "high = 높이 · 오답률 59%",
+          "stem": "The drone can fly _______ above the construction site to capture aerial images.",
+          "options": [
+            "high",
+            "highly",
+            "higher than",
+            "height"
+          ],
+          "answer": 0,
+          "cut": "물리적 '높이' 날다 → fly high. '매우'는 highly.",
+          "explain": "동사 fly를 꾸미며 물리적인 높이를 나타내므로 high(A)가 정답입니다. highly는 '매우·높이 평가하여'라는 추상적인 뜻이라 '매우 날다'가 되어 어색합니다. higher than은 비교급(뒤에 비교 대상 필요), height는 명사입니다. 따라서 high(A)가 정답입니다."
+        },
+        {
+          "id": "d6q9",
+          "section": "drill",
+          "trap": "mostly = 대부분 · 오답률 62%",
+          "stem": "The training materials are _______ based on actual customer service cases handled last year.",
+          "options": [
+            "most",
+            "mostly",
+            "almost",
+            "much"
+          ],
+          "answer": 1,
+          "cut": "'대부분·주로 ~이다' → mostly. '가장'은 most.",
+          "explain": "교육 자료가 '대부분' 작년 고객 응대 사례를 바탕으로 한다는 뜻이므로 mostly(B)가 정답입니다. most는 '가장'이라는 최상급 또는 '대부분의'라는 한정사로 쓰여 문맥에 맞지 않고, almost는 '거의'라는 뜻으로 '거의 ~을 바탕으로 한다'가 되어 어색합니다. much는 '매우·많이'라는 뜻입니다. 따라서 mostly(B)가 정답입니다."
+        },
+        {
+          "id": "d6q10",
+          "section": "drill",
+          "trap": "most + 형용사 = 최상급 · 오답률 55%",
+          "stem": "This year's survey showed that customer satisfaction is the _______ important factor for repeat purchases.",
+          "options": [
+            "most",
+            "mostly",
+            "almost",
+            "nearly"
+          ],
+          "answer": 0,
+          "cut": "the ___ important = 최상급 → most. '대부분'은 mostly.",
+          "explain": "the ___ important라는 최상급 구조에서 형용사 important 앞에는 most(A)가 와야 합니다. mostly는 '대부분', almost와 nearly는 '거의'라는 뜻으로 최상급을 만들지 못합니다. 따라서 most(A)가 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 6 짝꿍 노트 · 부사 한 끗 5쌍",
+        "filename": "Day6_짝꿍노트.md",
+        "content": "# Day 6 · 부사 한 끗 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. hard (열심히·세게) vs hardly (거의 ~않다)\n   - work hard / It hardly matters. / hardly any time\n   - 3초컷: '열심히'면 hard, '거의 ~않다'면 hardly\n\n2. late (늦게) vs lately (최근에)\n   - arrive late / Have you seen him lately?\n   - 3초컷: '늦게'면 late, '최근에'면 lately\n\n3. near (가까이) vs nearly (거의)\n   - stay near the entrance / nearly finished\n   - 3초컷: '가까이'면 near, '거의'면 nearly\n\n4. high (높이) vs highly (매우·높이 평가하여)\n   - fly high / highly recommend / be highly regarded\n   - 3초컷: 눈에 보이는 높이는 high, '매우·대단히'면 highly\n\n5. most (가장) vs mostly (대부분·주로)\n   - the most popular / mostly based on facts\n   - 3초컷: '가장'이면 most, '대부분'이면 mostly\n\n## 셀프 체크\n- \"열심히 일하다\" → work hard / \"거의 없다\" → hardly any\n- \"늦게 도착하다\" → arrive late / \"최근에\" → lately\n- \"거의 끝났다\" → nearly finished\n- \"매우 추천하다\" → highly recommend\n- \"대부분 ~이다\" → be mostly\n",
+        "size": 1155
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "7": {
+      "day": 7,
+      "week": 1,
+      "topic": "주간 누적 모의고사",
+      "title": "1주차 누적 모의고사 (20문항)",
+      "summary": "Day 1–6에서 배운 철자·품사·닮은꼴 어휘·분사·혼동 동사·부사 함정을 20문항 누적 모의고사로 총점검합니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "1주차 모의고사에서 틀린 문항 중 하나를 골라, 어떤 함정 유형이었는지와 3초컷 기준을 한 줄로 적어 보세요.",
+      "note_md": "# Day 7 · 1주차 누적 모의고사 총복습 노트 5쌍\n\n## 오늘의 3초컷 5쌍 (Day 1–6 총정리)\n1. complimentary (무료의) vs complementary (상호 보완적인)\n   - complimentary shuttle = 무료 셔틀 / complementary skills = 서로 보완하는 기술\n   - 3초컷: 공짜는 complimentary(i), 짝꿍은 complementary(e)\n\n2. economic (경제의) vs economical (비용이 절약되는)\n   - economic growth / more economical than = 절약되는\n   - 3초컷: more + ___ + than 비용 절감 문맥 → economical\n\n3. respective (각자의) vs respectful (존경하는) vs respectable (존경할 만한)\n   - their respective departments / be respectful toward / a respectable reputation\n   - 3초컷: '각자의'는 respective, '예의 바른'은 respectful, '존경할 만한'은 respectable\n\n4. interesting (흥미로운) vs interested (흥미를 느끼는)\n   - The workshop was interesting. / Clients are interested in the program.\n   - 3초컷: 대상이 흥미를 주면 -ing, 사람이 느끼면 -ed\n\n5. raise (타동사: ~을 올리다) vs rise (자동사: 오르다)\n   - raise the bus fare / prices rise\n   - 3초컷: 목적어가 있으면 raise, 없으면 rise\n\n## 모의고사 풀이 순서 3초컷\n- 빈칸 앞뒤의 '품사 자리' → '목적어 유무' → '뜻' 순으로 먼저 확인\n- 찜찜한 선택지는 1번 규칙으로 탈락시킨다: 공짜 i, 절약 economical, 각자 respective\n\n## 셀프 체크\n- \"무료 셔틀\" → complimentary / \"보완하는\" → complementary\n- \"절약되는 조명\" → economical\n- \"각자의 분야\" → respective\n- \"흥미로운 워크숍\" → interesting\n- \"요금을 인상하다\" → raise\n",
+      "quiz": [
+        {
+          "id": "d7q1",
+          "section": "drill",
+          "trap": "철자 한 끗 · 오답률 71%",
+          "stem": "Guests staying at the Grand Hotel receive a _______ shuttle service to the airport every hour.",
+          "options": [
+            "complementary",
+            "complimentary",
+            "compliance",
+            "complicated"
+          ],
+          "answer": 1,
+          "cut": "무료 서비스 → i가 들어간 complimentary. '보완'은 complementary(e).",
+          "explain": "호텔 투숙객이 무료로 공항 셔틀을 이용한다는 문맥이므로 '무료의'라는 뜻의 complimentary(B)가 정답입니다. complementary는 '상호 보완적인'이라는 뜻이라 무료 서비스와 맞지 않습니다. compliance는 '준수', complicated는 '복잡한'입니다. 공짜는 complimentary(i)로 기억하세요. 따라서 complimentary(B)가 정답입니다."
+        },
+        {
+          "id": "d7q2",
+          "section": "drill",
+          "trap": "a/o 한 끗 · 오답률 65%",
+          "stem": "The board decided to _______ the merger proposal after reviewing the financial projections.",
+          "options": [
+            "adapt",
+            "adopt",
+            "adept",
+            "adoptive"
+          ],
+          "answer": 1,
+          "cut": "제안을 '채택하다' → adopt. '적응하다'는 adapt to.",
+          "explain": "합병 제안을 '채택하다'라는 뜻이므로 타동사 adopt(B)가 정답입니다. adapt는 '적응하다·각색하다'로 보통 adapt to(~에 적응하다)로 쓰이고, adept는 '능숙한' 형용사, adoptive는 '입양의'라는 뜻입니다. 따라서 adopt(B)가 정답입니다."
+        },
+        {
+          "id": "d7q3",
+          "section": "drill",
+          "trap": "economical = 절약되는 · 오답률 68%",
+          "stem": "The new energy-saving lighting system is more _______ than traditional bulbs because it uses half the electricity.",
+          "options": [
+            "economy",
+            "economic",
+            "economical",
+            "economically"
+          ],
+          "answer": 2,
+          "cut": "more ___ than + 전기 절약 → economical. '경제의'는 economic.",
+          "explain": "전기를 절반만 사용한다는 비용 절감 문맥이므로 '비용이 절약되는'이라는 뜻의 economical(C)이 정답입니다. economic은 '경제의', economy는 명사 '경제', economically는 부사입니다. more ___ than은 형용사 자리입니다. 따라서 economical(C)가 정답입니다."
+        },
+        {
+          "id": "d7q4",
+          "section": "drill",
+          "trap": "조동사 must + 동사원형 · 오답률 66%",
+          "stem": "All suppliers must _______ with the company's revised environmental standards by next March.",
+          "options": [
+            "comply",
+            "compliant",
+            "compliance",
+            "complied"
+          ],
+          "answer": 0,
+          "cut": "must 뒤 동사 원형 + with → comply. in compliance with는 명사.",
+          "explain": "조동사 must 뒤에는 동사 원형이 와야 하고, with와 함께 '~을 준수하다'라는 뜻의 comply(A)가 정답입니다. compliant는 '준수하는' 형용사, compliance는 명사, complied는 과거형·과거분사입니다. 따라서 comply(A)가 정답입니다."
+        },
+        {
+          "id": "d7q5",
+          "section": "drill",
+          "trap": "respective = 각자의 · 오답률 64%",
+          "stem": "After the workshops, each participant received a certificate listing his or her _______ areas of certification.",
+          "options": [
+            "respectful",
+            "respectable",
+            "respective",
+            "respecting"
+          ],
+          "answer": 2,
+          "cut": "증서에 적힌 참가자 '각자의' 인증 분야 → respective.",
+          "explain": "각 참가자가 자신의 '각자의' 인증 분야가 적힌 증서를 받았다는 문맥이므로 respective(C)가 정답입니다. respectful은 '존경하는·예의 바른', respectable은 '존경할 만한', respecting은 전치사 '~에 관하여'입니다. 따라서 respective(C)가 정답입니다."
+        },
+        {
+          "id": "d7q6",
+          "section": "drill",
+          "trap": "sensible = 현명한 · 오답률 61%",
+          "stem": "It would be more _______ to confirm the delivery date in writing before making the full payment.",
+          "options": [
+            "sensitive",
+            "sensible",
+            "senseless",
+            "sensory"
+          ],
+          "answer": 1,
+          "cut": "'현명한 판단' → sensible. '민감한'은 sensitive.",
+          "explain": "전액 결제 전에 배송 날짜를 서면으로 확인하는 것이 '현명한' 일이라는 문맥이므로 sensible(B)이 정답입니다. sensitive는 '민감한', senseless는 '어리석은', sensory는 '감각의'라는 뜻입니다. 따라서 sensible(B)이 정답입니다."
+        },
+        {
+          "id": "d7q7",
+          "section": "drill",
+          "trap": "historical = 역사와 관련된 · 오답률 59%",
+          "stem": "The foundation published a detailed report on the _______ significance of the restored bridge.",
+          "options": [
+            "historic",
+            "historical",
+            "historian",
+            "historically"
+          ],
+          "answer": 1,
+          "cut": "명사 significance 앞 '역사와 관련된' → historical. '역사적으로 중요한'은 historic.",
+          "explain": "복원된 다리의 '역사적' 의의에 관한 보고서라는 뜻으로, '역사와 관련된, 역사 연구의'라는 뜻의 historical(B)이 알맞습니다. historic은 '역사적으로 중요한'이라는 뜻이고, historian은 '역사학자', historically는 부사입니다. 따라서 historical(B)이 정답입니다."
+        },
+        {
+          "id": "d7q8",
+          "section": "drill",
+          "trap": "사물이 주는 감정 · 오답률 63%",
+          "stem": "The workshop on negotiation skills was so _______ that the company plans to offer it again next quarter.",
+          "options": [
+            "interest",
+            "interesting",
+            "interested",
+            "interestingly"
+          ],
+          "answer": 1,
+          "cut": "워크숍이 '흥미로운' → interesting(-ing).",
+          "explain": "워크숍(workshop)이 참가자들에게 흥미를 주는 대상이므로 현재분사 interesting(B)이 정답입니다. interested는 사람이 '흥미를 느끼는' 상태를 나타내고, interest는 명사·동사, interestingly는 부사입니다. 따라서 interesting(B)이 정답입니다."
+        },
+        {
+          "id": "d7q9",
+          "section": "drill",
+          "trap": "be satisfied with · 오답률 64%",
+          "stem": "The client was not fully _______ with the first draft and asked for several major revisions.",
+          "options": [
+            "satisfy",
+            "satisfying",
+            "satisfied",
+            "satisfactory"
+          ],
+          "answer": 2,
+          "cut": "사람 주어 + be satisfied with = 만족한.",
+          "explain": "주어 The client(사람)가 초안에 '만족한' 상태인지를 묻는 문맥이므로 satisfied(C)가 정답입니다. be satisfied with(~에 만족하다)로 굳어진 표현입니다. satisfying은 '만족스러운' 대상, satisfactory는 '만족스러운·충분한', satisfy는 동사입니다. 따라서 satisfied(C)가 정답입니다."
+        },
+        {
+          "id": "d7q10",
+          "section": "drill",
+          "trap": "분사구문 수동 · 오답률 62%",
+          "stem": "_______ in the heart of the financial district, the consulting firm attracts clients from all over the country.",
+          "options": [
+            "Locate",
+            "Located",
+            "Locating",
+            "To locate"
+          ],
+          "answer": 1,
+          "cut": "회사가 '위치해진' → 과거분사 Located.",
+          "explain": "분사구문의 주어 the consulting firm이 금융가 중심에 '위치해 있는' 수동 관계이므로 Located(B)가 정답입니다. be located in(~에 위치하다) 표현을 분사구문으로 줄인 형태입니다. Locating은 능동의 현재분사, Locate는 동사 원형, To locate는 부정사입니다. 따라서 Located(B)가 정답입니다."
+        },
+        {
+          "id": "d7q11",
+          "section": "drill",
+          "trap": "타동사 raise · 오답률 63%",
+          "stem": "The city council voted to _______ the bus fare by 200 won starting next month.",
+          "options": [
+            "raise",
+            "rise",
+            "arise",
+            "arouse"
+          ],
+          "answer": 0,
+          "cut": "목적어 the bus fare → '~을 인상하다' raise.",
+          "explain": "요금(fare)을 인상한다는 뜻으로 뒤에 목적어 the bus fare가 있으므로 타동사 raise(A)가 정답입니다. rise는 자동사, arise는 '발생하다', arouse는 '불러일으키다'라는 뜻입니다. 금리를 올리면 raise, 가격이 오르면 rise로 기억하세요. 따라서 raise(A)가 정답입니다."
+        },
+        {
+          "id": "d7q12",
+          "section": "drill",
+          "trap": "자동사 lie · 오답률 66%",
+          "stem": "The invoices are _______ on the manager's desk, waiting to be stamped and mailed.",
+          "options": [
+            "laying",
+            "lying",
+            "laid",
+            "lain"
+          ],
+          "answer": 1,
+          "cut": "송장이 스스로 '놓여 있는' → lying. '~을 놓았다'는 laid.",
+          "explain": "송장들이 책상 위에 '놓여 있는' 상태를 나타내므로 자동사 lie의 현재분사 lying(B)이 정답입니다. laying은 타동사 lay의 현재분사로 '~을 놓는 중인', laid는 '~을 놓았다'는 과거분사, lain은 lie의 과거분사입니다. 따라서 lying(B)이 정답입니다."
+        },
+        {
+          "id": "d7q13",
+          "section": "drill",
+          "trap": "remind A of B · 오답률 62%",
+          "stem": "Could you _______ the new interns of the parking permit procedure when they arrive?",
+          "options": [
+            "remember",
+            "remind",
+            "recall",
+            "memorize"
+          ],
+          "answer": 1,
+          "cut": "사람 목적어 + of → remind.",
+          "explain": "사람 목적어 the new interns와 전치사 of가 함께 있는 구조이므로 '~에게 상기시키다'라는 remind(B)가 정답입니다. remember는 '기억하다', recall은 '회상하다', memorize는 '암기하다'라는 뜻입니다. 따라서 remind(B)가 정답입니다."
+        },
+        {
+          "id": "d7q14",
+          "section": "drill",
+          "trap": "hardly = 거의 ~않다 · 오답률 65%",
+          "stem": "The sales team has _______ any time to prepare the annual report because of the sudden audit.",
+          "options": [
+            "hard",
+            "hardly",
+            "almost",
+            "nearly"
+          ],
+          "answer": 1,
+          "cut": "'시간이 거의 없다' → hardly any. hard는 '열심히'.",
+          "explain": "갑작스러운 감사 때문에 연간 보고서를 준비할 '시간이 거의 없다'라는 문맥이므로 '거의 ~않다'라는 뜻의 hardly(B)가 any time과 함께 쓰여 정답입니다. hard는 '열심히·세게', almost와 nearly는 '거의'라는 긍정의 뜻이라 '거의 시간이 있다'가 되어 문맥과 어긋납니다. 따라서 hardly(B)가 정답입니다."
+        },
+        {
+          "id": "d7q15",
+          "section": "drill",
+          "trap": "late = 늦게 · 오답률 58%",
+          "stem": "Ms. Park apologized for arriving _______ to the client meeting because of heavy traffic.",
+          "options": [
+            "late",
+            "lately",
+            "later",
+            "latest"
+          ],
+          "answer": 0,
+          "cut": "arrive late = 늦게 도착하다. lately는 '최근에'.",
+          "explain": "약속 시간보다 '늦게' 도착했다는 뜻이므로 late(A)가 정답입니다. lately는 '최근에', later는 '나중에', latest는 '가장 최근의·최신의'입니다. arrive late(늦게 도착하다)로 기억하세요. 따라서 late(A)가 정답입니다."
+        },
+        {
+          "id": "d7q16",
+          "section": "drill",
+          "trap": "highly = 매우·높이 · 오답률 61%",
+          "stem": "The consultant is _______ regarded for her expertise in cross-border taxation.",
+          "options": [
+            "high",
+            "highly",
+            "higher",
+            "highest"
+          ],
+          "answer": 1,
+          "cut": "regarded 앞 '매우·높이' → highly. 물리적 높이는 high.",
+          "explain": "과거분사 regarded를 꾸미며 '매우, 높이'라는 추상적 뜻이 필요한 자리이므로 highly(B)가 정답입니다. high는 물리적 '높이'를 뜻하는 부사, higher와 highest는 비교급·최상급입니다. be highly regarded(높이 평가받다)로 기억하세요. 따라서 highly(B)가 정답입니다."
+        },
+        {
+          "id": "d7q17",
+          "section": "drill",
+          "trap": "principal = 주된 · 오답률 60%",
+          "stem": "The _______ reason for opening the new branch was to serve customers in the northern region.",
+          "options": [
+            "principal",
+            "principle",
+            "principally",
+            "principled"
+          ],
+          "answer": 0,
+          "cut": "명사 reason 앞 '주된' → principal(a). '원칙'은 principle(e).",
+          "explain": "명사 reason 앞에서 '주된, 주요한'이라는 뜻을 전하는 형용사 자리이므로 principal(A)이 정답입니다. principle은 '원칙'이라는 명사, principally는 부사, principled는 '원칙을 지키는'이라는 뜻입니다. 따라서 principal(A)이 정답입니다."
+        },
+        {
+          "id": "d7q18",
+          "section": "drill",
+          "trap": "considerate = 사려 깊은 · 오답률 62%",
+          "stem": "The hotel staff were very _______ toward guests who needed extra assistance during the renovation.",
+          "options": [
+            "considerate",
+            "considerable",
+            "considering",
+            "considered"
+          ],
+          "answer": 0,
+          "cut": "사람 + toward → considerate. considerable은 '상당한'.",
+          "explain": "호텔 직원들이 도움이 필요한 투숙객을 향해 '사려 깊은' 태도를 보였다는 문맥이므로 considerate(A)가 정답입니다. considerable은 '상당한'이라는 뜻으로 양·정도를 나타내고, considering은 '~을 고려하면'이라는 전치사, considered는 '고려된'입니다. 따라서 considerate(A)가 정답입니다."
+        },
+        {
+          "id": "d7q19",
+          "section": "drill",
+          "trap": "affect = ~에 영향을 주다 · 오답률 59%",
+          "stem": "The new tax law will directly _______ the profits of small manufacturing businesses.",
+          "options": [
+            "affect",
+            "effect",
+            "affective",
+            "effectively"
+          ],
+          "answer": 0,
+          "cut": "조동사 will 뒤 동사 원형 + 목적어 → affect. 명사는 effect.",
+          "explain": "조동사 will과 부사 directly 뒤에 동사 원형이 오고 목적어 the profits를 바로 받으므로 '~에 영향을 주다'라는 타동사 affect(A)가 정답입니다. effect는 명사 '결과·영향', affective는 '감정의', effectively는 부사입니다. 따라서 affect(A)가 정답입니다."
+        },
+        {
+          "id": "d7q20",
+          "section": "drill",
+          "trap": "quit = 중단하다 · 오답률 60%",
+          "stem": "The supplier decided to _______ delivering to that region after repeated payment delays.",
+          "options": [
+            "quiet",
+            "quite",
+            "quit",
+            "quietly"
+          ],
+          "answer": 2,
+          "cut": "to 뒤 동사 원형 '중단하다' → quit. quit + 동명사(delivering).",
+          "explain": "to 뒤에 동사 원형이 오고 반복된 대금 지연 이후 그 지역으로의 '배송을 중단하다'라는 뜻이므로 quit(C)가 정답입니다. quit + 동명사 형태로 '~하는 것을 그만두다'로 쓰입니다. quite는 '꽤'라는 부사, quiet는 '조용한' 형용사, quietly는 '조용히'라는 부사입니다. 따라서 quit(C)가 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 7 총복습 노트 · 1주차 누적 모의고사 5쌍",
+        "filename": "Day7_짝꿍노트.md",
+        "content": "# Day 7 · 1주차 누적 모의고사 총복습 노트 5쌍\n\n## 오늘의 3초컷 5쌍 (Day 1–6 총정리)\n1. complimentary (무료의) vs complementary (상호 보완적인)\n   - complimentary shuttle = 무료 셔틀 / complementary skills = 서로 보완하는 기술\n   - 3초컷: 공짜는 complimentary(i), 짝꿍은 complementary(e)\n\n2. economic (경제의) vs economical (비용이 절약되는)\n   - economic growth / more economical than = 절약되는\n   - 3초컷: more + ___ + than 비용 절감 문맥 → economical\n\n3. respective (각자의) vs respectful (존경하는) vs respectable (존경할 만한)\n   - their respective departments / be respectful toward / a respectable reputation\n   - 3초컷: '각자의'는 respective, '예의 바른'은 respectful, '존경할 만한'은 respectable\n\n4. interesting (흥미로운) vs interested (흥미를 느끼는)\n   - The workshop was interesting. / Clients are interested in the program.\n   - 3초컷: 대상이 흥미를 주면 -ing, 사람이 느끼면 -ed\n\n5. raise (타동사: ~을 올리다) vs rise (자동사: 오르다)\n   - raise the bus fare / prices rise\n   - 3초컷: 목적어가 있으면 raise, 없으면 rise\n\n## 모의고사 풀이 순서 3초컷\n- 빈칸 앞뒤의 '품사 자리' → '목적어 유무' → '뜻' 순으로 먼저 확인\n- 찜찜한 선택지는 1번 규칙으로 탈락시킨다: 공짜 i, 절약 economical, 각자 respective\n\n## 셀프 체크\n- \"무료 셔틀\" → complimentary / \"보완하는\" → complementary\n- \"절약되는 조명\" → economical\n- \"각자의 분야\" → respective\n- \"흥미로운 워크숍\" → interesting\n- \"요금을 인상하다\" → raise\n",
+        "size": 1675
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "8": {
+      "day": 8,
+      "week": 2,
+      "topic": "전치사 vs 접속사",
+      "title": "despite vs although: 명사구냐 절이냐",
+      "summary": "despite·in spite of는 명사구 뒤, although·even though는 주어+동사 절 뒤 — 빈칸 뒤의 형태만 보고 1초 만에 갈라내는 양보 표현 5쌍을 정리합니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "빈칸 뒤가 명사구인지 절인지로 갈리는 전치사·접속사 짝 1개를 골라 한 줄로 정리해 보세요.",
+      "note_md": "# Day 8 · despite vs although 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. despite (전치사 + 명사구) vs although (접속사 + 절)\n   - despite the heavy rain / although it rained heavily\n   - 3초컷: 뒤에 명사·-ing → despite, 뒤에 S+V → although\n\n2. in spite of (전치사 + 명사구) vs even though (접속사 + 절)\n   - in spite of his lack of experience / even though he lacks experience\n   - 3초컷: of가 붙으면 명사구(in spite of = despite), though가 붙으면 절(even though = although 강조)\n\n3. because of (전치사 + 명사구) vs because (접속사 + 절)\n   - because of the delay / because the flight was delayed\n   - 3초컷: of가 붙으면 명사구, 떨어지면 절\n\n4. despite + 명사 vs despite the fact that + 절\n   - despite a decline in sales / despite the fact that sales fell\n   - 3초컷: despite 뒤에 S+V가 오려면 the fact that을 끼워 넣는다\n\n5. however (부사: However, S+V) vs although (접속사)\n   - However, the cost was high. (O) / Although the cost was high. (O)\n   - 3초컷: however는 접속사가 아닌 문장 부사 — 두 문장을 however 하나로 이으면 틀린다\n\n## 셀프 체크\n- \"비가 많이 와도\" → despite the heavy rain / although it rained heavily\n- \"경험이 없음에도\" → in spite of his lack of experience\n- \"지연 때문에\" → because of the delay / because the flight was delayed\n- \"매출이 줄었음에도\" → despite the fact that sales fell\n- \"그러나\" → However, (세미콜론·마침표 뒤 부사)\n",
+      "quiz": [
+        {
+          "id": "d8q1",
+          "section": "warmup",
+          "trap": "전치사 + 명사구 · 오답률 73%",
+          "stem": "_______ the high cost of raw materials, the company managed to keep its product prices unchanged.",
+          "options": [
+            "Although",
+            "Despite",
+            "Even though",
+            "Because"
+          ],
+          "answer": 1,
+          "cut": "빈칸 뒤 the high cost(명사구) → 전치사 Despite.",
+          "explain": "빈칸 뒤에 주어+동사가 아닌 명사구 the high cost of raw materials가 오므로 전치사 Despite(B)가 정답입니다. Although와 Even though는 접속사라 뒤에 절(S+V)이 와야 하고, Because도 접속사입니다. 'Despite + 명사구'로 기억하세요. 따라서 Despite(B)가 정답입니다."
+        },
+        {
+          "id": "d8q2",
+          "section": "warmup",
+          "trap": "접속사 + 절 · 오답률 70%",
+          "stem": "_______ the product received poor reviews in its first week, sales increased steadily afterward.",
+          "options": [
+            "Despite",
+            "In spite of",
+            "Although",
+            "Due to"
+          ],
+          "answer": 2,
+          "cut": "빈칸 뒤 the product received(절) → 접속사 Although.",
+          "explain": "빈칸 뒤에 the product received poor reviews라는 완전한 절(주어+동사)이 오므로 접속사 Although(C)가 정답입니다. Despite와 In spite of는 전치사라 명사구를 이끌고, Due to도 전치사입니다. 'Although + S + V' 구조를 확인하세요. 따라서 Although(C)가 정답입니다."
+        },
+        {
+          "id": "d8q3",
+          "section": "warmup",
+          "trap": "전치사 because of + 명사구 · 오답률 66%",
+          "stem": "The outdoor ceremony was moved indoors _______ the sudden thunderstorm.",
+          "options": [
+            "although",
+            "even though",
+            "because of",
+            "because"
+          ],
+          "answer": 2,
+          "cut": "뒤에 the sudden thunderstorm(명사구) → because of. because는 절.",
+          "explain": "빈칸 뒤에 명사구 the sudden thunderstorm이 오므로 '~ 때문에'라는 전치사 because of(C)가 정답입니다. although와 even though는 양보의 접속사, because는 원인의 접속사라 뒤에 절(S+V)이 필요합니다. of가 붙으면 명사구, 떨어지면 절로 기억하세요. 따라서 because of(C)가 정답입니다."
+        },
+        {
+          "id": "d8q4",
+          "section": "drill",
+          "trap": "접속사 even though + 절 · 오답률 64%",
+          "stem": "_______ she had submitted her application on time, Ms. Han was not invited to the interview.",
+          "options": [
+            "Even though",
+            "In spite of",
+            "Despite",
+            "Because of"
+          ],
+          "answer": 0,
+          "cut": "뒤에 she had submitted(절) + 양보 문맥 → Even though.",
+          "explain": "빈칸 뒤에 she had submitted her application on time이라는 절이 오고, 지원서를 제때 냈음에도 면접에 초대되지 않았다는 양보 문맥이므로 접속사 Even though(A)가 정답입니다. In spite of와 Despite는 전치사라 명사구를 이끌고, Because of도 전치사입니다. 따라서 Even though(A)가 정답입니다."
+        },
+        {
+          "id": "d8q5",
+          "section": "drill",
+          "trap": "전치사 due to + 명사구 · 오답률 61%",
+          "stem": "The manufacturer had to recall the batch _______ a defect in the battery casing.",
+          "options": [
+            "because",
+            "due to",
+            "although",
+            "even though"
+          ],
+          "answer": 1,
+          "cut": "뒤에 a defect(명사구) → 전치사 due to.",
+          "explain": "빈칸 뒤에 명사구 a defect in the battery casing이 오므로 '~ 때문에'라는 전치사 due to(B)가 정답입니다. because, although, even though는 모두 접속사라 뒤에 절(S+V)이 와야 합니다. due to + 명사구로 기억하세요. 따라서 due to(B)가 정답입니다."
+        },
+        {
+          "id": "d8q6",
+          "section": "drill",
+          "trap": "despite + 명사 (the fact) · 오답률 62%",
+          "stem": "_______ the fact that the rent was higher than expected, the young designer chose the studio near the station.",
+          "options": [
+            "Despite",
+            "Although",
+            "Even though",
+            "While"
+          ],
+          "answer": 0,
+          "cut": "despite the fact that = ~에도 불구하고. despite 뒤에 명사 the fact가 왔으니 despite.",
+          "explain": "빈칸 뒤에 the fact that ...라는 명사구가 오고 양보의 의미이므로 전치사 Despite(A)가 정답입니다. Although, Even though, While은 접속사라 뒤에 바로 절이 와야 하며, the fact가 있으면 despite the fact that의 명사구 구조가 됩니다. 따라서 Despite(A)가 정답입니다."
+        },
+        {
+          "id": "d8q7",
+          "section": "drill",
+          "trap": "Although + 절 · 오답률 63%",
+          "stem": "_______ sales rose by 12 percent last quarter, the company's overall profit remained flat.",
+          "options": [
+            "Despite",
+            "In spite of",
+            "Although",
+            "Due to"
+          ],
+          "answer": 2,
+          "cut": "뒤에 sales rose(절) + 대조 → Although.",
+          "explain": "빈칸 뒤에 sales rose by 12 percent라는 절이 오고 매출 상승에도 이익이 정체했다는 대조 문맥이므로 접속사 Although(C)가 정답입니다. Despite와 In spite of, Due to는 전치사라 명사구가 필요합니다. 따라서 Although(C)가 정답입니다."
+        },
+        {
+          "id": "d8q8",
+          "section": "drill",
+          "trap": "In spite of + 명사구 · 오답률 60%",
+          "stem": "_______ the bad weather, the outdoor team-building event went ahead as planned.",
+          "options": [
+            "Although",
+            "In spite of",
+            "Even though",
+            "Because"
+          ],
+          "answer": 1,
+          "cut": "뒤에 the bad weather(명사구) → In spite of.",
+          "explain": "빈칸 뒤에 명사구 the bad weather가 오므로 전치사 In spite of(B)가 정답입니다. Although와 Even though는 접속사라 뒤에 절이 와야 하고, Because도 접속사입니다. In spite of는 Despite와 같은 뜻으로 명사구를 이끕니다. 따라서 In spite of(B)가 정답입니다."
+        },
+        {
+          "id": "d8q9",
+          "section": "drill",
+          "trap": "because of + 명사구 · 오답률 59%",
+          "stem": "The shipment was delayed _______ a mechanical problem at the distribution center.",
+          "options": [
+            "although",
+            "because",
+            "because of",
+            "even though"
+          ],
+          "answer": 2,
+          "cut": "뒤에 a mechanical problem(명사구) → because of.",
+          "explain": "빈칸 뒤에 명사구 a mechanical problem at the distribution center가 오므로 전치사 because of(C)가 정답입니다. although, because, even though는 모두 접속사라서 뒤에 주어+동사가 와야 합니다. 따라서 because of(C)가 정답입니다."
+        },
+        {
+          "id": "d8q10",
+          "section": "drill",
+          "trap": "however는 접속사가 아닌 부사 · 오답률 65%",
+          "stem": "The initial design was approved; _______, the construction company requested several changes before starting work.",
+          "options": [
+            "although",
+            "however",
+            "despite",
+            "even though"
+          ],
+          "answer": 1,
+          "cut": "세미콜론 뒤 '그러나' → However. although/despite는 절·명사구를 이끄는 접속사·전치사.",
+          "explain": "세미콜론 뒤에서 '그러나'라는 말을 이어 주는 문장 부사 however(B)가 정답입니다. however는 접속사가 아니라 부사이므로 두 절을 그 자체로 이을 수 없습니다. although와 even though는 접속사, despite는 전치사이므로 세미콜론 뒤에 단독으로 쓰일 수 없습니다. 따라서 however(B)가 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 8 짝꿍 노트 · despite vs although 5쌍",
+        "filename": "Day8_짝꿍노트.md",
+        "content": "# Day 8 · despite vs although 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. despite (전치사 + 명사구) vs although (접속사 + 절)\n   - despite the heavy rain / although it rained heavily\n   - 3초컷: 뒤에 명사·-ing → despite, 뒤에 S+V → although\n\n2. in spite of (전치사 + 명사구) vs even though (접속사 + 절)\n   - in spite of his lack of experience / even though he lacks experience\n   - 3초컷: of가 붙으면 명사구(in spite of = despite), though가 붙으면 절(even though = although 강조)\n\n3. because of (전치사 + 명사구) vs because (접속사 + 절)\n   - because of the delay / because the flight was delayed\n   - 3초컷: of가 붙으면 명사구, 떨어지면 절\n\n4. despite + 명사 vs despite the fact that + 절\n   - despite a decline in sales / despite the fact that sales fell\n   - 3초컷: despite 뒤에 S+V가 오려면 the fact that을 끼워 넣는다\n\n5. however (부사: However, S+V) vs although (접속사)\n   - However, the cost was high. (O) / Although the cost was high. (O)\n   - 3초컷: however는 접속사가 아닌 문장 부사 — 두 문장을 however 하나로 이으면 틀린다\n\n## 셀프 체크\n- \"비가 많이 와도\" → despite the heavy rain / although it rained heavily\n- \"경험이 없음에도\" → in spite of his lack of experience\n- \"지연 때문에\" → because of the delay / because the flight was delayed\n- \"매출이 줄었음에도\" → despite the fact that sales fell\n- \"그러나\" → However, (세미콜론·마침표 뒤 부사)\n",
+        "size": 1554
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "9": {
+      "day": 9,
+      "week": 2,
+      "topic": "시간 전치사·접속사",
+      "title": "during vs while · by vs until: 시간 함정 5쌍",
+      "summary": "during vs while, for vs during, by vs until, within vs in, throughout vs through — 시간을 나타내는 전치사·접속사의 결이 갈리는 5쌍을 문맥으로 구별합니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "by와 until처럼 헷갈렸던 시간 표현 1쌍을 골라 완료/지속 기준으로 한 줄 설명해 보세요.",
+      "note_md": "# Day 9 · during vs while 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. during (전치사 + 명사: ~ 동안) vs while (접속사 + 절: ~하는 동안)\n   - during the meeting / while we were meeting\n   - 3초컷: 뒤에 명사 → during, 뒤에 S+V → while\n\n2. for (기간의 '길이' + 숫자) vs during (특정 기간 '안에' 일어난 일)\n   - for three weeks / during the three-week period\n   - 3초컷: 숫자·기간의 길이 앞에는 for, 특정 시기·행사 앞에는 during\n\n3. by (~까지 완료: 마감 시점) vs until (~까지 계속: 지속 시점)\n   - submit by Friday (금요일까지 제출) / stay until Friday (금요일까지 머문다)\n   - 3초컷: 그때까지 '끝내야' 하면 by, 그때까지 '계속'하면 until\n\n4. within (~이내에: 기간 한도) vs in (~후에: 지금부터 그 시간이 지나면)\n   - within 24 hours (24시간 이내) / in two weeks (2주 후)\n   - 3초컷: 빠듯한 기한·한도는 within, 미래 시점 '~후'는 in\n\n5. throughout (전 기간 내내) vs through (~을 통해·가로질러 / 기간 내내)\n   - throughout the year / through the tunnel / Monday through Friday\n   - 3초컷: '내내' 강조는 throughout, '~을 통해·거쳐'는 through\n\n## 셀프 체크\n- \"회의 중에\" → during the meeting / \"우리가 회의하는 동안\" → while we were meeting\n- \"3주 동안\" → for three weeks\n- \"금요일까지 제출\" → submit by Friday / \"금요일까지 머물다\" → stay until Friday\n- \"24시간 이내에\" → within 24 hours / \"2주 후에\" → in two weeks\n- \"일 년 내내\" → throughout the year / \"도시를 가로질러\" → through the city\n",
+      "quiz": [
+        {
+          "id": "d9q1",
+          "section": "warmup",
+          "trap": "during + 명사 · 오답률 70%",
+          "stem": "The fire alarm went off _______ the quarterly safety briefing, causing everyone to evacuate quickly.",
+          "options": [
+            "while",
+            "during",
+            "when",
+            "as"
+          ],
+          "answer": 1,
+          "cut": "뒤에 the briefing(명사) → during. while은 절.",
+          "explain": "빈칸 뒤에 명사구 the quarterly safety briefing이 오므로 전치사 during(B)가 정답입니다. while, when, as는 접속사라 뒤에 주어+동사 절이 와야 합니다. 'during + 명사'로 기억하세요. 따라서 during(B)가 정답입니다."
+        },
+        {
+          "id": "d9q2",
+          "section": "warmup",
+          "trap": "while + 절 · 오답률 67%",
+          "stem": "_______ the supervisors were reviewing the inventory, the warehouse staff reorganized the shelves.",
+          "options": [
+            "During",
+            "While",
+            "For",
+            "Within"
+          ],
+          "answer": 1,
+          "cut": "뒤에 the supervisors were reviewing(절) → While.",
+          "explain": "빈칸 뒤에 the supervisors were reviewing the inventory라는 절(주어+동사)이 오므로 접속사 While(B)이 정답입니다. During, For, Within은 전치사라 명사구가 필요합니다. 'While + S + V' 구조를 확인하세요. 따라서 While(B)가 정답입니다."
+        },
+        {
+          "id": "d9q3",
+          "section": "warmup",
+          "trap": "for + 기간의 길이 · 오답률 63%",
+          "stem": "The new employees will attend an intensive training program _______ six weeks before joining their teams.",
+          "options": [
+            "during",
+            "for",
+            "within",
+            "while"
+          ],
+          "answer": 1,
+          "cut": "six weeks(기간의 길이) → for.",
+          "explain": "숫자로 기간의 '길이'를 나타내는 six weeks 앞에는 전치사 for(B)가 와야 합니다. during은 특정 기간·행사 '동안'을 나타내며 보통 the training period처럼 시기를 가리키는 명사와 쓰이고, within은 '~이내에', while은 접속사입니다. 따라서 for(B)가 정답입니다."
+        },
+        {
+          "id": "d9q4",
+          "section": "drill",
+          "trap": "by = 마감 시점 · 오답률 68%",
+          "stem": "All expense reports must be submitted _______ Friday afternoon so that the finance team can process them.",
+          "options": [
+            "until",
+            "by",
+            "during",
+            "since"
+          ],
+          "answer": 1,
+          "cut": "'그때까지 제출을 끝내야' → by. '그때까지 계속'은 until.",
+          "explain": "금요일 오후까지 보고서를 '제출해야 한다'는 마감 시점의 의미이므로 by(B)가 정답입니다. until은 '~까지 계속하다'라는 지속의 의미라 submit until Friday가 되면 '금요일까지 계속 제출한다'가 되어 어색합니다. during은 '~동안', since는 '~이후로'입니다. 따라서 by(B)가 정답입니다."
+        },
+        {
+          "id": "d9q5",
+          "section": "drill",
+          "trap": "until = 지속 · 오답률 64%",
+          "stem": "The repair shop will remain closed _______ the end of next week due to the annual maintenance.",
+          "options": [
+            "by",
+            "until",
+            "within",
+            "in"
+          ],
+          "answer": 1,
+          "cut": "remain closed(계속 닫혀 있음) + until.",
+          "explain": "수리점이 다음 주 말까지 '계속' 문을 닫는다는 지속의 의미이므로 until(B)이 정답입니다. by는 '그때까지 끝내야 한다'는 완료의 마감 시점을 나타내므로 remain closed와 어색합니다. within은 '~이내에', in은 '~후에'입니다. 따라서 until(B)이 정답입니다."
+        },
+        {
+          "id": "d9q6",
+          "section": "drill",
+          "trap": "within = ~이내에 · 오답률 62%",
+          "stem": "Applicants who submit their documents _______ ten business days will be given priority in the review process.",
+          "options": [
+            "within",
+            "in",
+            "after",
+            "until"
+          ],
+          "answer": 0,
+          "cut": "10일 '이내에' 제출 → within. '10일 후'는 in.",
+          "explain": "서류를 열 영업일 '이내에' 제출한 지원자에게 우선권을 준다는 뜻이므로 within(A)이 정답입니다. in ten business days는 '열 영업일 후에'라는 뜻이라 기한의 의미와 어긋나고, after는 '~후에', until은 '~까지 계속'입니다. 따라서 within(A)이 정답입니다."
+        },
+        {
+          "id": "d9q7",
+          "section": "drill",
+          "trap": "in + 기간 = ~후에 · 오답률 60%",
+          "stem": "The construction of the new plant is expected to be completed _______ two years.",
+          "options": [
+            "within",
+            "in",
+            "by",
+            "during"
+          ],
+          "answer": 1,
+          "cut": "미래 시점 '2년 후에 완공' → in two years.",
+          "explain": "시제가 is expected to be completed로 미래 시점을 나타내며 '2년 후에' 완공될 것으로 예상된다는 뜻이므로 in(B)이 정답입니다. within two years는 '2년 이내에'라는 기한의 의미, by two years는 어색한 표현, during은 '~동안'입니다. 따라서 in(B)이 정답입니다."
+        },
+        {
+          "id": "d9q8",
+          "section": "drill",
+          "trap": "throughout = 내내 · 오답률 61%",
+          "stem": "Smoking is prohibited _______ the building, including every stairwell and restroom.",
+          "options": [
+            "throughout",
+            "through",
+            "within",
+            "during"
+          ],
+          "answer": 0,
+          "cut": "건물 '전체'에서 금연 → throughout. '~을 가로질러'는 through, '~이내'는 within.",
+          "explain": "건물 '구석구석 전체'에서 흡연이 금지된다는 뜻이므로 throughout(A)가 정답입니다. through는 '~을 가로질러·통과하여', within은 '~이내에', during은 시간 '~동안'이라는 뜻입니다. 장소 명사 앞에서 '전 지역·전체'를 강조할 때는 throughout를 씁니다. 따라서 throughout(A)가 정답입니다."
+        },
+        {
+          "id": "d9q9",
+          "section": "drill",
+          "trap": "through = ~을 통과하여 · 오답률 58%",
+          "stem": "The new highway will run _______ the center of the city, connecting the airport and the harbor.",
+          "options": [
+            "throughout",
+            "through",
+            "during",
+            "within"
+          ],
+          "answer": 1,
+          "cut": "도시 중심을 '가로질러' → through. '내내'는 throughout.",
+          "explain": "고속도로가 도시 중심을 '가로질러' 지난다는 공간 통과의 의미이므로 through(B)가 정답입니다. throughout는 '전 기간·전 지역 내내'라는 뜻으로 공간을 가로질러 통과하는 이미지와 다르고, during은 '~동안', within은 '~이내에'입니다. 따라서 through(B)가 정답입니다."
+        },
+        {
+          "id": "d9q10",
+          "section": "drill",
+          "trap": "during + 특정 시기 · 오답률 59%",
+          "stem": "The audit committee met twice _______ the second quarter to review the compliance reports.",
+          "options": [
+            "for",
+            "during",
+            "while",
+            "until"
+          ],
+          "answer": 1,
+          "cut": "the second quarter(특정 시기) 동안 → during.",
+          "explain": "특정 시기인 the second quarter '동안' 두 번 회의를 열었다는 뜻이므로 during(B)이 정답입니다. for는 기간의 길이(예: for three months)를 나타낼 때 쓰이고, while은 접속사, until은 '~까지'입니다. the second quarter처럼 특정 시기 명사 앞에는 during을 씁니다. 따라서 during(B)이 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 9 짝꿍 노트 · during vs while 5쌍",
+        "filename": "Day9_짝꿍노트.md",
+        "content": "# Day 9 · during vs while 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. during (전치사 + 명사: ~ 동안) vs while (접속사 + 절: ~하는 동안)\n   - during the meeting / while we were meeting\n   - 3초컷: 뒤에 명사 → during, 뒤에 S+V → while\n\n2. for (기간의 '길이' + 숫자) vs during (특정 기간 '안에' 일어난 일)\n   - for three weeks / during the three-week period\n   - 3초컷: 숫자·기간의 길이 앞에는 for, 특정 시기·행사 앞에는 during\n\n3. by (~까지 완료: 마감 시점) vs until (~까지 계속: 지속 시점)\n   - submit by Friday (금요일까지 제출) / stay until Friday (금요일까지 머문다)\n   - 3초컷: 그때까지 '끝내야' 하면 by, 그때까지 '계속'하면 until\n\n4. within (~이내에: 기간 한도) vs in (~후에: 지금부터 그 시간이 지나면)\n   - within 24 hours (24시간 이내) / in two weeks (2주 후)\n   - 3초컷: 빠듯한 기한·한도는 within, 미래 시점 '~후'는 in\n\n5. throughout (전 기간 내내) vs through (~을 통해·가로질러 / 기간 내내)\n   - throughout the year / through the tunnel / Monday through Friday\n   - 3초컷: '내내' 강조는 throughout, '~을 통해·거쳐'는 through\n\n## 셀프 체크\n- \"회의 중에\" → during the meeting / \"우리가 회의하는 동안\" → while we were meeting\n- \"3주 동안\" → for three weeks\n- \"금요일까지 제출\" → submit by Friday / \"금요일까지 머물다\" → stay until Friday\n- \"24시간 이내에\" → within 24 hours / \"2주 후에\" → in two weeks\n- \"일 년 내내\" → throughout the year / \"도시를 가로질러\" → through the city\n",
+        "size": 1666
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "10": {
+      "day": 10,
+      "week": 2,
+      "topic": "상관접속사·병치",
+      "title": "상관접속사 & 병치 3초컷",
+      "summary": "not only A but also B, either A or B, neither A nor B, both A and B, A as well as B — 수일치의 기준과 병치 구조를 상관접속사 5쌍으로 정리합니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "상관접속사 중 동사 수일치가 헷갈렸던 짝 1개와 기준을 한 줄로 적어 보세요.",
+      "note_md": "# Day 10 · 상관접속사 & 병치 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. not only A but also B (동사는 가까운 B에 수일치 + 양쪽 병치)\n   - Not only the manager but also the employees are attending. / not only to reduce costs but also to improve quality\n   - 3초컷: 동사는 B에 맞추고, not only 뒤와 but also 뒤의 형태를 맞춘다\n\n2. either A or B (동사는 가까운 B에 수일치)\n   - Either the CEO or the directors are attending.\n   - 3초컷: either A or B → 동사는 B에 맞춘다\n\n3. neither A nor B (동사는 가까운 B에 수일치)\n   - Neither the printer nor the computers are working.\n   - 3초컷: neither A nor B → 동사는 B에 맞춘다\n\n4. both A and B (항상 복수 동사)\n   - Both the manager and the staff are working overtime.\n   - 3초컷: both A and B는 두 개를 합쳐 항상 복수 취급\n\n5. A as well as B / A along with B / A together with B (동사는 A에 수일치, B는 부가구)\n   - The manager, as well as the employees, is attending.\n   - 3초컷: as well as·along with·together with 앞의 A에 수일치 (쉼표 사이 부가구)\n\n## 병치 3초컷 공식\n- not only A but also B / both A and B / between A and B → A와 B는 같은 품사·형태\n- 명사 and 명사, 형용사 and 형용사, to부정사 and (to)부정사, 동명사 and 동명사\n\n## 셀프 체크\n- \"관리자뿐 아니라 직원들도\" → Not only the manager but also the employees are ...\n- \"CEO이거나 임원들이\" → Either the CEO or the directors are ...\n- \"프린터도 컴퓨터도\" → Neither the printer nor the computers are ...\n- \"마케팅팀과 디자인팀 둘 다\" → Both the marketing team and the design team are ...\n- \"팀장, 팀원들과 함께\" → The project leader, as well as the team members, is ...\n",
+      "quiz": [
+        {
+          "id": "d10q1",
+          "section": "warmup",
+          "trap": "not only A but also B 수일치 · 오답률 72%",
+          "stem": "Not only the sales director but also the regional managers _______ scheduled to attend the conference call.",
+          "options": [
+            "is",
+            "are",
+            "was",
+            "has been"
+          ],
+          "answer": 1,
+          "cut": "동사는 가까운 B(regional managers)에 맞춰 복수 are.",
+          "explain": "not only A but also B 구조에서는 동사가 가까운 B에 수일치하므로, B인 the regional managers(복수)에 맞춰 are(B)가 정답입니다. is, was, has been은 단수 동사라 managers와 맞지 않습니다. 따라서 are(B)가 정답입니다."
+        },
+        {
+          "id": "d10q2",
+          "section": "warmup",
+          "trap": "either A or B 수일치 · 오답률 68%",
+          "stem": "Either the branch manager or the assistant managers _______ responsible for closing the store every night.",
+          "options": [
+            "is",
+            "are",
+            "was",
+            "has"
+          ],
+          "answer": 1,
+          "cut": "either A or B → 동사는 가까운 B(assistant managers)에 맞춰 are.",
+          "explain": "either A or B 구조에서는 동사가 B에 수일치하므로 복수 명사 the assistant managers에 맞춰 are(B)가 정답입니다. is, was, has는 단수 동사입니다. 따라서 are(B)가 정답입니다."
+        },
+        {
+          "id": "d10q3",
+          "section": "warmup",
+          "trap": "neither A nor B 수일치 · 오답률 65%",
+          "stem": "Neither the receptionist nor the secretaries _______ aware of the schedule change until this morning.",
+          "options": [
+            "was",
+            "were",
+            "has been",
+            "is"
+          ],
+          "answer": 1,
+          "cut": "neither A nor B → 동사는 가까운 B(the secretaries)에 맞춰 were.",
+          "explain": "neither A nor B 구조에서는 동사가 가까운 B에 수일치하므로 복수 명사 the secretaries에 맞춰 were(B)가 정답입니다. was, has been, is는 단수 동사입니다. 따라서 were(B)가 정답입니다."
+        },
+        {
+          "id": "d10q4",
+          "section": "drill",
+          "trap": "both A and B 항상 복수 · 오답률 63%",
+          "stem": "Both the marketing team and the design team _______ working overtime to launch the new campaign on time.",
+          "options": [
+            "is",
+            "are",
+            "was",
+            "has been"
+          ],
+          "answer": 1,
+          "cut": "both A and B → 항상 복수 동사 are.",
+          "explain": "both A and B 구조는 A와 B를 함께 보아 항상 복수 취급하므로 are(B)가 정답입니다. is, was, has been은 단수 동사입니다. 따라서 are(B)가 정답입니다."
+        },
+        {
+          "id": "d10q5",
+          "section": "drill",
+          "trap": "as well as는 A에 수일치 · 오답률 70%",
+          "stem": "The project leader, as well as the team members, _______ required to submit a weekly progress report.",
+          "options": [
+            "is",
+            "are",
+            "have",
+            "were"
+          ],
+          "answer": 0,
+          "cut": "A, as well as B, → 동사는 A(the project leader)에 맞춰 단수 is.",
+          "explain": "A, as well as B, 구조에서 as well as 이하는 부가적 표현이므로 동사는 앞의 A인 The project leader(단수)에 수일치해야 합니다. 따라서 is(A)가 정답입니다. are, have, were는 복수 동사라서 단수 주어와 맞지 않습니다. 따라서 is(A)가 정답입니다."
+        },
+        {
+          "id": "d10q6",
+          "section": "drill",
+          "trap": "nor B에 수일치 · 오답률 64%",
+          "stem": "Neither the updated software nor the new printer _______ functioning properly after the power outage.",
+          "options": [
+            "were",
+            "are",
+            "was",
+            "have been"
+          ],
+          "answer": 2,
+          "cut": "neither A nor B → 가까운 B(the new printer, 단수)에 맞춰 was.",
+          "explain": "neither A nor B 구조에서는 동사가 가까운 B에 수일치하므로 단수 명사 the new printer에 맞춰 was(C)가 정답입니다. were, are, have been은 복수 동사입니다. 따라서 was(C)가 정답입니다."
+        },
+        {
+          "id": "d10q7",
+          "section": "drill",
+          "trap": "not only A but also B 병치 · 오답률 62%",
+          "stem": "The new policy requires employees to not only wear identification badges but also _______ visitor passes at the front desk.",
+          "options": [
+            "to sign in for",
+            "sign in for",
+            "signing in for",
+            "signed in for"
+          ],
+          "answer": 1,
+          "cut": "not only wear ... but also ___ → 동사원형 sign in for 병치.",
+          "explain": "not only A but also B 구조에서는 A와 B가 같은 형태로 병치되어야 합니다. A가 wear(동사 원형)이므로 B 자리에도 동사 원형 sign in for(B)가 와야 합니다. to sign in for는 부정사, signing은 동명사·현재분사, signed는 과거형·과거분사입니다. 따라서 sign in for(B)가 정답입니다."
+        },
+        {
+          "id": "d10q8",
+          "section": "drill",
+          "trap": "both A and B 병치(형용사) · 오답률 60%",
+          "stem": "The training program is designed to develop both technical knowledge and _______ leadership skills.",
+          "options": [
+            "practical",
+            "practically",
+            "practice",
+            "practicing"
+          ],
+          "answer": 0,
+          "cut": "both technical knowledge and ___ leadership skills → 형용사 병치.",
+          "explain": "both A and B에서 A가 technical knowledge(형용사+명사)이므로 B 자리에도 형용사 practical이 명사 leadership skills를 꾸미는 병치 구조가 되어야 합니다. practically는 부사, practice는 명사·동사, practicing은 동명사·현재분사입니다. 따라서 practical(A)가 정답입니다."
+        },
+        {
+          "id": "d10q9",
+          "section": "drill",
+          "trap": "together with는 A에 수일치 · 오답률 61%",
+          "stem": "The CEO, together with the department heads, _______ the yearly budget plan next Monday.",
+          "options": [
+            "are reviewing",
+            "reviews",
+            "review",
+            "have reviewed"
+          ],
+          "answer": 1,
+          "cut": "A, together with B → 동사는 A(The CEO, 단수)에 맞춰 reviews.",
+          "explain": "A, together with B, 구조에서 together with 이하는 부가구이므로 동사는 앞의 주어 The CEO(단수)에 수일치해야 합니다. 따라서 단수 동사 reviews(B)가 정답입니다. are reviewing, review, have reviewed는 복수 동사입니다. 따라서 reviews(B)가 정답입니다."
+        },
+        {
+          "id": "d10q10",
+          "section": "drill",
+          "trap": "nor B(복수)에 수일치 · 오답률 66%",
+          "stem": "Neither the manager nor the employees _______ willing to work on the holiday without additional pay.",
+          "options": [
+            "is",
+            "was",
+            "are",
+            "has been"
+          ],
+          "answer": 2,
+          "cut": "neither A nor B → 가까운 B(the employees, 복수)에 맞춰 are.",
+          "explain": "neither A nor B 구조에서는 동사가 가까운 B에 수일치하므로 복수 명사 the employees에 맞춰 are(C)가 정답입니다. is, was, has been은 단수 동사입니다. 따라서 are(C)가 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 10 짝꿍 노트 · 상관접속사 & 병치 5쌍",
+        "filename": "Day10_짝꿍노트.md",
+        "content": "# Day 10 · 상관접속사 & 병치 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. not only A but also B (동사는 가까운 B에 수일치 + 양쪽 병치)\n   - Not only the manager but also the employees are attending. / not only to reduce costs but also to improve quality\n   - 3초컷: 동사는 B에 맞추고, not only 뒤와 but also 뒤의 형태를 맞춘다\n\n2. either A or B (동사는 가까운 B에 수일치)\n   - Either the CEO or the directors are attending.\n   - 3초컷: either A or B → 동사는 B에 맞춘다\n\n3. neither A nor B (동사는 가까운 B에 수일치)\n   - Neither the printer nor the computers are working.\n   - 3초컷: neither A nor B → 동사는 B에 맞춘다\n\n4. both A and B (항상 복수 동사)\n   - Both the manager and the staff are working overtime.\n   - 3초컷: both A and B는 두 개를 합쳐 항상 복수 취급\n\n5. A as well as B / A along with B / A together with B (동사는 A에 수일치, B는 부가구)\n   - The manager, as well as the employees, is attending.\n   - 3초컷: as well as·along with·together with 앞의 A에 수일치 (쉼표 사이 부가구)\n\n## 병치 3초컷 공식\n- not only A but also B / both A and B / between A and B → A와 B는 같은 품사·형태\n- 명사 and 명사, 형용사 and 형용사, to부정사 and (to)부정사, 동명사 and 동명사\n\n## 셀프 체크\n- \"관리자뿐 아니라 직원들도\" → Not only the manager but also the employees are ...\n- \"CEO이거나 임원들이\" → Either the CEO or the directors are ...\n- \"프린터도 컴퓨터도\" → Neither the printer nor the computers are ...\n- \"마케팅팀과 디자인팀 둘 다\" → Both the marketing team and the design team are ...\n- \"팀장, 팀원들과 함께\" → The project leader, as well as the team members, is ...\n",
+        "size": 1823
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "11": {
+      "day": 11,
+      "week": 2,
+      "topic": "관계사 함정",
+      "title": "관계사 함정: which vs what vs that",
+      "summary": "선행사 유무(what vs which/that), 전치사 뒤 관계대명사 whom, 관계부사 where·when·why — 빈칸 앞뒤를 보고 3초 만에 관계사를 고르는 5쌍을 정리합니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "what과 which/that을 가르는 '선행사 유무' 기준을 오늘 배운 예문과 함께 한 줄로 적어 보세요.",
+      "note_md": "# Day 11 · 관계사 함정 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. which / that (선행사 있는 관계대명사 + 불완전 문장) vs what (선행사 없음 = the thing that)\n   - The report which was submitted ... / What the client wants is ...\n   - 3초컷: 빈칸 앞에 선행사(명사)가 있으면 which/that, 없으면 what\n\n2. which (사물, 불완전) vs that (사물·사람, 불완전; 전치사 뒤·계속적 용법에는 못 씀)\n   - the documents that/which arrived / in which (O) in that (X) / The contract, which was signed ... (O)\n   - 3초컷: 전치사 뒤에는 which만, 쉼표 뒤 계속적 용법에도 which만\n\n3. who (사람 주격) vs whom (사람 목적격) vs whose (소유격: 뒤에 명사)\n   - the candidate who applied / the client whom we met / the client to whom ... / the company whose shares ...\n   - 3초컷: 관계사절에 주어가 없으면 who, 목적어가 빠지면 whom, 뒤에 명사가 있으면 whose\n\n4. where (장소 선행사 + 완전한 문장) vs which (불완전 문장)\n   - the city where the plant is located (완전) / the city which we visited (불완전)\n   - 3초컷: 관계사절이 완전하면 where, 불완전하면 which\n\n5. when (시간 선행사 + 완전한 문장) vs why (reason 선행사 + 완전한 문장)\n   - the day when the contract expires / the reason why sales fell\n   - 3초컷: 선행사가 시간이면 when, 이유(reason)면 why — 절이 완전해야 함\n\n## 셀프 체크\n- \"그가 성취한 것\" → what he accomplished (선행사 없음)\n- \"제출된 서류\" → the documents which/that were submitted\n- \"우리가 계약한 컨설턴트\" → the consultant with whom we signed\n- \"이력서가 뽑힌 지원자\" → the candidate whose resume was chosen\n- \"공장이 위치한 도시\" → the city where the plant is located\n",
+      "quiz": [
+        {
+          "id": "d11q1",
+          "section": "warmup",
+          "trap": "what = 선행사 없는 관계대명사 · 오답률 75%",
+          "stem": "The manager was impressed with _______ the new intern had accomplished during orientation week.",
+          "options": [
+            "that",
+            "which",
+            "what",
+            "where"
+          ],
+          "answer": 2,
+          "cut": "빈칸 앞에 선행사가 없다 → what(= the thing that).",
+          "explain": "전치사 with 뒤에서 '~한 것'이라는 뜻으로 선행사 없이 명사절을 이끄는 what(C)이 정답입니다. that과 which는 앞에 선행사가 있어야 하는 관계대명사이고, where는 장소를 나타내는 관계부사입니다. accomplished의 목적어가 빠져 있으므로 what이 필요합니다. 따라서 what(C)가 정답입니다."
+        },
+        {
+          "id": "d11q2",
+          "section": "warmup",
+          "trap": "which + 불완전 문장 · 오답률 67%",
+          "stem": "The documents _______ were submitted after the deadline will not be considered for the scholarship.",
+          "options": [
+            "what",
+            "who",
+            "which",
+            "where"
+          ],
+          "answer": 2,
+          "cut": "선행사 The documents + 주어가 빠진 절 → which.",
+          "explain": "선행사 The documents(사물)가 앞에 있고 뒤 절에서 주어가 빠져 있으므로 관계대명사 which(C)가 정답입니다. what은 선행사가 없을 때 사용하고, who는 사람 선행사, where는 장소 선행사 뒤에 완전한 절이 올 때 씁니다. 따라서 which(C)가 정답입니다."
+        },
+        {
+          "id": "d11q3",
+          "section": "warmup",
+          "trap": "what vs which · 오답률 70%",
+          "stem": "The committee praised _______ the research team had achieved in such a short period.",
+          "options": [
+            "that",
+            "what",
+            "which",
+            "whom"
+          ],
+          "answer": 1,
+          "cut": "선행사 없음 + '~한 것' → what.",
+          "explain": "빈칸 앞에 선행사가 없고 '연구팀이 성취한 것'이라는 명사절이 필요하므로 what(B)이 정답입니다. that과 which는 선행사가 있어야 하는 관계대명사이고, whom은 사람 선행사 뒤 목적격 관계대명사입니다. 따라서 what(B)이 정답입니다."
+        },
+        {
+          "id": "d11q4",
+          "section": "drill",
+          "trap": "전치사 뒤 whom · 오답률 72%",
+          "stem": "The consultant with _______ we signed the contract will visit our headquarters next week.",
+          "options": [
+            "who",
+            "which",
+            "whom",
+            "whose"
+          ],
+          "answer": 2,
+          "cut": "전치사 with + 사람 → whom. 전치사 뒤에는 who를 못 쓴다.",
+          "explain": "전치사 with 뒤에서 사람 선행사 The consultant를 받는 목적격 관계대명사가 필요하므로 whom(C)이 정답입니다. 전치사 뒤에는 who를 쓸 수 없고, which는 사물 선행사, whose는 소유격으로 뒤에 명사가 와야 합니다. 따라서 whom(C)이 정답입니다."
+        },
+        {
+          "id": "d11q5",
+          "section": "drill",
+          "trap": "where + 완전한 절 · 오답률 68%",
+          "stem": "The city _______ the company plans to build its new logistics center has offered significant tax benefits.",
+          "options": [
+            "which",
+            "where",
+            "that",
+            "what"
+          ],
+          "answer": 1,
+          "cut": "선행사 The city(장소) + 완전한 절 → where.",
+          "explain": "선행사 The city가 장소이고 뒤 절 The company plans to build its new logistics center가 이미 완전하므로 관계부사 where(B)가 정답입니다. which와 that은 뒤 절에 주어나 목적어가 빠진 불완전한 구조일 때 쓰이고, what은 선행사가 없을 때 씁니다. 따라서 where(B)가 정답입니다."
+        },
+        {
+          "id": "d11q6",
+          "section": "drill",
+          "trap": "whose + 명사 · 오답률 65%",
+          "stem": "The candidate _______ resume was chosen for the final interview had recently graduated from a top university.",
+          "options": [
+            "who",
+            "whom",
+            "whose",
+            "which"
+          ],
+          "answer": 2,
+          "cut": "빈칸 뒤 명사(resume) → 소유격 whose.",
+          "explain": "빈칸 뒤에 명사 resume이 오고 '지원자의 이력서'라는 소유 관계를 나타내야 하므로 소유격 관계대명사 whose(C)가 정답입니다. who는 주격, whom은 목적격, which는 사물 선행사용입니다. 따라서 whose(C)가 정답입니다."
+        },
+        {
+          "id": "d11q7",
+          "section": "drill",
+          "trap": "the reason why + 완전한 절 · 오답률 63%",
+          "stem": "The reason _______ the shipment was postponed was the severe shortage of drivers.",
+          "options": [
+            "which",
+            "why",
+            "when",
+            "what"
+          ],
+          "answer": 1,
+          "cut": "선행사 the reason + 완전한 절 → why.",
+          "explain": "선행사 The reason이 '이유'를 나타내고 뒤 절이 완전하므로 관계부사 why(B)가 정답입니다. which는 뒤 절에 주어·목적어가 빠져 있을 때 쓰이고, when은 시간 선행사, what은 선행사가 없을 때 씁니다. 따라서 why(B)가 정답입니다."
+        },
+        {
+          "id": "d11q8",
+          "section": "drill",
+          "trap": "불완전 절 → which · 오답률 64%",
+          "stem": "The branch office _______ the auditors visited last month is located in Busan.",
+          "options": [
+            "where",
+            "which",
+            "when",
+            "what"
+          ],
+          "answer": 1,
+          "cut": "visited의 목적어가 빠짐(불완전) → which. where는 완전한 절.",
+          "explain": "선행사 The branch office(장소)이지만 뒤 절에서 타동사 visited의 목적어가 빠져 불완전하므로 목적격 관계대명사 which(B)가 정답입니다. where는 관계사절이 완전할 때 쓰이고, when은 시간 선행사, what은 선행사가 없을 때 씁니다. 따라서 which(B)가 정답입니다."
+        },
+        {
+          "id": "d11q9",
+          "section": "drill",
+          "trap": "선행사 The day(시간) + 완전한 절 → when · 오답률 60%",
+          "stem": "The day _______ the merger was officially announced was a turning point for the company.",
+          "options": [
+            "which",
+            "when",
+            "where",
+            "why"
+          ],
+          "answer": 1,
+          "cut": "시간 선행사 + 완전한 절 → when.",
+          "explain": "선행사 The day가 시간을 나타내고 뒤 절이 완전하므로 관계부사 when(B)이 정답입니다. which는 불완전한 절, where는 장소 선행사, why는 이유 선행사 the reason 뒤에 씁니다. 따라서 when(B)이 정답입니다."
+        },
+        {
+          "id": "d11q10",
+          "section": "drill",
+          "trap": "what = the thing that · 오답률 62%",
+          "stem": "That's exactly _______ I meant when I said the proposal needed more financial detail.",
+          "options": [
+            "that",
+            "which",
+            "what",
+            "where"
+          ],
+          "answer": 2,
+          "cut": "meant의 목적어 + 선행사 없음 → what.",
+          "explain": "타동사 meant의 목적어가 빠져 있고 앞에 선행사가 없으므로 '~한 것'이라는 뜻의 관계대명사 what(C)이 정답입니다. that과 which는 선행사가 있어야 하고, where는 장소 관계부사입니다. 따라서 what(C)가 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 11 짝꿍 노트 · 관계사 함정 5쌍",
+        "filename": "Day11_짝꿍노트.md",
+        "content": "# Day 11 · 관계사 함정 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. which / that (선행사 있는 관계대명사 + 불완전 문장) vs what (선행사 없음 = the thing that)\n   - The report which was submitted ... / What the client wants is ...\n   - 3초컷: 빈칸 앞에 선행사(명사)가 있으면 which/that, 없으면 what\n\n2. which (사물, 불완전) vs that (사물·사람, 불완전; 전치사 뒤·계속적 용법에는 못 씀)\n   - the documents that/which arrived / in which (O) in that (X) / The contract, which was signed ... (O)\n   - 3초컷: 전치사 뒤에는 which만, 쉼표 뒤 계속적 용법에도 which만\n\n3. who (사람 주격) vs whom (사람 목적격) vs whose (소유격: 뒤에 명사)\n   - the candidate who applied / the client whom we met / the client to whom ... / the company whose shares ...\n   - 3초컷: 관계사절에 주어가 없으면 who, 목적어가 빠지면 whom, 뒤에 명사가 있으면 whose\n\n4. where (장소 선행사 + 완전한 문장) vs which (불완전 문장)\n   - the city where the plant is located (완전) / the city which we visited (불완전)\n   - 3초컷: 관계사절이 완전하면 where, 불완전하면 which\n\n5. when (시간 선행사 + 완전한 문장) vs why (reason 선행사 + 완전한 문장)\n   - the day when the contract expires / the reason why sales fell\n   - 3초컷: 선행사가 시간이면 when, 이유(reason)면 why — 절이 완전해야 함\n\n## 셀프 체크\n- \"그가 성취한 것\" → what he accomplished (선행사 없음)\n- \"제출된 서류\" → the documents which/that were submitted\n- \"우리가 계약한 컨설턴트\" → the consultant with whom we signed\n- \"이력서가 뽑힌 지원자\" → the candidate whose resume was chosen\n- \"공장이 위치한 도시\" → the city where the plant is located\n",
+        "size": 1850
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "12": {
+      "day": 12,
+      "week": 2,
+      "topic": "조건 부사절",
+      "title": "unless vs in case: 조건 접속사 5쌍",
+      "summary": "unless(~하지 않으면)와 in case(~에 대비해), if vs whether, provided that, even if vs only if — 조건과 양보가 뒤집히는 부사절 접속사 5쌍을 정리합니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "unless와 in case의 뜻 차이를 보여 주는 문장을 하나씩 떠올려 한 줄로 적어 보세요.",
+      "note_md": "# Day 12 · unless vs in case 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. unless (~하지 않으면 = if not) vs if (~하면)\n   - You will fail unless you submit by Friday. / If you submit by Friday, you will pass.\n   - 3초컷: unless 뒤에는 '부정'의 의미가 이미 들어 있다 — unless = if ... not\n\n2. in case (~에 대비해, 혹시 ~할 경우를 대비하여) vs in case of + 명사 (~의 경우에는)\n   - Take an umbrella in case it rains. (절) / In case of emergency, call 119. (명사)\n   - 3초컷: 뒤에 절(S+V)이면 in case, 뒤에 명사면 in case of\n\n3. if vs whether (전치사 뒤·to부정사 앞·or not과 함께·명사절)\n   - whether to accept / It depends on whether he agrees / whether or not\n   - 3초컷: 전치사 뒤·to do 앞·or not이 있으면 whether\n\n4. provided (that) / as long as (~하는 조건으로) vs otherwise (그렇지 않으면)\n   - provided that you register in advance / Register early; otherwise you may miss the discount.\n   - 3초컷: '~을 조건으로'면 provided that · as long as, '그렇지 않으면'은 부사 otherwise\n\n5. even if (~일지라도: 양보) vs only if (~하는 경우에만: 강한 조건)\n   - Even if it costs more, we'll buy it. / We'll go only if the weather is fine.\n   - 3초컷: 결과가 달라지지 않는 양보는 even if, 조건이 '오직 이때만'이면 only if\n\n## 셀프 체크\n- \"금요일까지 제출하지 않으면\" → unless you submit by Friday\n- \"비가 올 경우에 대비해\" → in case it rains / \"비상시에는\" → in case of emergency\n- \"~할지 결정하다\" → decide whether to ...\n- \"매달 구매하는 조건으로\" → provided that they make a purchase\n- \"10명 미만이어도 진행\" → even if fewer than ten register\n",
+      "quiz": [
+        {
+          "id": "d12q1",
+          "section": "warmup",
+          "trap": "unless = if not · 오답률 74%",
+          "stem": "The scholarship will not be renewed _______ the recipient maintains a grade point average of at least 3.5.",
+          "options": [
+            "if",
+            "unless",
+            "in case",
+            "provided"
+          ],
+          "answer": 1,
+          "cut": "'학점 3.5를 유지하지 않으면' → unless. unless = if ... not.",
+          "explain": "장학금이 갱신'되지 않을' 조건이 '학점 3.5 이상을 유지하지 않는 경우'이므로 '~하지 않으면'이라는 뜻의 unless(B)가 정답입니다. if를 쓰면 '유지하면 갱신되지 않는다'가 되어 뜻이 반대가 됩니다. in case는 '~에 대비해', provided는 '~을 조건으로'입니다. 따라서 unless(B)가 정답입니다."
+        },
+        {
+          "id": "d12q2",
+          "section": "warmup",
+          "trap": "in case = ~에 대비해 · 오답률 68%",
+          "stem": "Please keep a copy of your receipt _______ you need to request a refund later.",
+          "options": [
+            "unless",
+            "in case",
+            "even if",
+            "only if"
+          ],
+          "answer": 1,
+          "cut": "나중에 환불 요청할 경우'에 대비해' → in case.",
+          "explain": "나중에 환불을 요청해야 할 상황에 '대비해' 영수증 사본을 보관하라는 뜻이므로 in case(B)가 정답입니다. unless는 '~하지 않으면', even if는 '~일지라도', only if는 '오직 ~하는 경우에만'입니다. 따라서 in case(B)가 정답입니다."
+        },
+        {
+          "id": "d12q3",
+          "section": "warmup",
+          "trap": "in case of + 명사 · 오답률 66%",
+          "stem": "_______ fire or other emergency, break the glass and use the emergency stairs.",
+          "options": [
+            "In case",
+            "In case of",
+            "Unless",
+            "Even if"
+          ],
+          "answer": 1,
+          "cut": "뒤에 fire(명사) → in case of. 절이면 in case.",
+          "explain": "빈칸 뒤에 명사구 fire or other emergency가 오므로 '~의 경우에 대비하여'라는 전치사 In case of(B)가 정답입니다. In case는 뒤에 절(S+V)이 와야 하고, Unless와 Even if도 접속사라 절이 필요합니다. 따라서 in case of(B)가 정답입니다."
+        },
+        {
+          "id": "d12q4",
+          "section": "drill",
+          "trap": "whether + to부정사 · 오답률 70%",
+          "stem": "Before the product launch, the team must decide _______ to expand distribution to overseas markets.",
+          "options": [
+            "if",
+            "whether",
+            "in case",
+            "unless"
+          ],
+          "answer": 1,
+          "cut": "to expand 앞에는 whether. if는 to부정사 앞에 못 쓴다.",
+          "explain": "to expand라는 to부정사 앞에서 '~할지'라는 뜻을 나타내는 whether(B)가 정답입니다. if는 to부정사 앞에 쓸 수 없습니다. in case와 unless는 조건·대비의 접속사라 이 구조에 맞지 않습니다. 따라서 whether(B)가 정답입니다."
+        },
+        {
+          "id": "d12q5",
+          "section": "drill",
+          "trap": "provided that = ~을 조건으로 · 오답률 62%",
+          "stem": "The promotion is available to all cardholders _______ they make at least one purchase per month.",
+          "options": [
+            "unless",
+            "provided that",
+            "in case",
+            "even if"
+          ],
+          "answer": 1,
+          "cut": "'매달 한 번 이상 구매'라는 조건 → provided that.",
+          "explain": "매달 한 번 이상 구매한다는 '조건'을 달아 혜택이 제공된다는 문맥이므로 '~을 조건으로'라는 뜻의 provided that(B)이 정답입니다. unless는 '~하지 않으면', in case는 '~에 대비해', even if는 '~일지라도'라는 뜻입니다. 따라서 provided that(B)이 정답입니다."
+        },
+        {
+          "id": "d12q6",
+          "section": "drill",
+          "trap": "otherwise = 그렇지 않으면 · 오답률 65%",
+          "stem": "All applicants must submit their final transcripts; _______, their applications will be considered incomplete.",
+          "options": [
+            "otherwise",
+            "unless",
+            "provided that",
+            "in case"
+          ],
+          "answer": 0,
+          "cut": "문장 부사 '그렇지 않으면' → otherwise.",
+          "explain": "세미콜론 뒤에서 '그렇지 않으면'이라는 말로 앞 문장의 결과를 이어 주는 문장 부사 otherwise(A)가 정답입니다. otherwise는 접속사가 아니므로 뒤에 절을 직접 이끌지 않으며, unless·provided that·in case는 접속사입니다. 따라서 otherwise(A)가 정답입니다."
+        },
+        {
+          "id": "d12q7",
+          "section": "drill",
+          "trap": "even if = ~일지라도 · 오답률 63%",
+          "stem": "The seminar will proceed as scheduled _______ fewer than ten people register in advance.",
+          "options": [
+            "even if",
+            "only if",
+            "unless",
+            "in case"
+          ],
+          "answer": 0,
+          "cut": "'10명 미만이 등록해도 진행' → even if(양보). only if는 '오직 ~때만'.",
+          "explain": "사전 등록자가 10명 미만이더라도 세미나가 예정대로 진행된다는 양보의 문맥이므로 even if(A)가 정답입니다. only if를 쓰면 '10명 미만일 때만 진행된다'는 반대 뜻이 되고, unless는 '~하지 않으면', in case는 '~에 대비해'입니다. 따라서 even if(A)가 정답입니다."
+        },
+        {
+          "id": "d12q8",
+          "section": "drill",
+          "trap": "provided that = 조건 · 오답률 60%",
+          "stem": "The warranty covers free repairs _______ the damage results from normal use of the product.",
+          "options": [
+            "unless",
+            "provided that",
+            "even if",
+            "in case of"
+          ],
+          "answer": 1,
+          "cut": "'정상 사용으로 인한 손상'이라는 조건 → provided that.",
+          "explain": "손상이 정상 사용으로 발생했다는 '조건' 아래 무상 수리를 보장한다는 문맥이므로 provided that(B)이 정답입니다. unless는 '~하지 않으면', even if는 '~일지라도', in case of는 '~의 경우에 대비해'라는 뜻입니다. 따라서 provided that(B)이 정답입니다."
+        },
+        {
+          "id": "d12q9",
+          "section": "drill",
+          "trap": "only if = 오직 ~하는 경우에만 · 오답률 61%",
+          "stem": "The bank will approve the loan _______ the applicant can provide sufficient collateral.",
+          "options": [
+            "only if",
+            "even if",
+            "in case",
+            "otherwise"
+          ],
+          "answer": 0,
+          "cut": "승인의 유일한 조건 → only if.",
+          "explain": "담보를 충분히 제공할 수 있는 경우에'만' 대출을 승인하겠다는 강한 조건의 문맥이므로 only if(A)가 정답입니다. even if는 '~일지라도'라는 양보, in case는 '~에 대비해', otherwise는 '그렇지 않으면'이라는 부사입니다. 따라서 only if(A)가 정답입니다."
+        },
+        {
+          "id": "d12q10",
+          "section": "drill",
+          "trap": "whether + or · 오답률 64%",
+          "stem": "It is still unclear _______ the new regulation will take effect before or after the fiscal year ends.",
+          "options": [
+            "if",
+            "whether",
+            "unless",
+            "in case"
+          ],
+          "answer": 1,
+          "cut": "or와 함께 '~인지 아닌지' → whether. if는 or와 함께 쓰기 어렵다.",
+          "explain": "whether는 '~인지'라는 명사절을 이끌며 or와 함께 쓰여 '~인지 아닌지'를 나타냅니다. if도 명사절을 이끌 수 있지만 whether ... or 구조에서는 whether(B)가 적절합니다. unless와 in case는 조건 접속사로 이 문맥에 맞지 않습니다. 따라서 whether(B)가 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 12 짝꿍 노트 · unless vs in case 5쌍",
+        "filename": "Day12_짝꿍노트.md",
+        "content": "# Day 12 · unless vs in case 5쌍 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. unless (~하지 않으면 = if not) vs if (~하면)\n   - You will fail unless you submit by Friday. / If you submit by Friday, you will pass.\n   - 3초컷: unless 뒤에는 '부정'의 의미가 이미 들어 있다 — unless = if ... not\n\n2. in case (~에 대비해, 혹시 ~할 경우를 대비하여) vs in case of + 명사 (~의 경우에는)\n   - Take an umbrella in case it rains. (절) / In case of emergency, call 119. (명사)\n   - 3초컷: 뒤에 절(S+V)이면 in case, 뒤에 명사면 in case of\n\n3. if vs whether (전치사 뒤·to부정사 앞·or not과 함께·명사절)\n   - whether to accept / It depends on whether he agrees / whether or not\n   - 3초컷: 전치사 뒤·to do 앞·or not이 있으면 whether\n\n4. provided (that) / as long as (~하는 조건으로) vs otherwise (그렇지 않으면)\n   - provided that you register in advance / Register early; otherwise you may miss the discount.\n   - 3초컷: '~을 조건으로'면 provided that · as long as, '그렇지 않으면'은 부사 otherwise\n\n5. even if (~일지라도: 양보) vs only if (~하는 경우에만: 강한 조건)\n   - Even if it costs more, we'll buy it. / We'll go only if the weather is fine.\n   - 3초컷: 결과가 달라지지 않는 양보는 even if, 조건이 '오직 이때만'이면 only if\n\n## 셀프 체크\n- \"금요일까지 제출하지 않으면\" → unless you submit by Friday\n- \"비가 올 경우에 대비해\" → in case it rains / \"비상시에는\" → in case of emergency\n- \"~할지 결정하다\" → decide whether to ...\n- \"매달 구매하는 조건으로\" → provided that they make a purchase\n- \"10명 미만이어도 진행\" → even if fewer than ten register\n",
+        "size": 1785
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "13": {
+      "day": 13,
+      "week": 2,
+      "topic": "실전 3초컷",
+      "title": "실전 모의: Part 5 10문항 스프린트",
+      "summary": "시제·수일치, 가정법 도치, 비교급·수량표현, 비즈니스 혼동 어휘, 전치사·접속사까지 — 실전 속도로 10문항을 풀며 14일 공식을 총점검하는 스프린트입니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "오늘 10문항 중 가장 오래 걸렸던 문항의 함정 유형과 3초컷 기준을 한 줄로 적어 보세요.",
+      "note_md": "# Day 13 · 실전 3초컷 5대 함정 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. 현재완료 have p.p. (for·since·over the past + 기간) vs 과거 (last·ago·yesterday)\n   - Over the past three years, sales have increased. / Last year, sales increased.\n   - 3초컷: for/since/over the past ~년 → 현재완료, last/ago/yesterday → 과거\n\n2. one of the + 복수명사 + 단수동사 vs a number of + 복수명사 + 복수동사\n   - One of the most cited reports predicts ... / A number of employees are ...\n   - 3초컷: one of the 복수 → 단수 동사, a number of 복수 → 복수 동사, the number of 복수 → 단수 동사\n\n3. 가정법 과거완료 도치 Had S p.p. (~했더라면) vs If S had p.p.\n   - Had we known the price, we would have waited. / If we had known ...\n   - 3초컷: If 없는 문두 Had + 주어 + p.p. → 가정법 과거완료 도치, 주절은 would have p.p.\n\n4. 비교급 강조 much·far·even + 비교급 vs very + 원급 / 수량 표현\n   - far more efficient than / a large number of invoices (가산 복수) / a large amount of budget (불가산)\n   - 3초컷: 비교급 앞에는 much·far·even, '수'는 number of(가산 복수), '양'은 amount of(불가산)\n\n5. 비즈니스 혼동 어휘: invoice / receipt / revenue / profit / warranty / reimburse / conform\n   - invoice(지급 전 청구서) vs receipt(결제 후 영수증) / revenue(매출) vs profit(이익)\n   - conform to(~에 따르다·준수하다) vs confirm(확인하다) / reimburse(지출 경비 상환) vs refund(구매 대금 환불)\n   - 3초컷: 지급 전 invoice, 결제 후 receipt, 매출 revenue, 규정 준수 conform to\n\n## 셀프 체크\n- \"지난 3년 동안 늘려 왔다\" → Over the past three years, has increased\n- \"가장 많이 인용된 보고서 중 하나\" → One of the most cited reports predicts\n- \"미리 알았더라면\" → Had we known ...\n- \"훨씬 더 효율적인\" → far more efficient\n- \"많은 수의 청구서\" → a large number of invoices / \"많은 양의 예산\" → a large amount of the budget\n",
+      "quiz": [
+        {
+          "id": "d13q1",
+          "section": "warmup",
+          "trap": "현재완료 시제 · 오답률 71%",
+          "stem": "Over the past three years, the company _______ its workforce in the Asian market by more than 40 percent.",
+          "options": [
+            "increased",
+            "has increased",
+            "increases",
+            "had increased"
+          ],
+          "answer": 1,
+          "cut": "Over the past three years → 현재완료 has increased.",
+          "explain": "Over the past three years(지난 3년 동안)는 현재완료와 함께 쓰이는 대표적 시제 표현이므로 has increased(B)가 정답입니다. increased는 과거 시제라 현재까지 이어진 변화를 나타내기에 부족하고, increases는 현재형, had increased는 과거완료입니다. 따라서 has increased(B)가 정답입니다."
+        },
+        {
+          "id": "d13q2",
+          "section": "warmup",
+          "trap": "one of the 복수 + 단수동사 · 오답률 68%",
+          "stem": "One of the most frequently cited reports _______ that the global demand for solar panels will double by 2035.",
+          "options": [
+            "predict",
+            "predicts",
+            "predicting",
+            "to predict"
+          ],
+          "answer": 1,
+          "cut": "One of the 복수명사 → 동사는 단수 predicts.",
+          "explain": "One of the most frequently cited reports 구조에서 주어의 핵심은 One(단수)이므로 동사는 단수형 predicts(B)가 정답입니다. reports는 of 뒤의 복수 명사로 동사의 수를 결정하지 않습니다. predict는 복수형, predicting은 분사, to predict는 부정사입니다. 따라서 predicts(B)가 정답입니다."
+        },
+        {
+          "id": "d13q3",
+          "section": "warmup",
+          "trap": "가정법 과거완료 도치 · 오답률 74%",
+          "stem": "Had the supplier notified us earlier, we _______ an alternative vendor in time for the product launch.",
+          "options": [
+            "would find",
+            "would have found",
+            "will find",
+            "had found"
+          ],
+          "answer": 1,
+          "cut": "문두 Had + 주어 + p.p. → 가정법 과거완료, 주절 would have p.p.",
+          "explain": "If가 생략되고 Had가 문두로 도치된 가정법 과거완료 문장입니다. 과거 사실의 반대를 가정하므로 주절에는 would have found(B)가 와야 합니다. would find는 가정법 과거(현재 사실의 반대), will find는 직설법, had found는 과거완료입니다. 따라서 would have found(B)가 정답입니다."
+        },
+        {
+          "id": "d13q4",
+          "section": "drill",
+          "trap": "비교급 강조 far more · 오답률 62%",
+          "stem": "The new accounting software is far more _______ than the old system because it reconciles invoices automatically.",
+          "options": [
+            "efficient",
+            "efficiency",
+            "efficiently",
+            "efficiencies"
+          ],
+          "answer": 0,
+          "cut": "far more + 형용사 + than → efficient.",
+          "explain": "far more ___ than 구조에서 비교급을 꾸미는 자리에는 형용사 efficient(A)가 와야 합니다. far는 비교급을 강조하는 부사입니다. efficiency는 명사, efficiently는 부사, efficiencies는 복수 명사로 모두 형용사 자리에 맞지 않습니다. 따라서 efficient(A)가 정답입니다."
+        },
+        {
+          "id": "d13q5",
+          "section": "drill",
+          "trap": "a number of + 가산 복수 · 오답률 66%",
+          "stem": "The accounting department needs to process a large _______ of invoices before the end of the quarter.",
+          "options": [
+            "amount",
+            "number",
+            "many",
+            "much"
+          ],
+          "answer": 1,
+          "cut": "invoices(가산 복수) → a large number of. amount는 불가산.",
+          "explain": "invoices는 셀 수 있는 가산 복수 명사이므로 '많은 수의'라는 뜻의 a large number of(B)가 정답입니다. amount of는 불가산 명사와 함께 쓰고(예: a large amount of the budget), many와 much는 관사 a large 뒤에 바로 올 수 없습니다. 따라서 number(B)가 정답입니다."
+        },
+        {
+          "id": "d13q6",
+          "section": "drill",
+          "trap": "invoice vs receipt · 오답률 64%",
+          "stem": "Please verify that the total on the _______ matches the amount listed on your purchase order before issuing payment.",
+          "options": [
+            "invoice",
+            "receipt",
+            "warranty",
+            "agreement"
+          ],
+          "answer": 0,
+          "cut": "지급 전 대금 청구서 확인 → invoice. receipt는 결제 후 영수증.",
+          "explain": "지급을 하기 전에 대금 청구 금액이 발주서와 일치하는지 확인하는 상황이므로 '청구서'라는 뜻의 invoice(A)가 정답입니다. receipt는 이미 결제했다는 '영수증', warranty는 '보증서', agreement는 '계약·합의'입니다. 지급 전에는 invoice, 지급 후에는 receipt로 기억하세요. 따라서 invoice(A)가 정답입니다."
+        },
+        {
+          "id": "d13q7",
+          "section": "drill",
+          "trap": "revenue vs profit · 오답률 65%",
+          "stem": "Although total _______ grew by 8 percent, the company's profit declined because of rising labor costs.",
+          "options": [
+            "revenue",
+            "profit",
+            "expense",
+            "capital"
+          ],
+          "answer": 0,
+          "cut": "매출이 늘었는데 이익이 줄었다 → revenue.",
+          "explain": "매출(revenue)은 늘었지만 인건비 상승으로 이익(profit)이 줄었다는 대조 문맥이므로 revenue(A)가 정답입니다. profit은 '이익'으로 뒤에 나오는 profit declined와 중복되어 어색하고, expense는 '비용', capital은 '자본'입니다. 따라서 revenue(A)가 정답입니다."
+        },
+        {
+          "id": "d13q8",
+          "section": "drill",
+          "trap": "conform to = 준수하다 · 오답률 63%",
+          "stem": "All employees are expected to _______ with the company's data security policy when handling client information.",
+          "options": [
+            "confirm",
+            "conform",
+            "inform",
+            "perform"
+          ],
+          "answer": 1,
+          "cut": "conform to/with = ~에 따르다·준수하다. confirm은 '확인하다'.",
+          "explain": "with와 함께 '회사 보안 정책을 준수하다'라는 뜻이므로 conform(B)이 정답입니다. conform to/with는 '~에 따르다, 준수하다'로 comply with와 비슷합니다. confirm은 '확인하다', inform은 '알리다', perform은 '수행하다'입니다. 따라서 conform(B)이 정답입니다."
+        },
+        {
+          "id": "d13q9",
+          "section": "drill",
+          "trap": "warranty(제품 보증) · 오답률 60%",
+          "stem": "The manufacturer offers a two-year _______ that covers parts and labor for any mechanical failure.",
+          "options": [
+            "warranty",
+            "discount",
+            "refund",
+            "receipt"
+          ],
+          "answer": 0,
+          "cut": "제품 보증서·보증 기간 → warranty. guarantee는 '보장·보증하다'.",
+          "explain": "제조사가 부품과 수리에 대해 2년간 보증한다는 '제품 보증서·보증 기간'을 뜻하므로 warranty(A)가 정답입니다. guarantee는 '보증하다'라는 동사나 '보장'이라는 추상적 명사로 주로 쓰이고, discount는 '할인', refund는 '환불', receipt는 '영수증'입니다. 따라서 warranty(A)가 정답입니다."
+        },
+        {
+          "id": "d13q10",
+          "section": "drill",
+          "trap": "reimburse = 경비 상환 · 오답률 62%",
+          "stem": "Travel expenses incurred during business trips will be _______ to employees within ten business days.",
+          "options": [
+            "refunded",
+            "reimbursed",
+            "returned",
+            "replaced"
+          ],
+          "answer": 1,
+          "cut": "회사가 직원의 출장 경비를 '상환하다' → reimburse.",
+          "explain": "직원이 출장 중 지출한 경비를 회사가 돌려주는 '상환'의 의미이므로 reimbursed(B)가 정답입니다. refunded는 소비자가 결제한 대금을 '환불'받을 때, returned는 물건을 '반납하다', replaced는 '교체하다'라는 뜻입니다. 따라서 reimbursed(B)가 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 13 짝꿍 노트 · 실전 3초컷 5대 함정",
+        "filename": "Day13_짝꿍노트.md",
+        "content": "# Day 13 · 실전 3초컷 5대 함정 — 빨간펜 정리 노트\n\n## 오늘의 3초컷 5쌍\n1. 현재완료 have p.p. (for·since·over the past + 기간) vs 과거 (last·ago·yesterday)\n   - Over the past three years, sales have increased. / Last year, sales increased.\n   - 3초컷: for/since/over the past ~년 → 현재완료, last/ago/yesterday → 과거\n\n2. one of the + 복수명사 + 단수동사 vs a number of + 복수명사 + 복수동사\n   - One of the most cited reports predicts ... / A number of employees are ...\n   - 3초컷: one of the 복수 → 단수 동사, a number of 복수 → 복수 동사, the number of 복수 → 단수 동사\n\n3. 가정법 과거완료 도치 Had S p.p. (~했더라면) vs If S had p.p.\n   - Had we known the price, we would have waited. / If we had known ...\n   - 3초컷: If 없는 문두 Had + 주어 + p.p. → 가정법 과거완료 도치, 주절은 would have p.p.\n\n4. 비교급 강조 much·far·even + 비교급 vs very + 원급 / 수량 표현\n   - far more efficient than / a large number of invoices (가산 복수) / a large amount of budget (불가산)\n   - 3초컷: 비교급 앞에는 much·far·even, '수'는 number of(가산 복수), '양'은 amount of(불가산)\n\n5. 비즈니스 혼동 어휘: invoice / receipt / revenue / profit / warranty / reimburse / conform\n   - invoice(지급 전 청구서) vs receipt(결제 후 영수증) / revenue(매출) vs profit(이익)\n   - conform to(~에 따르다·준수하다) vs confirm(확인하다) / reimburse(지출 경비 상환) vs refund(구매 대금 환불)\n   - 3초컷: 지급 전 invoice, 결제 후 receipt, 매출 revenue, 규정 준수 conform to\n\n## 셀프 체크\n- \"지난 3년 동안 늘려 왔다\" → Over the past three years, has increased\n- \"가장 많이 인용된 보고서 중 하나\" → One of the most cited reports predicts\n- \"미리 알았더라면\" → Had we known ...\n- \"훨씬 더 효율적인\" → far more efficient\n- \"많은 수의 청구서\" → a large number of invoices / \"많은 양의 예산\" → a large amount of the budget\n",
+        "size": 2083
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    },
+    "14": {
+      "day": 14,
+      "week": 2,
+      "topic": "최종 점검",
+      "title": "파이널 누적 모의고사 (20문항)",
+      "summary": "2주차(Day 8–13) 핵심 함정과 1주차 어휘·문법을 총망라한 20문항 파이널 누적 모의고사로 14일 과정을 마무리합니다.",
+      "locked": true,
+      "upcoming": false,
+      "assignment_prompt": "14일 완주 소감과 가장 오래 기억에 남는 3초컷 기준 하나를 한 줄로 적어 보세요.",
+      "note_md": "# Day 14 · 파이널 누적 모의고사 총복습 노트 5쌍\n\n## 오늘의 3초컷 5쌍 (2주차 핵심 총정리)\n1. despite (전치사 + 명사구) vs although (접속사 + 절)\n   - despite the increase in costs / although costs increased\n   - 3초컷: 뒤에 명사구 → despite, 뒤에 S+V → although\n\n2. during (전치사 + 명사) vs while (접속사 + 절)\n   - during the installation / while the technicians were installing\n   - 3초컷: 뒤에 명사 → during, 뒤에 절 → while\n\n3. both A and B (복수 동사) vs A as well as B (A에 수일치)\n   - Both the local government and the firm have agreed. / The director, as well as the managers, is attending.\n   - 3초컷: both A and B는 복수, A as well as B는 앞의 A에 수일치\n\n4. what (선행사 없음) vs which/where (선행사 있음)\n   - what the delivery team explained / the headquarters where the company was founded\n   - 3초컷: 선행사가 없으면 what, 선행사가 있으면 which/that/where\n\n5. unless (~하지 않으면) vs in case (~에 대비해)\n   - unless the team approves / in case the network is lost\n   - 3초컷: '~하지 않으면'은 unless, '혹시 ~할까 봐 대비'는 in case\n\n## 완주 체크리스트\n- Part 5는 빈칸 앞뒤의 '자리(품사·절·명사구)'를 먼저 보고, 그다음 뜻을 확인한다\n- 헷갈리는 선택지는 3초컷 한 줄로 탈락시킨다\n\n## 셀프 체크\n- \"비용 증가에도 불구하고\" → Despite the increase in costs\n- \"설치하는 동안\" → while the technicians were installing\n- \"이사국과 건설사 둘 다\" → Both the local government and the construction firm have ...\n- \"배송팀이 설명한 것\" → what the delivery team explained\n- \"승인하지 않으면\" → unless the team approves\n",
+      "quiz": [
+        {
+          "id": "d14q1",
+          "section": "drill",
+          "trap": "Despite + 명사구 · 오답률 70%",
+          "stem": "_______ the increase in production costs, the factory maintained its original pricing through the end of the year.",
+          "options": [
+            "Although",
+            "Despite",
+            "Even though",
+            "Because"
+          ],
+          "answer": 1,
+          "cut": "뒤에 the increase(명사구) → Despite.",
+          "explain": "빈칸 뒤에 명사구 the increase in production costs가 오므로 전치사 Despite(B)가 정답입니다. Although, Even though, Because는 접속사라 뒤에 절(S+V)이 필요합니다. 따라서 Despite(B)가 정답입니다."
+        },
+        {
+          "id": "d14q2",
+          "section": "drill",
+          "trap": "Although + 절 · 오답률 68%",
+          "stem": "_______ the new branch had been open for only a month, it already exceeded its sales target.",
+          "options": [
+            "Despite",
+            "In spite of",
+            "Although",
+            "Due to"
+          ],
+          "answer": 2,
+          "cut": "뒤에 the new branch had been(절) → Although.",
+          "explain": "빈칸 뒤에 the new branch had been open이라는 절이 오고 양보 문맥이므로 접속사 Although(C)가 정답입니다. Despite, In spite of, Due to는 전치사라 명사구가 필요합니다. 따라서 Although(C)가 정답입니다."
+        },
+        {
+          "id": "d14q3",
+          "section": "drill",
+          "trap": "While + 절 · 오답률 66%",
+          "stem": "_______ the technicians were installing the new server, the office temporarily lost its network connection.",
+          "options": [
+            "During",
+            "While",
+            "For",
+            "Throughout"
+          ],
+          "answer": 1,
+          "cut": "뒤에 the technicians were installing(절) → While.",
+          "explain": "빈칸 뒤에 the technicians were installing the new server라는 절(주어+동사)이 오므로 접속사 While(B)이 정답입니다. During, For, Throughout는 전치사라 명사구가 와야 합니다. 따라서 While(B)이 정답입니다."
+        },
+        {
+          "id": "d14q4",
+          "section": "drill",
+          "trap": "by = 마감 시점 · 오답률 64%",
+          "stem": "Please return the signed contract _______ Friday so that we can begin the project on Monday.",
+          "options": [
+            "until",
+            "by",
+            "during",
+            "since"
+          ],
+          "answer": 1,
+          "cut": "금요일까지 '반환을 끝내야' → by.",
+          "explain": "금요일까지 서명된 계약서를 '반환해야 한다'는 마감 시점의 의미이므로 by(B)가 정답입니다. until은 '~까지 계속하다'라는 지속의 의미라 반환 기한과 맞지 않습니다. during은 '~동안', since는 '~이후로'입니다. 따라서 by(B)가 정답입니다."
+        },
+        {
+          "id": "d14q5",
+          "section": "drill",
+          "trap": "both A and B 복수 · 오답률 62%",
+          "stem": "Both the local government and the construction firm _______ agreed to share the cost of the new bridge.",
+          "options": [
+            "has",
+            "have",
+            "was",
+            "is"
+          ],
+          "answer": 1,
+          "cut": "both A and B → 항상 복수 동사 have.",
+          "explain": "both A and B 구조는 항상 복수 취급하므로 복수 동사 have(B)가 정답입니다. has, was, is는 단수 동사입니다. 따라서 have(B)가 정답입니다."
+        },
+        {
+          "id": "d14q6",
+          "section": "drill",
+          "trap": "as well as는 앞 주어에 수일치 · 오답률 67%",
+          "stem": "The director, as well as the department managers, _______ attending the industry conference in Berlin.",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": 0,
+          "cut": "A, as well as B → 동사는 A(The director, 단수)에 맞춰 is.",
+          "explain": "A, as well as B, 구조에서 as well as 이하는 부가구이므로 동사는 앞의 주어 The director(단수)에 수일치해야 합니다. 따라서 is(A)가 정답입니다. are, were, have been은 복수 동사입니다. 따라서 is(A)가 정답입니다."
+        },
+        {
+          "id": "d14q7",
+          "section": "drill",
+          "trap": "neither A nor B → B에 수일치 · 오답률 65%",
+          "stem": "Neither the written proposal nor the oral presentation _______ sufficient to persuade the investors.",
+          "options": [
+            "were",
+            "are",
+            "was",
+            "have been"
+          ],
+          "answer": 2,
+          "cut": "가까운 B(the oral presentation, 단수)에 맞춰 was.",
+          "explain": "neither A nor B 구조에서는 동사가 가까운 B에 수일치하므로 단수 명사 the oral presentation에 맞춰 was(C)가 정답입니다. were, are, have been은 복수 동사입니다. 따라서 was(C)가 정답입니다."
+        },
+        {
+          "id": "d14q8",
+          "section": "drill",
+          "trap": "what(선행사 없음) · 오답률 69%",
+          "stem": "The customer service manager was not satisfied with _______ the delivery team had explained about the delay.",
+          "options": [
+            "that",
+            "which",
+            "what",
+            "why"
+          ],
+          "answer": 2,
+          "cut": "전치사 with 뒤 + 선행사 없음 → what.",
+          "explain": "전치사 with 뒤에서 '~한 것'이라는 뜻으로 선행사 없이 명사절을 이끄는 what(C)이 정답입니다. that과 which는 선행사가 있어야 하는 관계대명사이고, why는 the reason 같은 선행사가 있을 때 쓰는 관계부사입니다. 따라서 what(C)가 정답입니다."
+        },
+        {
+          "id": "d14q9",
+          "section": "drill",
+          "trap": "장소 선행사 + 완전한 절 → where · 오답률 66%",
+          "stem": "The headquarters _______ the company was founded in 1985 has been designated a historic building.",
+          "options": [
+            "which",
+            "where",
+            "that",
+            "what"
+          ],
+          "answer": 1,
+          "cut": "선행사 The headquarters(장소) + was founded(수동태로 완전) → where.",
+          "explain": "선행사 The headquarters가 장소이고 뒤 절 the company was founded in 1985가 수동태로 완전하므로 관계부사 where(B)가 정답입니다. which와 that은 뒤 절에 주어나 목적어가 빠져 있을 때 쓰고, what은 선행사가 없을 때 씁니다. 따라서 where(B)가 정답입니다."
+        },
+        {
+          "id": "d14q10",
+          "section": "drill",
+          "trap": "whose + 명사 · 오답률 63%",
+          "stem": "The firm _______ headquarters are located in Zurich plans to open an office in Seoul next year.",
+          "options": [
+            "who",
+            "which",
+            "whose",
+            "where"
+          ],
+          "answer": 2,
+          "cut": "뒤에 명사 headquarters → 소유격 whose.",
+          "explain": "빈칸 뒤에 명사 headquarters가 오고 '그 회사의 본사'라는 소유 관계를 나타내야 하므로 소유격 관계대명사 whose(C)가 정답입니다. who는 사람 주격, which는 사물 선행사 뒤에 명사가 아닌 절을 이끌고, where는 장소 관계부사입니다. 따라서 whose(C)가 정답입니다."
+        },
+        {
+          "id": "d14q11",
+          "section": "drill",
+          "trap": "unless = if not · 오답률 70%",
+          "stem": "The equipment will not be shipped _______ the quality control team approves the final inspection.",
+          "options": [
+            "if",
+            "unless",
+            "in case",
+            "provided"
+          ],
+          "answer": 1,
+          "cut": "'승인하지 않으면' 출고 안 됨 → unless.",
+          "explain": "품질관리팀이 최종 검사를 '승인하지 않으면' 장비가 출고되지 않는다는 뜻이므로 unless(B)가 정답입니다. if를 쓰면 '승인하면 출고되지 않는다'가 되어 뜻이 반대가 됩니다. in case는 '~에 대비해', provided는 '~을 조건으로'입니다. 따라서 unless(B)가 정답입니다."
+        },
+        {
+          "id": "d14q12",
+          "section": "drill",
+          "trap": "in case = ~에 대비해 · 오답률 64%",
+          "stem": "Employees should save their work frequently _______ the network connection is suddenly lost.",
+          "options": [
+            "unless",
+            "in case",
+            "even if",
+            "only if"
+          ],
+          "answer": 1,
+          "cut": "네트워크가 끊길 상황'에 대비해' → in case.",
+          "explain": "네트워크 연결이 갑자기 끊기는 상황에 '대비해' 자주 저장하라는 뜻이므로 in case(B)가 정답입니다. unless는 '~하지 않으면', even if는 '~일지라도', only if는 '오직 ~하는 경우에만'입니다. 따라서 in case(B)가 정답입니다."
+        },
+        {
+          "id": "d14q13",
+          "section": "drill",
+          "trap": "whether + to부정사 · 오답률 62%",
+          "stem": "The board has not yet decided _______ to extend the contract with the current logistics provider.",
+          "options": [
+            "if",
+            "whether",
+            "unless",
+            "in case"
+          ],
+          "answer": 1,
+          "cut": "to extend 앞 → whether. if는 to부정사 앞에 못 씀.",
+          "explain": "to extend라는 to부정사 앞에서 '~할지'라는 뜻을 나타내는 whether(B)가 정답입니다. if는 to부정사 앞에 쓸 수 없고, unless와 in case는 조건 접속사라 이 구조에 맞지 않습니다. 따라서 whether(B)가 정답입니다."
+        },
+        {
+          "id": "d14q14",
+          "section": "drill",
+          "trap": "Since + 현재완료 · 오답률 68%",
+          "stem": "Since joining the trade alliance in 2021, the company _______ its exports to Southeast Asia every year.",
+          "options": [
+            "doubles",
+            "doubled",
+            "has doubled",
+            "had doubled"
+          ],
+          "answer": 2,
+          "cut": "Since ~ in 2021 → 현재완료 has doubled.",
+          "explain": "Since joining the trade alliance in 2021은 현재완료와 함께 쓰여 '2021년 이후 지금까지 매년 두 배로 늘려 왔다'는 뜻을 나타내므로 has doubled(C)가 정답입니다. doubled는 과거, doubles는 현재, had doubled는 과거완료입니다. 따라서 has doubled(C)가 정답입니다."
+        },
+        {
+          "id": "d14q15",
+          "section": "drill",
+          "trap": "one of the 복수 + 단수동사 · 오답률 66%",
+          "stem": "The report notes that one of the biggest challenges facing the industry _______ the shortage of skilled engineers.",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have been"
+          ],
+          "answer": 1,
+          "cut": "One of the 복수명사 → 단수 동사 is.",
+          "explain": "one of the biggest challenges 구조에서 주어의 핵심은 One(단수)이므로 동사는 단수형 is(B)가 정답입니다. challenges는 of 뒤의 복수 명사로 동사의 수를 결정하지 않습니다. are, were, have been은 복수 동사입니다. 따라서 is(B)가 정답입니다."
+        },
+        {
+          "id": "d14q16",
+          "section": "drill",
+          "trap": "가정법 과거완료 도치 Had · 오답률 72%",
+          "stem": "_______ the merger been approved earlier, the company would have avoided the financial losses last year.",
+          "options": [
+            "If",
+            "Had",
+            "Have",
+            "Were"
+          ],
+          "answer": 1,
+          "cut": "___ the merger been p.p. → Had + 주어 + been. If 생략 도치.",
+          "explain": "과거 사실의 반대를 가정하며 If가 생략된 도치 구문입니다. 과거완료 had been이 문두로 나온 구조이므로 빈칸에는 Had(B)가 와야 합니다. If를 쓰면 if been approved라는 어색한 구조가 되어 that절이나 주어가 필요합니다. Have는 현재완료, Were는 가정법 과거 도치입니다. 따라서 Had(B)가 정답입니다."
+        },
+        {
+          "id": "d14q17",
+          "section": "drill",
+          "trap": "amount of + 불가산 · 오답률 61%",
+          "stem": "The committee allocated a large _______ of the budget to staff training and development.",
+          "options": [
+            "number",
+            "amount",
+            "many",
+            "few"
+          ],
+          "answer": 1,
+          "cut": "the budget(불가산) → a large amount of. number는 가산 복수.",
+          "explain": "the budget은 셀 수 없는 불가산 명사이므로 '많은 양'을 뜻하는 a large amount of(B)가 정답입니다. number of는 가산 복수 명사와 함께 쓰고, many와 few는 가산 복수 명사 앞에만 옵니다. 따라서 amount(B)가 정답입니다."
+        },
+        {
+          "id": "d14q18",
+          "section": "drill",
+          "trap": "명사 receipt · 오답률 60%",
+          "stem": "The finance team needs the original _______ to process the reimbursement, so please keep it until the payment clears.",
+          "options": [
+            "receipt",
+            "receipts",
+            "receive",
+            "receptive"
+          ],
+          "answer": 0,
+          "cut": "the original ___ → 명사 단수 receipt.",
+          "explain": "관사 the와 형용사 original 뒤에서 '영수증'이라는 명사가 필요하고, 단수로 받기 때문에 receipt(A)가 정답입니다. receipts는 복수 명사, receive는 동사, receptive는 '수용적인' 형용사입니다. 따라서 receipt(A)가 정답입니다."
+        },
+        {
+          "id": "d14q19",
+          "section": "drill",
+          "trap": "병치(동명사) · 오답률 63%",
+          "stem": "The renovation project focused on improving working conditions and _______ safety standards across the factory.",
+          "options": [
+            "raising",
+            "raise",
+            "raised",
+            "to raise"
+          ],
+          "answer": 0,
+          "cut": "전치사 on 뒤 동명사 병치: improving ... and raising.",
+          "explain": "전치사 on 뒤에서 improving과 병치되는 동명사가 필요한 자리입니다. improving working conditions and raising safety standards가 되어야 하므로 raising(A)가 정답입니다. raise는 동사 원형, raised는 과거형·과거분사, to raise는 부정사라 전치사 on 뒤 병치에 맞지 않습니다. 따라서 raising(A)가 정답입니다."
+        },
+        {
+          "id": "d14q20",
+          "section": "drill",
+          "trap": "refund = 환불 · 오답률 61%",
+          "stem": "Because the shipment arrived with two damaged units, the buyer requested a full _______ of the purchase price.",
+          "options": [
+            "refund",
+            "revenue",
+            "warranty",
+            "invoice"
+          ],
+          "answer": 0,
+          "cut": "파손된 제품 구매대금 '환불' 요청 → refund.",
+          "explain": "파손된 제품이 도착해 구매자가 구매 대금의 전액 '환불'을 요청했다는 문맥이므로 refund(A)가 정답입니다. revenue는 '매출', warranty는 '보증서', invoice는 '청구서'라는 뜻입니다. 따라서 refund(A)가 정답입니다."
+        }
+      ],
+      "attachment": {
+        "type": "note",
+        "title": "Day 14 총복습 노트 · 파이널 누적 모의고사 5쌍",
+        "filename": "Day14_짝꿍노트.md",
+        "content": "# Day 14 · 파이널 누적 모의고사 총복습 노트 5쌍\n\n## 오늘의 3초컷 5쌍 (2주차 핵심 총정리)\n1. despite (전치사 + 명사구) vs although (접속사 + 절)\n   - despite the increase in costs / although costs increased\n   - 3초컷: 뒤에 명사구 → despite, 뒤에 S+V → although\n\n2. during (전치사 + 명사) vs while (접속사 + 절)\n   - during the installation / while the technicians were installing\n   - 3초컷: 뒤에 명사 → during, 뒤에 절 → while\n\n3. both A and B (복수 동사) vs A as well as B (A에 수일치)\n   - Both the local government and the firm have agreed. / The director, as well as the managers, is attending.\n   - 3초컷: both A and B는 복수, A as well as B는 앞의 A에 수일치\n\n4. what (선행사 없음) vs which/where (선행사 있음)\n   - what the delivery team explained / the headquarters where the company was founded\n   - 3초컷: 선행사가 없으면 what, 선행사가 있으면 which/that/where\n\n5. unless (~하지 않으면) vs in case (~에 대비해)\n   - unless the team approves / in case the network is lost\n   - 3초컷: '~하지 않으면'은 unless, '혹시 ~할까 봐 대비'는 in case\n\n## 완주 체크리스트\n- Part 5는 빈칸 앞뒤의 '자리(품사·절·명사구)'를 먼저 보고, 그다음 뜻을 확인한다\n- 헷갈리는 선택지는 3초컷 한 줄로 탈락시킨다\n\n## 셀프 체크\n- \"비용 증가에도 불구하고\" → Despite the increase in costs\n- \"설치하는 동안\" → while the technicians were installing\n- \"이사국과 건설사 둘 다\" → Both the local government and the construction firm have ...\n- \"배송팀이 설명한 것\" → what the delivery team explained\n- \"승인하지 않으면\" → unless the team approves\n",
+        "size": 1774
+      },
+      "updated_at": "2026-12-20T08:45:00+09:00"
+    }
+  },
+  "applicants": [],
+  "assignments": {},
+  "inquiries": []
+}
