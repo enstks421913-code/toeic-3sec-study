@@ -1447,6 +1447,26 @@ def page_quiz():
     return _serve_html("quiz.html")
 
 
+FONT_MIMETYPES = {
+    ".css": "text/css",
+    ".woff2": "font/woff2",
+    ".woff": "font/woff",
+}
+
+
+@app.get("/fonts/<path:filename>")
+def page_font(filename: str):
+    """Self-hosted Pretendard webfont files (pages make zero external network requests)."""
+    fonts_dir = os.path.realpath(os.path.join(APP_DIR, "fonts"))
+    path = os.path.realpath(os.path.join(fonts_dir, filename))
+    if not path.startswith(fonts_dir + os.sep) or not os.path.isfile(path):
+        return _err(404, "not_found", "글꼴 파일을 찾을 수 없습니다.")
+    mimetype = FONT_MIMETYPES.get(os.path.splitext(path)[1].lower(), "application/octet-stream")
+    resp = send_file(path, mimetype=mimetype, max_age=60 * 60 * 24 * 30)
+    resp.headers["Cache-Control"] = "public, max-age=2592000"
+    return resp
+
+
 # --- public read API -------------------------------------------------------
 
 

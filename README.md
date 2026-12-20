@@ -9,7 +9,8 @@
 | `index.html` | 학생용 랜딩(모집·160문항 커리큘럼·신청 폼) + 자료실(Day 1–14 인터랙티브 퀴즈, 오전 8시 워밍업 3 + 실전 드릴 7, 빨간펜 해설, 오늘의 짝꿍 노트 `.md` 다운로드, 데일리 한 줄 과제 & 출석 도장) + 1:1 질문 · 개선점 보내기(질문/개선 건의/자료 요청 접수 폼) + 계정별 색감 테마 전환 |
 | `admin.html` | 운영 콘솔 — 탭 1 자료 업로드 & 관리(문항 추가/삭제, 워밍업/드릴 구분, 데일리 과제 질문), 탭 2 신청자 & 수강생 관리, 탭 3 과제 · 출석 현황, 탭 4 1:1 질문 · 건의함(미답변 배지·구분/상태 필터·답변 메모) |
 | `quiz.html` | 3초컷 함정 모의고사 (`GET /quiz`, `GET /quiz.html`) — Part 5 함정 3문항 + 빨간펜 해설 + 결과 화면. `?source=pick` / `?source=moigosa` 로 계정별 색감 자동 전환(`localStorage` `toeic:theme:source` 공유). 결과 화면의 스터디 신청 CTA는 같은 도메인 `/?source=pick`·`/?source=moigosa` 로 연결(기존 `@toeic.voca.pick` 얼리버드 전자책 링크는 보조 버튼으로 유지) |
-| `app.py` | Flask 백엔드 (API + 페이지 서빙, v1→v2 시드 마이그레이션, 기존 v2 store의 Day 4–14 자동 보완 머지 포함) |
+| `app.py` | Flask 백엔드 (API + 페이지 서빙, `/fonts/` 정적 글꼴 서빙, v1→v2 시드 마이그레이션, 기존 v2 store의 Day 4–14 자동 보완 머지 포함) |
+| `fonts/pretendard/` | 자체 호스팅 Pretendard v1.3.9 가변 폰트(다이내믹 서브셋 woff2 92개 + `pretendardvariable-dynamic-subset.css`, OFL 라이선스 포함). 외부 CDN 요청 없이 `GET /fonts/pretendard/...`로 서빙 |
 | `seed_days.py` | Day 4–14 시드 콘텐츠 (평일 9일 각 10문항 + 주말 모의고사 2일 각 20문항, 짝꿍 노트 5쌍, 과제 질문) |
 | `data/store.json` | v2 학습 자료·신청자·문의 데이터 (Day 1–14 전 차수 160문항: 평일 12일 각 10문항 = 워밍업 3 + 드릴 7, Day 7·14 누적 모의고사 20문항, 14일 모두 짝꿍 노트·과제 질문 / Day 4–14는 잠금 상태 미리보기 / `inquiries` 빈 배열) |
 | `test_api.py` | 엔드포인트·정적 자동 테스트 (임시 `DATA_DIR` 사용, 실제 데이터 미변경) |
@@ -168,6 +169,13 @@ v2 store 중 Day 4–14가 빈 예고 스텁(문항 0개)인 기존 데이터(�
 - 다크 모드(`prefers-color-scheme: dark`)용 3개 테마 변형과 모바일 상태바용 `meta[name="theme-color"]` 동기화가 포함됩니다.
 - 계정 톤과 무관하게 유지되는 신호: 초록(`--green`)은 정답, 파랑 계열은 사용하지 않고 각 테마의 포인트 색이 오답·강조를 맡습니다.
 
+## 타이포그래피 (Pretendard 자체 호스팅)
+
+- `index.html` · `quiz.html` · `admin.html` 모두 `<link rel="stylesheet" href="/fonts/pretendard/pretendardvariable-dynamic-subset.css">`로 **Pretendard Variable**(v1.3.9, 45~920 가중치, 다이내믹 서브셋)을 불러옵니다. 외부 CDN·네트워크 요청 0건 원칙 유지.
+- 폰트 스택: `'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif` (기존 Hahmlet 세리프·JetBrains Mono 참조 제거).
+- 위계: 히어로·커버·가격 숫자·퀴즈 타이틀·점수 **800~900**(-0.03em 트래킹), 섹션·카드 제목 **800**, 본문 500, 라벨·버튼 600~700. 숫자에는 `font-variant-numeric: tabular-nums` 적용.
+- 계정별 색감(`pick` / `moigosa` / `other`)·다크 모드·레이아웃·기능은 그대로 유지되며, 글꼴만 교체해 모바일/PC 모두 선명하게 읽히도록 다듬었습니다.
+
 ## 첨부 제한
 
 - 짝꿍 노트(정리 노트): 텍스트 20,000자 이하 → 학생은 `.md` 파일로 내려받음
@@ -181,4 +189,4 @@ cd projects/toeic-study
 python3 test_api.py
 ```
 
-정적 검사(개인정보 마커 0건, 외부 네트워크 호출 0건, `alert/confirm/prompt` 미사용, `홍길동` 플레이스홀더, 계정별 테마 토큰·전환·기본 `pick`·골드 배지/원형 번호 정적 검사, 1:1 문의 폼/콘솔 정적 검사), `/quiz`(3초컷 함정 모의고사) 정적·quickjs 동작 검사(`?source=pick`/`moigosa` 테마 전환·CTA `/?source=...`), API 동작, v1→v2 마이그레이션, 기존 v2 store의 Day 4–14 자동 보완 머지(관리자 편집·삭제 Day 보존 포함), Day 1–14 전 차수 완결성 검사(160문항 = 평일 12일×10 + 모의고사 2일×20, 문항별 해설·정답 알파벳 일치, 14개 짝꿍 노트 5쌍·중복 없음, 플레이스홀더 0건), 1:1 문의 API·권한·비공개 검사, 인라인 JS 테마·문의 폼 동작 검사(quickjs로 URL 쿼리·칩 전환·localStorage·새로고침 복원·문의 제출 시나리오 실행), 실제 서버 기동 스모크 테스트, 프로덕션 배포 패키지 검사(`requirements.txt`/`Procfile`/`render.yaml` 내용·YAML 파싱, `GET /healthz`, 모든 관리자 엔드포인트의 PIN 검증·역할 헤더 우회 불가, 공개 호스팅에서 `ADMIN_PIN` 미설정 시 503 fail-closed와 미니앱 기본 호환 유지, `STORE_PATH` 마운트 디렉터리·명시적 `.json` 파일 경로, `ADMIN_PIN`+`STORE_PATH` 라이브 서버 스모크), `DATABASE_URL` PostgreSQL KV 백엔드 검사(인메모리 가짜 커넥션으로 어댑터 SQL·직렬화 왕복·첫 시드 적재·신청/과제/문의 영속·재시작 복원·트랜잭션 롤백·DB 저장소 v1→v2 마이그레이션 및 Day 4–14 자동 머지·손상 루트 복구·`DATABASE_URL` 미설정 시 `store.json` 폴백까지 검증)까지 포함합니다(총 511개 체크).
+정적 검사(개인정보 마커 0건, 외부 네트워크 호출 0건, `alert/confirm/prompt` 미사용, `홍길동` 플레이스홀더, 계정별 테마 토큰·전환·기본 `pick`·골드 배지/원형 번호 정적 검사, 1:1 문의 폼/콘솔 정적 검사), `/quiz`(3초컷 함정 모의고사) 정적·quickjs 동작 검사(`?source=pick`/`moigosa` 테마 전환·CTA `/?source=...`), API 동작, v1→v2 마이그레이션, 기존 v2 store의 Day 4–14 자동 보완 머지(관리자 편집·삭제 Day 보존 포함), Day 1–14 전 차수 완결성 검사(160문항 = 평일 12일×10 + 모의고사 2일×20, 문항별 해설·정답 알파벳 일치, 14개 짝꿍 노트 5쌍·중복 없음, 플레이스홀더 0건), 1:1 문의 API·권한·비공개 검사, 인라인 JS 테마·문의 폼 동작 검사(quickjs로 URL 쿼리·칩 전환·localStorage·새로고침 복원·문의 제출 시나리오 실행), 실제 서버 기동 스모크 테스트, 프로덕션 배포 패키지 검사(`requirements.txt`/`Procfile`/`render.yaml` 내용·YAML 파싱, `GET /healthz`, 모든 관리자 엔드포인트의 PIN 검증·역할 헤더 우회 불가, 공개 호스팅에서 `ADMIN_PIN` 미설정 시 503 fail-closed와 미니앱 기본 호환 유지, `STORE_PATH` 마운트 디렉터리·명시적 `.json` 파일 경로, `ADMIN_PIN`+`STORE_PATH` 라이브 서버 스모크), `DATABASE_URL` PostgreSQL KV 백엔드 검사(인메모리 가짜 커넥션으로 어댑터 SQL·직렬화 왕복·첫 시드 적재·신청/과제/문의 영속·재시작 복원·트랜잭션 롤백·DB 저장소 v1→v2 마이그레이션 및 Day 4–14 자동 머지·손상 루트 복구·`DATABASE_URL` 미설정 시 `store.json` 폴백까지 검증)까지 포함합니다(총 530개 체크). 타이포그래피 검사(자체 호스팅 Pretendard 링크·폰트 스택, 세리프/모노 참조 제거, 제목 800~900/-0.03em, `GET /fonts/...` 200·경로 이탈 차단)도 포함됩니다.

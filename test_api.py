@@ -801,6 +801,34 @@ def main():
     r = client.get("/admin.html")
     check("GET /admin.html -> 200", r.status_code == 200)
 
+    # ---- typography: self-hosted Pretendard (sleek, bold modern sans) -----
+    print("[2-0] typography: self-hosted Pretendard + bold display hierarchy")
+    font_link = '<link rel="stylesheet" href="/fonts/pretendard/pretendardvariable-dynamic-subset.css"'
+    pretendard_stack = "'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif"
+    for fn_name in ("index.html", "quiz.html", "admin.html"):
+        txt = texts.get(fn_name, "")
+        check(f"{fn_name}: loads self-hosted Pretendard stylesheet", font_link in txt)
+        check(f"{fn_name}: legacy serif/mono display fonts removed", "Hahmlet" not in txt and "JetBrains Mono" not in txt)
+        check(f"{fn_name}: Pretendard Variable fallback stack", pretendard_stack in txt)
+        check(f"{fn_name}: body copy weight 500", re.search(r"font-weight:\s*500", txt) is not None)
+    check("index: hero title 900 / -0.03em, section title 800 / -0.03em, price 900 / -0.03em enlarged",
+          "font-family: var(--display); font-weight: 900;\n  font-size: clamp(35px, 6.6vw, 60px); line-height: 1.1; letter-spacing: -.03em;" in idx
+          and ".sec-title { font-family: var(--display); font-weight: 800; font-size: clamp(25px, 3.8vw, 36px); letter-spacing: -.03em;" in idx
+          and ".price-amount { font-family: var(--display); font-size: 30px; font-weight: 900; letter-spacing: -.03em;" in idx)
+    check("quiz: hero title 900 / -0.03em and score number 900",
+          "font-size: 29px;\n      font-weight: 900;\n      line-height: 1.22;\n      margin: 0 0 8px;\n      letter-spacing: -0.03em;" in texts.get("quiz.html", "")
+          and "font-size: 48px;\n      font-weight: 900;\n      letter-spacing: -0.04em;" in texts.get("quiz.html", ""))
+    check("admin: page title 900 / -0.03em",
+          ".page-title { font-family: var(--display); font-size: clamp(23px, 3.3vw, 30px); font-weight: 900; letter-spacing: -.03em;" in adm)
+    font_css = client.get("/fonts/pretendard/pretendardvariable-dynamic-subset.css")
+    check("GET font stylesheet -> 200 text/css", font_css.status_code == 200 and "text/css" in (font_css.headers.get("Content-Type") or ""))
+    font_css_body = font_css.get_data(as_text=True)
+    check("font css points at local woff2 subsets only",
+          "url(woff2-dynamic-subset/PretendardVariable.subset.0.woff2)" in font_css_body and "url(http" not in font_css_body)
+    font_woff = client.get("/fonts/pretendard/woff2-dynamic-subset/PretendardVariable.subset.0.woff2")
+    check("GET font woff2 -> 200 font/woff2", font_woff.status_code == 200 and "font/woff2" in (font_woff.headers.get("Content-Type") or "") and len(font_woff.get_data()) > 10000)
+    check("font route blocks path traversal and missing files", client.get("/fonts/../app.py").status_code == 404 and client.get("/fonts/pretendard/nope.woff2").status_code == 404)
+
     # ---- /quiz (3초컷 함정 모의고사 합본) ---------------------------------
     print("[2a] /quiz: same-domain quiz page + ?source theme switch + study CTA")
     r = client.get("/quiz")
