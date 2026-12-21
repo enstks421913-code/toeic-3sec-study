@@ -68,6 +68,9 @@ LD_LIBRARY_PATH=/workspace/.local/chromelibs/usr/lib/x86_64-linux-gnu \
 # 라이브 확인:
 LD_LIBRARY_PATH=/workspace/.local/chromelibs/usr/lib/x86_64-linux-gnu \
   python3 verify_ui.py --base-url https://toeic-3sec-study.onrender.com --shots-dir ../../downloads/toeic-study-marathon-live-2026-12-21 --mode live
+# /real 판매 페이지(97쪽 14-DAY 확장판 · 런칭 특가 19,900원) 전용 확인:
+LD_LIBRARY_PATH=/workspace/.local/chromelibs/usr/lib/x86_64-linux-gnu \
+  python3 verify_real_page.py --base-url https://toeic-3sec-study.onrender.com --shots-dir ../../downloads/toeic-real-19900-live --mode live
 ```
 
 ### 환경 변수
