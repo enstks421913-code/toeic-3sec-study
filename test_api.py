@@ -190,7 +190,7 @@ def main():
         os.environ.pop(k, None)
 
     tmp_root = tempfile.mkdtemp(prefix="toeic-marathon-test-")
-    texts = {n: _read_text(n) for n in ("index.html", "app.py", "seed_days.py", "admin.html", "quiz.html", "real.html", "README.md", "render.yaml", "Procfile", "requirements.txt")}
+    texts = {n: _read_text(n) for n in ("index.html", "app.py", "seed_days.py", "admin.html", "quiz.html", "real.html", "grammar.html", "README.md", "render.yaml", "Procfile", "requirements.txt")}
     idx = texts["index.html"]
 
     # ===================================================================
@@ -273,12 +273,19 @@ def main():
     check("real.html: QR 오디오 60 · 70어휘 쌍 · 실전 모의 40문항 · 공식 46 copy", all(k in texts["real.html"] for k in ("QR 오디오 60", "70어휘 쌍", "실전 모의 40문항", "3초컷 공식 46")))
     prevs = sorted(set(re.findall(r'/real/preview/([\w.\-]+)', texts["real.html"])))
     check("real.html: 6 preview images referenced and present in real_assets", len(prevs) == 6 and all(os.path.isfile(os.path.join(APP_DIR, "real_assets", f)) for f in prevs), str(prevs))
+    gh = texts["grammar.html"]
+    check("grammar.html: @toeic.grammar.pick brand and 111쪽 14-DAY copy", "@toeic.grammar.pick" in gh and "111쪽" in gh and "14-DAY" in gh and "3초컷 문법 바이블" in gh)
+    check("grammar.html: 런칭 특가 17,900원 (no stale 19,900원)", "17,900원" in gh and "19,900" not in gh)
+    check("grammar.html: 공식 42 · 실전 112문항 · 해설 112 · 배지 800/850/900 copy", all(k in gh for k in ("공식 42", "112문항", "800점 필수", "850점 도약", "900점 킬러", "치트시트", "트래커")))
+    check("grammar.html: kakao channel CTA + /quiz?source=grammar + /?source=grammar links", "https://pf.kakao.com/_FxgJDX/chat" in gh and 'href="/quiz?source=grammar"' in gh and 'href="/?source=grammar"' in gh and 'href="/real"' in gh)
+    gprevs = sorted(set(re.findall(r'/grammar/preview/([\w.\-]+)', gh)))
+    check("grammar.html: 6 preview images referenced and present in grammar_assets", len(gprevs) == 6 and all(os.path.isfile(os.path.join(APP_DIR, "grammar_assets", f)) for f in gprevs), str(gprevs))
     check("admin.html: Day 1–15 labels updated", "Day 1–15" in texts["admin.html"] and "15일 중" in texts["admin.html"] and "2주 토익 RC 함정 챌린지" not in texts["admin.html"])
     check("README.md: new product title & 600단어 documented", "아침 10분 영단어 마라톤" in texts["README.md"] and "600단어" in texts["README.md"] and "15일" in texts["README.md"])
 
     # privacy scan across shipped files
     print("[0b] privacy scan (personal markers 0 hits)")
-    for fname in ("index.html", "app.py", "seed_days.py", "admin.html", "quiz.html", "real.html", "data/store.json", "README.md"):
+    for fname in ("index.html", "app.py", "seed_days.py", "admin.html", "quiz.html", "real.html", "grammar.html", "data/store.json", "README.md"):
         txt = _read_text(fname)
         hits = [m for m in BAD_MARKERS if m in txt]
         check(f"privacy: {fname} has 0 personal markers", not hits, str(hits))
@@ -685,6 +692,13 @@ def main():
     check("GET /quiz.html -> 200 (kept)", c_page.get("/quiz.html").status_code == 200)
     check("GET /real -> 200 (kept)", c_page.get("/real").status_code == 200)
     check("GET /real.html -> 200 (kept)", c_page.get("/real.html").status_code == 200)
+    r = c_page.get("/grammar")
+    check("GET /grammar -> 200 html with new title", r.status_code == 200 and "3초컷 문법 바이블" in r.get_data(as_text=True) and "17,900원" in r.get_data(as_text=True))
+    check("GET /grammar.html -> 200 (kept)", c_page.get("/grammar.html").status_code == 200)
+    r = c_page.get("/grammar/preview/grammar_preview_01_cover.jpg")
+    check("GET /grammar/preview cover -> 200 image/jpeg", r.status_code == 200 and "image/jpeg" in r.headers.get("Content-Type", "") and len(r.data) > 10000)
+    check("GET /grammar/preview traversal -> 404", c_page.get("/grammar/preview/../../app.py").status_code == 404)
+    check("GET /grammar/preview missing -> 404", c_page.get("/grammar/preview/nope.jpg").status_code == 404)
     check("GET /admin -> 200 (kept)", c_page.get("/admin").status_code == 200 and "아침 10분 영단어 마라톤" in c_page.get("/admin").get_data(as_text=True))
     r = c_page.get("/fonts/pretendard/pretendardvariable-dynamic-subset.css")
     check("GET font css -> 200 text/css", r.status_code == 200 and "text/css" in r.headers.get("Content-Type", "") and len(r.data) > 1000)
@@ -732,6 +746,8 @@ def main():
                 check("standalone: /quiz?source=pick -> 200", resp.status == 200 and "아침 10분 영단어 마라톤" in resp.read().decode("utf-8"))
             with urllib.request.urlopen(base + "/real", timeout=5) as resp:
                 check("standalone: /real -> 200", resp.status == 200)
+            with urllib.request.urlopen(base + "/grammar", timeout=5) as resp:
+                check("standalone: /grammar -> 200", resp.status == 200 and "17,900원" in resp.read().decode("utf-8"))
     finally:
         proc.terminate()
         try:

@@ -2,7 +2,7 @@
 
 **하루 40개 × 15일 = 600단어** — 전날 토익 영단어 40개를 받고, 다음 날 아침 눈 뜨면 바로 40문항 3초컷 시험으로 확인하고, 출석 체크로 작심삼일을 끊는 토익 영단어 습관 마라톤 사이트입니다.
 
-학생용 랜딩·자료실(`index.html`) + 3초컷 함정 모의고사(`quiz.html`, `/quiz`) + `@toeic.real.pick` 전자책 랜딩(`real.html`, `/real`) + 운영 콘솔(`admin.html`, `/admin`) + Flask 백엔드(`app.py`) + 15일 단어 시드(`seed_days.py`)로 이루어져 있습니다.
+학생용 랜딩·자료실(`index.html`) + 3초컷 함정 모의고사(`quiz.html`, `/quiz`) + `@toeic.real.pick` 전자책 랜딩(`real.html`, `/real`) + `@toeic.grammar.pick` 전자책 랜딩(`grammar.html`, `/grammar`) + 운영 콘솔(`admin.html`, `/admin`) + Flask 백엔드(`app.py`) + 15일 단어 시드(`seed_days.py`)로 이루어져 있습니다.
 
 ## 구성 파일
 
@@ -14,6 +14,8 @@
 | `admin.html` | 운영 콘솔 — Day 1–15 자료 업로드·공개/잠금 관리, 신청자 관리, 과제·출석 현황, 1:1 질문·건의함 |
 | `quiz.html` | 3초컷 함정 모의고사 (`GET /quiz`, `GET /quiz.html`) — Part 5 함정 3문항 + 해설 + 결과 화면. `?source=pick` / `?source=moigosa` 계정별 색감 자동 전환. 결과 화면 CTA는 `/?source=…` 아침 10분 영단어 마라톤 신청으로 연결 |
 | `real.html` | `@toeic.real.pick` 전용 랜딩 & 《토익 LC/RC 3초컷 실전 바이블》 판매 페이지 (`GET /real`) |
+| `grammar.html` | `@toeic.grammar.pick` 전용 랜딩 & 《토익 파트 5 800·900 3초컷 문법 바이블》 판매 페이지 (`GET /grammar`, 111쪽 14-DAY · 공식 42 · 실전 112문항 · 빨간펜 해설 112 · 런칭 특가 17,900원 · 코발트 블루/네이비/크림/형광펜 노랑) |
+| `grammar_assets/` | `/grammar` 샘플 미리보기 6장(`grammar_preview_01~06.jpg`, 909×1287) — `GET /grammar/preview/<filename>` |
 | `fonts/pretendard/` | 자체 호스팅 Pretendard v1.3.9 가변 폰트(다이내믹 서브셋 woff2 92개 + `pretendardvariable-dynamic-subset.css`, OFL). 외부 CDN 요청 없이 `GET /fonts/pretendard/...`로 서빙 |
 | `data/store.json` | v3 학습 자료·신청자·문의 데이터 (Day 1–15, 600단어, 600문항, **Day 1 무료 맛보기 공개 · Day 2~15는 `locked: true`**, 0명 신청·0건 문의로 출고) |
 | `test_api.py` | 엔드포인트·콘텐츠·마이그레이션·DB 어댑터 자동 테스트 (임시 `DATA_DIR` 사용, 실제 데이터 미변경) |
@@ -52,7 +54,7 @@
 
 ```bash
 cd projects/toeic-study
-python3 app.py            # http://127.0.0.1:5000  /  모의고사: /quiz  /  전자책: /real  /  운영 콘솔: /admin
+python3 app.py            # http://127.0.0.1:5000  /  모의고사: /quiz  /  전자책: /real · /grammar  /  운영 콘솔: /admin
 # 포트 변경: PORT=8080 python3 app.py
 # 호스트 공개: HOST=0.0.0.0 PORT=8080 python3 app.py
 ```
@@ -71,6 +73,12 @@ LD_LIBRARY_PATH=/workspace/.local/chromelibs/usr/lib/x86_64-linux-gnu \
 # /real 판매 페이지(97쪽 14-DAY 확장판 · 런칭 특가 19,900원) 전용 확인:
 LD_LIBRARY_PATH=/workspace/.local/chromelibs/usr/lib/x86_64-linux-gnu \
   python3 verify_real_page.py --base-url https://toeic-3sec-study.onrender.com --shots-dir ../../downloads/toeic-real-19900-live --mode live
+# /grammar 판매 페이지(111쪽 14-DAY · 런칭 특가 17,900원) 전용 확인 (로컬 자체 서버):
+LD_LIBRARY_PATH=/workspace/.local/chromelibs/usr/lib/x86_64-linux-gnu \
+  python3 verify_grammar_page.py --base-url http://127.0.0.1:5088 --shots-dir ../../downloads/toeic-grammar-17900-local --serve
+# /grammar 라이브 확인:
+LD_LIBRARY_PATH=/workspace/.local/chromelibs/usr/lib/x86_64-linux-gnu \
+  python3 verify_grammar_page.py --base-url https://toeic-3sec-study.onrender.com --shots-dir ../../downloads/toeic-grammar-17900-live --mode live
 ```
 
 ### 환경 변수
@@ -108,7 +116,7 @@ v3 store에서 Day가 비어 있으면(문항·단어 없음) `_merge_seed_conte
 
 | 메서드 · 경로 | 설명 |
 |---|---|
-| `GET /` `/quiz` `/real` `/admin` | 학생 페이지 / 3초컷 모의고사 / 전자책 랜딩 / 운영 콘솔 |
+| `GET /` `/quiz` `/real` `/grammar` `/admin` | 학생 페이지 / 3초컷 모의고사 / @toeic.real.pick 전자책 랜딩 / @toeic.grammar.pick 전자책 랜딩 / 운영 콘솔 |
 | `GET /healthz` | 헬스체크 |
 | `GET /api/load` | 공개 데이터 (program + Day 1–15 words·quiz·note·attachment 메타, 신청자·문의·과제 비노출) |
 | `GET /api/days` · `GET /api/days/<1..15>` | Day 목록 / 단일 Day |

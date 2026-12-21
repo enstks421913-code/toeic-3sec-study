@@ -963,6 +963,13 @@ def page_real():
     return _serve_html("real.html")
 
 
+@app.get("/grammar")
+@app.get("/grammar.html")
+def page_grammar():
+    """@toeic.grammar.pick 전용 랜딩 & 《토익 파트 5 800·900 3초컷 문법 바이블》 전자책 판매 페이지."""
+    return _serve_html("grammar.html")
+
+
 REAL_PREVIEW_MIMETYPES = {
     ".jpg": "image/jpeg",
     ".jpeg": "image/jpeg",
@@ -975,6 +982,21 @@ REAL_PREVIEW_MIMETYPES = {
 def page_real_preview(filename: str):
     """Book sample page images for /real (same-domain, no external requests)."""
     base = os.path.realpath(os.path.join(APP_DIR, "real_assets"))
+    path = os.path.realpath(os.path.join(base, filename))
+    if not path.startswith(base + os.sep) or not os.path.isfile(path):
+        return _err(404, "not_found", "미리보기 이미지를 찾을 수 없습니다.")
+    ext = os.path.splitext(path)[1].lower()
+    if ext not in REAL_PREVIEW_MIMETYPES:
+        return _err(404, "not_found", "미리보기 이미지를 찾을 수 없습니다.")
+    resp = send_file(path, mimetype=REAL_PREVIEW_MIMETYPES[ext], max_age=60 * 60 * 24 * 7)
+    resp.headers["Cache-Control"] = "public, max-age=604800"
+    return resp
+
+
+@app.get("/grammar/preview/<path:filename>")
+def page_grammar_preview(filename: str):
+    """Book sample page images for /grammar (same-domain, no external requests)."""
+    base = os.path.realpath(os.path.join(APP_DIR, "grammar_assets"))
     path = os.path.realpath(os.path.join(base, filename))
     if not path.startswith(base + os.sep) or not os.path.isfile(path):
         return _err(404, "not_found", "미리보기 이미지를 찾을 수 없습니다.")
