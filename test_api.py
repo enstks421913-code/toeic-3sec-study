@@ -252,7 +252,8 @@ def main():
     check("index: per-day test state persisted in localStorage", "toeic:test:d" in idx and "toeic:assign:d" in idx)
     check("index: attendance posts to /api/days/<n>/assignment", "'api/days/' + day + '/assignment'" in idx)
     check("index: placeholder 이름 홍길동 used", "예) 홍길동" in idx and "홍길동" in idx)
-    check("index: top notice Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈", '<p class="open-notice" id="openNotice">Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈</p>' in idx)
+    check("index: top notice Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈", '<p class="open-notice" id="openNotice">Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈</p>' in idx and "Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈 · 입금 안내는" in idx)
+    check("index: no stale all-days-open copy", "전체 단어장·시험·출석 체크가 열려 있습니다" not in idx and "전체 공개" not in idx)
     check("index: locked day note explains 1기 참여자 전용 순차 오픈", "1기 참여자 전용" in idx and "순차 오픈" in idx and "공개 일정" not in idx)
     check("index: no placeholder for real person name", BAD_MARKERS[0] not in idx and BAD_MARKERS[1] not in idx)
 
