@@ -103,6 +103,7 @@ def _run(args, base, shots):
             "전날 토익 영단어 40개 제공", "다음 날 아침 눈 뜨면 바로 시험", "출석 체크로 작심삼일 컷",
             "혼자 영단어 습관 안 잡히는 분", "단어장 초반만 외우고 방치하는 분",
             "선착순 마감 전에 1기 자리 잡기", "자료실", "1기 신청하기",
+            "Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈",
         ]:
             check(f"copy: {phrase}", phrase in body_text)
         theme = page.get_attribute("html", "data-theme")
@@ -202,14 +203,22 @@ def _run(args, base, shots):
             page.wait_for_timeout(200)
             page.screenshot(path=os.path.join(shots, "07_desktop_attendance_stamp.png"), full_page=False)
 
-            # ---- day 15 selects and shows its own wordbook/test ----
+            # ---- locked days: Day 2–15 show lock state instead of content ----
+            check("day 2 chip shows 잠금", "잠금" in page.locator('#dayRail .day-chip[data-day="2"]').inner_text(), page.locator('#dayRail .day-chip[data-day="2"]').inner_text())
+            check("day 15 chip shows 잠금", "잠금" in page.locator('#dayRail .day-chip[data-day="15"]').inner_text(), page.locator('#dayRail .day-chip[data-day="15"]').inner_text())
+            off_tags = page.locator("#curriculumWeeks .cr-tag.off").all_inner_texts()
+            check("curriculum: 14 locked rows tagged 잠금, 1 open row tagged 40단어", page.locator("#curriculumWeeks .cur-row.is-locked").count() == 14 and off_tags.count("잠금") == 14 and page.locator("#curriculumWeeks .cr-tag.on").all_inner_texts() == ["40단어"], str(off_tags))
             page.locator('#dayRail .day-chip[data-day="15"]').click()
             page.wait_for_timeout(400)
-            check("day 15 panel renders 600/600단어", "600 / 600단어" in page.locator("#dayPanel").inner_text(), page.locator(".day-label").first.inner_text())
-            check("day 15 wordbook toggle present", page.locator("#wordToggle").count() == 1)
-            page.locator("#wordToggle").click()
-            check("day 15 wordbook 40 words", page.locator("#wordList .word-item").count() == 40)
-            check("day 15 first word achieve", "achieve" in page.locator("#wordList .word-item").first.inner_text())
+            locked_text = page.locator("#dayPanel").inner_text()
+            check("day 15 shows locked paper with 1기 참여자 전용 note", "DAY 15" in locked_text and "1기 참여자 전용" in locked_text and "순차 오픈" in locked_text, locked_text[:160])
+            check("day 15 locked hides wordbook / test / attendance", page.locator("#wordToggle").count() == 0 and page.locator("#testStart").count() == 0 and page.locator("#assignCard").count() == 0)
+            page.locator("#dayPanel").scroll_into_view_if_needed()
+            page.wait_for_timeout(200)
+            page.screenshot(path=os.path.join(shots, "07b_desktop_locked_day15.png"), full_page=False)
+            page.locator('#dayRail .day-chip[data-day="1"]').click()
+            page.wait_for_timeout(400)
+            check("back to day 1 -> unlocked panel (wordbook + attendance, no locked paper)", page.locator("#wordToggle").count() == 1 and page.locator("#assignCard").count() == 1 and page.locator("#dayPanel .locked-paper").count() == 0)
 
             # ---- apply form ----
             page.locator("#f-name").fill("홍길동")

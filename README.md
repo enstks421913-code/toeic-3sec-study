@@ -15,7 +15,7 @@
 | `quiz.html` | 3초컷 함정 모의고사 (`GET /quiz`, `GET /quiz.html`) — Part 5 함정 3문항 + 해설 + 결과 화면. `?source=pick` / `?source=moigosa` 계정별 색감 자동 전환. 결과 화면 CTA는 `/?source=…` 아침 10분 영단어 마라톤 신청으로 연결 |
 | `real.html` | `@toeic.real.pick` 전용 랜딩 & 《토익 LC/RC 3초컷 실전 바이블》 판매 페이지 (`GET /real`) |
 | `fonts/pretendard/` | 자체 호스팅 Pretendard v1.3.9 가변 폰트(다이내믹 서브셋 woff2 92개 + `pretendardvariable-dynamic-subset.css`, OFL). 외부 CDN 요청 없이 `GET /fonts/pretendard/...`로 서빙 |
-| `data/store.json` | v3 학습 자료·신청자·문의 데이터 (Day 1–15, 600단어, 600문항, 0명 신청·0건 문의로 출고) |
+| `data/store.json` | v3 학습 자료·신청자·문의 데이터 (Day 1–15, 600단어, 600문항, **Day 1 무료 맛보기 공개 · Day 2~15는 `locked: true`**, 0명 신청·0건 문의로 출고) |
 | `test_api.py` | 엔드포인트·콘텐츠·마이그레이션·DB 어댑터 자동 테스트 (임시 `DATA_DIR` 사용, 실제 데이터 미변경) |
 | `verify_ui.py` | Playwright UI 검증 스크립트 (로컬 `--serve` 자체 서버 또는 `--mode live`로 라이브 검증) |
 | `requirements.txt` | 프로덕션 배포 의존성 (`Flask>=3.0`, `gunicorn>=21.2`, `psycopg[binary]>=3.1`) |
@@ -36,7 +36,8 @@
 
 ## 커리큘럼 (15일 × 40단어 = 600단어 / 600문항)
 
-- **Day 1–15, 전 Day 공개**: 하루 40개 토익 빈출 영단어 (`words[{en, pos, ko}]`).
+- **공개 정책 — Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈**: 시드 기본값은 Day 1만 `locked: false`, Day 2~15는 `locked: true`입니다. 잠긴 Day는 내용(40단어·40문항·단어장)을 서버에 보관하되 공개 API에서 단어·시험·단어장을 숨기고(`has_content: true`, `locked: true`, `unlocked: false`), 첨부 다운로드·한 줄 과제 제출은 403 `locked`로 막습니다. 학생 화면에는 Day 칩·커리큘럼에 `잠금` 표시가 뜹니다. 운영 콘솔의 공개/잠금 전환(`POST /api/days/<n>/lock`)으로 언제든 열 수 있습니다.
+- **Day 1–15 콘텐츠**: 하루 40개 토익 빈출 영단어 (`words[{en, pos, ko}]`).
 - **주제 15일**: 회사·조직·인사 / 일정·회의·업무 / 사무·시설·환경 / 재무·회계·예산 / 마케팅·광고·판매 / 고객 서비스·클레임 / 무역·물류·배송 / 제조·생산·품질 / 계약·법률·규정 / 구매·주문·결제 / 출장·여행·호텔·교통 / 부동산·건설·설비 / 기술·IT·연구개발 / 건강·안전·교육 / 실전 빈출 종합.
 - **3단계 학습 흐름 (각 Day 화면)**:
   1. **[전날 단어장 40개 보기]** — 40개 단어 카드(영단어·품사·뜻) 펼치기 + 오늘의 단어장 `.md` 내려받기 (`GET /api/days/<n>/attachment`).
@@ -97,6 +98,8 @@ LD_LIBRARY_PATH=/workspace/.local/chromelibs/usr/lib/x86_64-linux-gnu \
 이전 「2주 토익 RC 3초컷 함정 챌린지」(v1/v2, 14일 × 10문항) store가 첫 읽기 때 발견되면 새 「아침 10분 영단어 마라톤」(v3)으로 자동 업그레이드됩니다. `days` 전체가 Day 1–15 단어 시드로 교체되고 `program` 문구·`version`이 3으로 갱신되며, 신청자(`applicants`)·과제 제출(`assignments`)·1:1 문의(`inquiries`)는 보존됩니다.
 
 v3 store에서 Day가 비어 있으면(문항·단어 없음) `_merge_seed_content_unlocked`가 시드로 보완합니다. 운영자가 수정한 Day(`quiz`와 `words` 존재)는 유지하고, `DELETE /api/days/<n>`로 비운 Day(`cleared: true`)는 다시 채우지 않으며, 기존 잠금 상태(`locked`)는 보존합니다.
+
+**잠금 정책 일회성 업그레이드 (`lock_policy: "day1_free"`)**: 새 `SEED`에는 `program.open_days_label = "Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈"`과 `program.lock_policy = "day1_free"`가 들어 있습니다. 이전 v3 store(전 Day 공개, `lock_policy` 없음)를 처음 읽을 때 `program`을 교체하면서 Day 2~15를 한 번만 `locked: true`로 잠급니다. 이후 운영자가 연 Day는 `program.lock_policy`가 이미 저장되어 있어 다시 잠기지 않습니다.
 
 ## API 요약
 

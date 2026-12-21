@@ -14,6 +14,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -251,6 +252,8 @@ def main():
     check("index: per-day test state persisted in localStorage", "toeic:test:d" in idx and "toeic:assign:d" in idx)
     check("index: attendance posts to /api/days/<n>/assignment", "'api/days/' + day + '/assignment'" in idx)
     check("index: placeholder 이름 홍길동 used", "예) 홍길동" in idx and "홍길동" in idx)
+    check("index: top notice Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈", '<p class="open-notice" id="openNotice">Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈</p>' in idx)
+    check("index: locked day note explains 1기 참여자 전용 순차 오픈", "1기 참여자 전용" in idx and "순차 오픈" in idx and "공개 일정" not in idx)
     check("index: no placeholder for real person name", BAD_MARKERS[0] not in idx and BAD_MARKERS[1] not in idx)
 
     # pricing stays as agreed
@@ -297,6 +300,8 @@ def main():
     check("store: program title 아침 10분 영단어 마라톤 · 1기", prog.get("title") == "아침 10분 영단어 마라톤" and prog.get("cohort") == "1기")
     check("store: program duration 15 / daily 40 / total 600", prog.get("duration_days") == 15 and prog.get("daily_questions") == 40 and prog.get("daily_words") == 40 and prog.get("total_questions") == 600 and prog.get("total_words") == 600, str({k: prog.get(k) for k in ("duration_days", "daily_questions", "total_questions")}))
     check("store: program open_chat_url / open_chat_label kept", prog.get("open_chat_url") == "https://open.kakao.com/o/sB0KSe2i" and "오픈채팅방" in prog.get("open_chat_label", ""))
+    check("store: program open_days_label = Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈", prog.get("open_days_label") == "Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈", str(prog.get("open_days_label")))
+    check("store: program lock_policy day1_free", prog.get("lock_policy") == "day1_free", str(prog.get("lock_policy")))
     check("store: program handles kept", prog.get("handles") == ["@voca.moigosa", "@toeic.voca.pick"])
     check("store: 15 days, 0 applicants / 0 assignments / 0 inquiries", len(shipped.get("days", {})) == 15 and shipped.get("applicants") == [] and shipped.get("assignments") == {} and shipped.get("inquiries") == [])
 
@@ -312,7 +317,8 @@ def main():
         wk = (n - 1) // 5 + 1
         if d.get("day") != n or d.get("week") != wk:
             structure_problems.append(f"day {n} day/week")
-        if d.get("locked") is not False or d.get("upcoming") is not False:
+        exp_locked = n != 1  # Day 1 free preview open, Day 2–15 locked
+        if d.get("locked") is not exp_locked or d.get("upcoming") is not False:
             structure_problems.append(f"day {n} locked")
         if not d.get("topic") or not d.get("title") or not d.get("summary") or not d.get("assignment_prompt"):
             structure_problems.append(f"day {n} meta")
@@ -348,7 +354,8 @@ def main():
                 structure_problems.append(f"d{n}q{i+1} cut/explain")
             all_options_sets.append(q["options"])
         all_words.extend(ws)
-    check("store: all 15 days valid (unlocked, 40 words, 40 quiz each, notes & attachments)", not structure_problems, str(structure_problems[:8]))
+    check("store: all 15 days valid (Day 1 open, Day 2–15 locked; 40 words & 40 quiz each, notes & attachments)", not structure_problems, str(structure_problems[:8]))
+    check("store: locked flags are exactly Day 1 False / Day 2–15 True", [days[str(n)].get("locked") for n in range(1, 16)] == [False] + [True] * 14, str([days[str(n)].get("locked") for n in range(1, 16)]))
     en_list = [w["en"].lower() for w in all_words]
     check("store: exactly 600 words, 600 unique English headwords", len(all_words) == 600 and len(set(en_list)) == 600, f"{len(all_words)}/{len(set(en_list))}")
     check("store: 600 quiz questions with 600 unique ids", len(all_ids) == 600 and len(set(all_ids)) == 600, f"{len(all_ids)}/{len(set(all_ids))}")
@@ -386,10 +393,13 @@ def main():
     check("api/load: program tagline mentions 하루 40개 × 15일 = 600단어", "하루 40개 × 15일 = 600단어" in (p.get("tagline") or "") and "아침" in (p.get("tagline") or ""))
     check("api/load: open_chat_url/label kept", p.get("open_chat_url") == "https://open.kakao.com/o/sB0KSe2i" and "오픈채팅방" in p.get("open_chat_label", ""))
     check("api/load: returns 15 days", len(data.get("days", [])) == 15, str(len(data.get("days", []))))
-    check("api/load: open_days is 1..15 (all 15 days open)", data.get("open_days") == list(range(1, 16)), str(data.get("open_days")))
+    check("api/load: program open_days_label", p.get("open_days_label") == "Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈", str(p.get("open_days_label")))
+    check("api/load: open_days is [1] (Day 1 free preview only)", data.get("open_days") == [1], str(data.get("open_days")))
     pub_words_total = sum(len(d["words"]) for d in data["days"])
     pub_quiz_total = sum(len(d["quiz"]) for d in data["days"])
-    check("api/load: 600 words & 600 quiz questions exposed", pub_words_total == 600 and pub_quiz_total == 600, f"{pub_words_total}/{pub_quiz_total}")
+    check("api/load: only Day 1 exposes words & quiz publicly (40/40), Day 2–15 locked", pub_words_total == 40 and pub_quiz_total == 40, f"{pub_words_total}/{pub_quiz_total}")
+    check("api/load: Day 2–15 locked with hidden words/quiz/note/attachment and has_content True", all(d["locked"] is True and d["unlocked"] is False and d["has_content"] is True and d["words"] == [] and d["quiz"] == [] and d["word_count"] == 0 and d["question_count"] == 40 and d["note_md"] == "" and d["attachment"] is None and d["assignment_prompt"] == "" for d in data["days"][1:]))
+    check("api/load: Day 1 unlocked with note and attachment", data["days"][0]["locked"] is False and data["days"][0]["unlocked"] is True and data["days"][0]["has_attachment"] is True and "# Day 1" in data["days"][0]["note_md"])
     check("api/load: day[0] has 40 words + 40 quiz + word_count 40 + question_count 40", len(data["days"][0]["words"]) == 40 and len(data["days"][0]["quiz"]) == 40 and data["days"][0]["word_count"] == 40 and data["days"][0]["question_count"] == 40)
     check("api/load: week values 1×5, 2×5, 3×5", [d["week"] for d in data["days"]] == [1] * 5 + [2] * 5 + [3] * 5, str([d["week"] for d in data["days"]]))
     check("api/load: day 15 label mentions 600 / 600단어", "600" in data["days"][14]["title"] or data["days"][14]["day"] == 15)
@@ -403,9 +413,13 @@ def main():
     for n in range(1, 16):
         rr = client.get(f"/api/days/{n}")
         jd = rr.get_json().get("day", {})
-        if not (rr.status_code == 200 and jd.get("day") == n and len(jd.get("words", [])) == 40 and len(jd.get("quiz", [])) == 40 and jd.get("unlocked")):
-            ok_days = False
-    check("GET /api/days/1..15 -> 200 each with 40 words + 40 quiz", ok_days)
+        if n == 1:
+            if not (rr.status_code == 200 and jd.get("day") == 1 and jd.get("locked") is False and jd.get("unlocked") is True and len(jd.get("words", [])) == 40 and len(jd.get("quiz", [])) == 40):
+                ok_days = False
+        else:
+            if not (rr.status_code == 200 and jd.get("day") == n and jd.get("locked") is True and jd.get("unlocked") is False and jd.get("has_content") is True and jd.get("words") == [] and jd.get("quiz") == [] and jd.get("question_count") == 40):
+                ok_days = False
+    check("GET /api/days/1..15 -> Day 1 open (40 words + 40 quiz), Day 2–15 locked with hidden content", ok_days)
     r = client.get("/api/days/16")
     check("GET /api/days/16 -> 404 with 1~15 message", r.status_code == 404 and "1~15" in r.get_json().get("message", ""), r.get_data(as_text=True)[:120])
     check("GET /api/days/0 -> 404", client.get("/api/days/0").status_code == 404)
@@ -416,12 +430,16 @@ def main():
     check("attachment: contains # Day 1 note and 40 words", "# Day 1" in body and sum(1 for w in days["1"]["words"] if w["en"] in body) == 40)
     check("attachment: download filename Day1_단어장.md", "Day1_" in r.headers.get("Content-Disposition", "") or "Day1_%EB" in r.headers.get("Content-Disposition", ""), r.headers.get("Content-Disposition", ""))
     r = client.get("/api/days/15/attachment")
-    check("GET /api/days/15/attachment -> 200 with day 15 words", r.status_code == 200 and "achieve" in r.get_data(as_text=True))
+    check("GET /api/days/15/attachment -> 403 locked", r.status_code == 403 and r.get_json().get("error") == "locked", str(r.status_code))
+    r = client.get("/api/days/2/attachment")
+    check("GET /api/days/2/attachment -> 403 locked", r.status_code == 403 and r.get_json().get("error") == "locked", str(r.status_code))
     check("GET /api/days/16/attachment -> 404", client.get("/api/days/16/attachment").status_code == 404)
 
     # ===================================================================
     print("[3] attendance stamp — POST /api/days/<n>/assignment")
     # ===================================================================
+    r = client.post("/api/days/2/assignment", json={"name_or_id": "홍길동", "text": "잠긴 Day 2 제출 시도"})
+    check("POST assignment day 2 (locked) -> 403 locked", r.status_code == 403 and r.get_json().get("error") == "locked", str(r.status_code))
     r = client.post("/api/days/1/assignment", json={"name_or_id": "홍길동", "text": "employee 직원 / employer 고용주"})
     j = r.get_json()
     check("POST assignment day 1 -> 201 with ASG id & 출석 도장 message", r.status_code == 201 and j.get("ok") and j["assignment"]["id"].startswith("ASG-") and "출석 도장" in j.get("message", ""), str(r.status_code))
@@ -576,9 +594,10 @@ def main():
     c_mig = m_mig.app.test_client()
     mig_load = c_mig.get("/api/load").get_json()
     check("migrate: program upgraded to 아침 10분 영단어 마라톤 / 600단어", mig_load["program"].get("title") == "아침 10분 영단어 마라톤" and mig_load["program"].get("total_words") == 600 and mig_load["program"].get("duration_days") == 15)
-    check("migrate: 15 days × 40 words / 40 quiz", len(mig_load["days"]) == 15 and all(len(d["words"]) == 40 and len(d["quiz"]) == 40 for d in mig_load["days"]))
+    check("migrate: 15 days — Day 1 open (40 words / 40 quiz), Day 2–15 locked with content", len(mig_load["days"]) == 15 and len(mig_load["days"][0]["words"]) == 40 and len(mig_load["days"][0]["quiz"]) == 40 and all(d["locked"] is True and d["has_content"] is True and d["words"] == [] and d["question_count"] == 40 for d in mig_load["days"][1:]))
     saved_mig = json.load(open(os.path.join(d_mig, "store.json"), encoding="utf-8"))
     check("migrate: saved store version 3 & 15 days", saved_mig["version"] == 3 and len(saved_mig["days"]) == 15)
+    check("migrate: saved store keeps 40 words / 40 quiz per day, Day 1 unlocked & Day 2–15 locked", all(len(saved_mig["days"][str(n)]["words"]) == 40 and len(saved_mig["days"][str(n)]["quiz"]) == 40 for n in range(1, 16)) and saved_mig["days"]["1"]["locked"] is False and all(saved_mig["days"][str(n)]["locked"] is True for n in range(2, 16)))
     check("migrate: old seed Day 1 replaced by word Day 1 (employee)", saved_mig["days"]["1"]["words"][0]["en"] == "employee" and saved_mig["days"]["1"]["quiz"][0]["stem"] == "다음 영단어의 뜻으로 가장 알맞은 것은?")
     check("migrate: applicants / assignments / inquiries preserved", saved_mig["applicants"][0]["id"] == "APP-OLD1" and saved_mig["assignments"]["2"][0]["id"] == "ASG-OLD1" and saved_mig["inquiries"][0]["id"] == "INQ-OLD1")
     check("migrate: admin applicant list shows old applicant as paid", c_mig.get("/api/applicants").get_json()["stats"]["total"] == 1)
@@ -612,6 +631,29 @@ def main():
     check("merge: missing day 5 backfilled unlocked (keeps lock=False)", len(mg[4]["words"]) == 40 and mg[4]["locked"] is False)
     saved_merge = json.load(open(os.path.join(d_merge, "store.json"), encoding="utf-8"))
     check("merge: store saved with version 3 & days 1..15", saved_merge["version"] == 3 and len(saved_merge["days"]) == 15)
+
+    # v3 store saved under the old "all days open" program (before lock_policy):
+    # first read upgrades the label and locks Day 2–15 once; later admin unlock sticks.
+    d_lock = os.path.join(tmp_root, "lock_mig")
+    os.makedirs(d_lock, exist_ok=True)
+    legacy = json.loads(store_txt)
+    legacy["program"].pop("lock_policy", None)
+    legacy["program"]["open_days_label"] = "Day 1–15 전체 공개 중"
+    for n in range(1, 16):
+        legacy["days"][str(n)]["locked"] = False
+    with open(os.path.join(d_lock, "store.json"), "w", encoding="utf-8") as fh:
+        json.dump(legacy, fh, ensure_ascii=False)
+    m_lock = _load_module("app_marathon_lockmig", d_lock)
+    c_lock = m_lock.app.test_client()
+    lj = c_lock.get("/api/load").get_json()
+    check("lock policy: legacy all-open store -> Day 1 is the only public day", lj.get("open_days") == [1] and lj["program"].get("lock_policy") == "day1_free" and lj["program"].get("open_days_label") == "Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈", str(lj.get("open_days")))
+    saved_lock = json.load(open(os.path.join(d_lock, "store.json"), encoding="utf-8"))
+    check("lock policy: legacy store saved with Day 1 unlocked & Day 2–15 locked", saved_lock["days"]["1"]["locked"] is False and all(saved_lock["days"][str(n)]["locked"] is True for n in range(2, 16)))
+    check("lock policy: legacy store keeps 40 words / 40 quiz per day internally", all(len(saved_lock["days"][str(n)]["words"]) == 40 and len(saved_lock["days"][str(n)]["quiz"]) == 40 for n in range(1, 16)))
+    r = c_lock.post("/api/days/3/lock", json={"locked": False})
+    check("lock policy: admin unlock day 3 -> 200", r.status_code == 200 and r.get_json()["day"]["locked"] is False, str(r.status_code))
+    lj2 = c_lock.get("/api/load").get_json()
+    check("lock policy: admin unlock after migration sticks (open_days [1, 3], Day 3 words visible)", lj2.get("open_days") == [1, 3] and len(lj2["days"][2]["words"]) == 40 and all(lj2["days"][i]["locked"] is True for i in (1, 3, 4, 5, 6)), str(lj2.get("open_days")))
 
     # corrupt store.json recovery
     d_bad = os.path.join(tmp_root, "bad")
@@ -667,13 +709,19 @@ def main():
         if ok:
             with urllib.request.urlopen(base + "/api/load", timeout=5) as resp:
                 lj = json.loads(resp.read().decode("utf-8"))
-            check("standalone: /api/load -> 15 days, 600 words, title", len(lj["days"]) == 15 and sum(len(d["words"]) for d in lj["days"]) == 600 and lj["program"]["title"] == "아침 10분 영단어 마라톤")
+            check("standalone: /api/load -> 15 days, Day 1 only public (40 words), title", len(lj["days"]) == 15 and sum(len(d["words"]) for d in lj["days"]) == 40 and lj["open_days"] == [1] and lj["program"]["title"] == "아침 10분 영단어 마라톤")
             with urllib.request.urlopen(base + "/?source=pick", timeout=5) as resp:
                 html = resp.read().decode("utf-8")
             check("standalone: GET / -> 200 with hero copy", "아침 10분" in html and "1기 선착순 모집 · 마감 임박" in html and "600<small>단어</small>" in html)
-            with urllib.request.urlopen(base + "/api/days/15/attachment", timeout=5) as resp:
+            with urllib.request.urlopen(base + "/api/days/1/attachment", timeout=5) as resp:
                 md = resp.read().decode("utf-8")
-            check("standalone: day 15 attachment md served", resp.status == 200 and "# Day 15" in md and "achieve" in md)
+            check("standalone: day 1 attachment md served", resp.status == 200 and "# Day 1" in md and "employee" in md)
+            locked_status = None
+            try:
+                urllib.request.urlopen(base + "/api/days/15/attachment", timeout=5)
+            except urllib.error.HTTPError as e:
+                locked_status = e.code
+            check("standalone: day 15 attachment blocked (403 locked)", locked_status == 403, str(locked_status))
             with urllib.request.urlopen(base + "/quiz?source=pick", timeout=5) as resp:
                 check("standalone: /quiz?source=pick -> 200", resp.status == 200 and "아침 10분 영단어 마라톤" in resp.read().decode("utf-8"))
             with urllib.request.urlopen(base + "/real", timeout=5) as resp:
@@ -716,8 +764,8 @@ def main():
         cdb = m_db.app.test_client()
         r = cdb.get("/api/load")
         jl = r.get_json()
-        check("db: first GET /api/load seeds the row -> 15 open days, 600 words", r.status_code == 200 and jl["open_days"] == list(range(1, 16)) and sum(len(d["words"]) for d in jl["days"]) == 600)
-        check("db: seed row inserted under id 'store' with v3 & 15 days / 40 words day 1", "store" in fake.rows and fake.payload()["version"] == 3 and len(fake.payload()["days"]) == 15 and len(fake.payload()["days"]["1"]["words"]) == 40)
+        check("db: first GET /api/load seeds the row -> Day 1 only open, 40 public words", r.status_code == 200 and jl["open_days"] == [1] and sum(len(d["words"]) for d in jl["days"]) == 40, str(jl.get("open_days")))
+        check("db: seed row inserted under id 'store' with v3 & 15 days / 40 words day 1 / Day 2–15 locked", "store" in fake.rows and fake.payload()["version"] == 3 and len(fake.payload()["days"]) == 15 and len(fake.payload()["days"]["1"]["words"]) == 40 and fake.payload()["days"]["1"]["locked"] is False and all(fake.payload()["days"][str(n)]["locked"] is True for n in range(2, 16)))
         check("db: CREATE TABLE IF NOT EXISTS ran and SELECT ... FOR UPDATE used", fake.schema_created and any("FOR UPDATE" in st for st in fake.statements))
         check("db: local store.json not written when DATABASE_URL is set", not os.path.exists(os.path.join(os.environ["DATA_DIR"], "store.json")))
         check("db: guard commits and closes the connection (no rollback)", fake.commits >= 1 and fake.rollbacks == 0 and fake.closes == len(fake.connects) and len(fake.connects) >= 1)
@@ -768,7 +816,7 @@ def main():
         m_db3._pg_connect = fake_mig.connect
         cdb3 = m_db3.app.test_client()
         r = cdb3.get("/api/load")
-        check("db migrate: v2 row upgrades to v3 (15 days, 600 words) & preserves applicant", r.status_code == 200 and len(r.get_json()["days"]) == 15 and sum(len(d["words"]) for d in r.get_json()["days"]) == 600 and fake_mig.payload()["applicants"][0]["id"] == "APP-OLD1" and fake_mig.payload()["version"] == 3)
+        check("db migrate: v2 row upgrades to v3 (15 days; Day 1 open, Day 2–15 locked) & preserves applicant", r.status_code == 200 and len(r.get_json()["days"]) == 15 and r.get_json()["open_days"] == [1] and sum(len(d["words"]) for d in r.get_json()["days"]) == 40 and fake_mig.payload()["applicants"][0]["id"] == "APP-OLD1" and fake_mig.payload()["version"] == 3 and all(fake_mig.payload()["days"][str(n)]["locked"] is True for n in range(2, 16)))
         check("db migrate: inquiry & assignment preserved in row", fake_mig.payload()["inquiries"][0]["id"] == "INQ-OLD1" and fake_mig.payload()["assignments"]["2"][0]["id"] == "ASG-OLD1")
 
         os.environ.pop("DATABASE_URL", None)

@@ -139,7 +139,10 @@ ALLOWED_MIME = {
 OPEN_CHAT_URL = "https://open.kakao.com/o/sB0KSe2i"
 OPEN_CHAT_LABEL = "1기 오픈채팅방 (출석 인증 · 분위기방)"
 
-SEED_UPDATED_AT = "2026-12-21T22:00:00+09:00"
+SEED_UPDATED_AT = "2026-12-21T22:25:00+09:00"
+# Lock policy for the seed: Day 1 free preview, Day 2–15 locked for 1기 participants.
+LOCK_POLICY = "day1_free"
+OPEN_DAYS_LABEL = "Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈"
 
 
 SEED = {
@@ -154,7 +157,8 @@ SEED = {
         "daily_words": WORDS_PER_DAY,
         "total_questions": TOTAL_WORDS,
         "total_words": TOTAL_WORDS,
-        "open_days_label": "Day 1–15 전체 공개 중",
+        "open_days_label": OPEN_DAYS_LABEL,
+        "lock_policy": LOCK_POLICY,
         "enrollment_label": "1기 선착순 모집 · 마감 임박 · 스터디 단독 19,900원 / 69쪽 함정 노트 포함 24,900원 · 입금 안내는 카카오톡 채널 1:1 채팅으로",
         "open_chat_url": OPEN_CHAT_URL,
         "open_chat_label": OPEN_CHAT_LABEL,
@@ -484,9 +488,19 @@ def _merge_seed_content_unlocked(store: dict) -> bool:
         merged_day["upcoming"] = False
         days_raw[str(n)] = merged_day
         changed = True
+    old_program = store.get("program") if isinstance(store.get("program"), dict) else {}
     if store.get("program") != SEED["program"]:
         store["program"] = copy.deepcopy(SEED["program"])
         changed = True
+        # One-time lock policy upgrade: stores saved before the Day 1 free-preview
+        # policy had every day unlocked. Lock Day 2–15 once; later admin unlocks
+        # are kept because the stored program then carries lock_policy == LOCK_POLICY.
+        if old_program.get("lock_policy") != LOCK_POLICY:
+            for n in range(2, TOTAL_DAYS + 1):
+                raw = days_raw.get(str(n))
+                if isinstance(raw, dict) and raw.get("quiz") and not raw.get("cleared") and raw.get("locked") is not True:
+                    raw["locked"] = True
+                    changed = True
     if store.get("version") != SEED["version"]:
         store["version"] = SEED["version"]
         changed = True

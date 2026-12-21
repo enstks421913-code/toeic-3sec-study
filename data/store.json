@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-21T22:00:00+09:00",
+  "updated_at": "2026-12-21T22:25:00+09:00",
   "program": {
     "title": "아침 10분 영단어 마라톤",
     "cohort": "1기",
@@ -10,7 +10,8 @@
     "daily_words": 40,
     "total_questions": 600,
     "total_words": 600,
-    "open_days_label": "Day 1–15 전체 공개 중",
+    "open_days_label": "Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈",
+    "lock_policy": "day1_free",
     "enrollment_label": "1기 선착순 모집 · 마감 임박 · 스터디 단독 19,900원 / 69쪽 함정 노트 포함 24,900원 · 입금 안내는 카카오톡 채널 1:1 채팅으로",
     "open_chat_url": "https://open.kakao.com/o/sB0KSe2i",
     "open_chat_label": "1기 오픈채팅방 (출석 인증 · 분위기방)",
@@ -1001,7 +1002,7 @@
         "content": "# Day 1 · 회사·조직·인사 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 1 (40 / 600)\n\n## 오늘의 단어 40\n1. employee (n.) 직원\n2. employer (n.) 고용주\n3. employment (n.) 고용, 일자리\n4. personnel (n.) 직원들, 인사과\n5. applicant (n.) 지원자\n6. candidate (n.) 후보자, 지원자\n7. recruit (v.) 채용하다\n8. hire (v.) 고용하다\n9. retire (v.) 은퇴하다\n10. resignation (n.) 사직, 사직서\n11. promotion (n.) 승진, 홍보\n12. transfer (v.) 이동하다, 전근하다\n13. department (n.) 부서\n14. supervisor (n.) 상사, 감독관\n15. colleague (n.) 동료\n16. staff (n.) 직원들\n17. manager (n.) 관리자, 매니저\n18. executive (n.) 임원\n19. director (n.) 이사, 책임자\n20. board (n.) 이사회\n21. headquarters (n.) 본사\n22. branch (n.) 지사, 지점\n23. subsidiary (n.) 자회사\n24. division (n.) 부서, 사업부\n25. payroll (n.) 급여 명부\n26. salary (n.) 급여, 연봉\n27. wage (n.) 임금\n28. benefit (n.) 복리후생, 혜택\n29. bonus (n.) 보너스, 상여금\n30. pension (n.) 연금\n31. attendance (n.) 출석, 출근\n32. vacancy (n.) 결원, 빈자리\n33. orientation (n.) 오리엔테이션, 교육\n34. workshop (n.) 워크숍, 연수\n35. evaluate (v.) 평가하다\n36. evaluation (n.) 평가\n37. performance (n.) 성과, 실적\n38. productivity (n.) 생산성\n39. teamwork (n.) 팀워크\n40. appoint (v.) 임명하다\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1689
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "2": {
       "day": 2,
@@ -1009,7 +1010,7 @@
       "topic": "일정·회의·업무",
       "title": "일정과 회의를 잡는 단어 40",
       "summary": "schedule, deadline, agenda, postpone처럼 회의·일정 관리 이메일과 공지에 반복되는 토익 단어 40개를 정리합니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 2 · 일정·회의·업무 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 2 (80 / 600)\n\n## 오늘의 단어 40\n1. schedule (n.) 일정\n2. deadline (n.) 마감 기한\n3. appointment (n.) 약속, 예약\n4. conference (n.) 회의, 학회\n5. convention (n.) 대회, 관례\n6. seminar (n.) 세미나\n7. meeting (n.) 회의\n8. agenda (n.) 안건, 의제\n9. minutes (n.) 회의록\n10. attend (v.) 참석하다\n11. postpone (v.) 연기하다\n12. cancel (v.) 취소하다\n13. reschedule (v.) 일정을 변경하다\n14. confirm (v.) 확인하다\n15. arrange (v.) 준비하다, 주선하다\n16. organize (v.) 조직하다, 준비하다\n17. prepare (v.) 준비하다\n18. participate (v.) 참여하다\n19. register (v.) 등록하다\n20. registration (n.) 등록\n21. venue (n.) 행사 장소\n22. keynote (n.) 기조 연설\n23. presentation (n.) 발표\n24. announce (v.) 발표하다\n25. announcement (n.) 공지, 발표\n26. notify (v.) 통지하다\n27. notice (n.) 공지, 통지\n28. reminder (n.) 알림, 상기\n29. absent (adj.) 결석한\n30. availability (n.) 참석 가능 여부\n31. available (adj.) 시간이 있는, 이용 가능한\n32. tentative (adj.) 잠정적인\n33. urgent (adj.) 긴급한\n34. priority (n.) 우선순위\n35. propose (v.) 제안하다\n36. proposal (n.) 제안서\n37. discuss (v.) 논의하다\n38. discussion (n.) 토의\n39. conclude (v.) 마치다, 결론짓다\n40. adjourn (v.) 휴회하다, 연기하다\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -1984,7 +1985,7 @@
         "content": "# Day 2 · 일정·회의·업무 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 2 (80 / 600)\n\n## 오늘의 단어 40\n1. schedule (n.) 일정\n2. deadline (n.) 마감 기한\n3. appointment (n.) 약속, 예약\n4. conference (n.) 회의, 학회\n5. convention (n.) 대회, 관례\n6. seminar (n.) 세미나\n7. meeting (n.) 회의\n8. agenda (n.) 안건, 의제\n9. minutes (n.) 회의록\n10. attend (v.) 참석하다\n11. postpone (v.) 연기하다\n12. cancel (v.) 취소하다\n13. reschedule (v.) 일정을 변경하다\n14. confirm (v.) 확인하다\n15. arrange (v.) 준비하다, 주선하다\n16. organize (v.) 조직하다, 준비하다\n17. prepare (v.) 준비하다\n18. participate (v.) 참여하다\n19. register (v.) 등록하다\n20. registration (n.) 등록\n21. venue (n.) 행사 장소\n22. keynote (n.) 기조 연설\n23. presentation (n.) 발표\n24. announce (v.) 발표하다\n25. announcement (n.) 공지, 발표\n26. notify (v.) 통지하다\n27. notice (n.) 공지, 통지\n28. reminder (n.) 알림, 상기\n29. absent (adj.) 결석한\n30. availability (n.) 참석 가능 여부\n31. available (adj.) 시간이 있는, 이용 가능한\n32. tentative (adj.) 잠정적인\n33. urgent (adj.) 긴급한\n34. priority (n.) 우선순위\n35. propose (v.) 제안하다\n36. proposal (n.) 제안서\n37. discuss (v.) 논의하다\n38. discussion (n.) 토의\n39. conclude (v.) 마치다, 결론짓다\n40. adjourn (v.) 휴회하다, 연기하다\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1717
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "3": {
       "day": 3,
@@ -1992,7 +1993,7 @@
       "topic": "사무·시설·환경",
       "title": "사무실과 시설을 설명하는 단어 40",
       "summary": "equipment, maintenance, renovation, inspect처럼 사무실·건물·시설 안내문에 자주 나오는 토익 단어 40개입니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 3 · 사무·시설·환경 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 3 (120 / 600)\n\n## 오늘의 단어 40\n1. office (n.) 사무실\n2. equipment (n.) 장비\n3. furniture (n.) 가구\n4. supply (n.) 공급품, 공급\n5. stationery (n.) 문구류\n6. printer (n.) 프린터\n7. copier (n.) 복사기\n8. scanner (n.) 스캐너\n9. cabinet (n.) 캐비닛, 수납장\n10. shelf (n.) 선반\n11. desk (n.) 책상\n12. reception (n.) 접수처, 안내 데스크\n13. lobby (n.) 로비\n14. corridor (n.) 복도\n15. elevator (n.) 엘리베이터\n16. stairway (n.) 계단\n17. parking (n.) 주차\n18. facility (n.) 시설\n19. maintenance (n.) 유지 보수\n20. repair (n.) 수리\n21. renovate (v.) 개조하다\n22. renovation (n.) 개조, 리모델링\n23. install (v.) 설치하다\n24. installation (n.) 설치\n25. inspect (v.) 점검하다\n26. inspection (n.) 점검\n27. replace (v.) 교체하다\n28. replacement (n.) 교체, 교체품\n29. faulty (adj.) 결함이 있는\n30. malfunction (n.) 고장\n31. operate (v.) 작동하다, 운영하다\n32. operation (n.) 운영, 작동\n33. switch (n.) 스위치\n34. outlet (n.) 콘센트, 배출구\n35. lighting (n.) 조명\n36. ventilation (n.) 환기\n37. cleanliness (n.) 청결\n38. janitor (n.) 관리인, 청소부\n39. dispose (v.) 처분하다, 버리다\n40. inventory (n.) 재고, 물품 목록\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -2967,7 +2968,7 @@
         "content": "# Day 3 · 사무·시설·환경 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 3 (120 / 600)\n\n## 오늘의 단어 40\n1. office (n.) 사무실\n2. equipment (n.) 장비\n3. furniture (n.) 가구\n4. supply (n.) 공급품, 공급\n5. stationery (n.) 문구류\n6. printer (n.) 프린터\n7. copier (n.) 복사기\n8. scanner (n.) 스캐너\n9. cabinet (n.) 캐비닛, 수납장\n10. shelf (n.) 선반\n11. desk (n.) 책상\n12. reception (n.) 접수처, 안내 데스크\n13. lobby (n.) 로비\n14. corridor (n.) 복도\n15. elevator (n.) 엘리베이터\n16. stairway (n.) 계단\n17. parking (n.) 주차\n18. facility (n.) 시설\n19. maintenance (n.) 유지 보수\n20. repair (n.) 수리\n21. renovate (v.) 개조하다\n22. renovation (n.) 개조, 리모델링\n23. install (v.) 설치하다\n24. installation (n.) 설치\n25. inspect (v.) 점검하다\n26. inspection (n.) 점검\n27. replace (v.) 교체하다\n28. replacement (n.) 교체, 교체품\n29. faulty (adj.) 결함이 있는\n30. malfunction (n.) 고장\n31. operate (v.) 작동하다, 운영하다\n32. operation (n.) 운영, 작동\n33. switch (n.) 스위치\n34. outlet (n.) 콘센트, 배출구\n35. lighting (n.) 조명\n36. ventilation (n.) 환기\n37. cleanliness (n.) 청결\n38. janitor (n.) 관리인, 청소부\n39. dispose (v.) 처분하다, 버리다\n40. inventory (n.) 재고, 물품 목록\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1625
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "4": {
       "day": 4,
@@ -2975,7 +2976,7 @@
       "topic": "재무·회계·예산",
       "title": "돈과 숫자를 다루는 회계 단어 40",
       "summary": "budget, expense, revenue, invoice처럼 토익 Part 5·7 재무 지문의 핵심이 되는 회계·예산 단어 40개입니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 4 · 재무·회계·예산 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 4 (160 / 600)\n\n## 오늘의 단어 40\n1. finance (n.) 재무, 금융\n2. financial (adj.) 재무의\n3. accounting (n.) 회계\n4. budget (n.) 예산\n5. expense (n.) 경비, 비용\n6. expenditure (n.) 지출\n7. revenue (n.) 매출, 수익\n8. profit (n.) 이익\n9. loss (n.) 손실\n10. income (n.) 소득\n11. tax (n.) 세금\n12. invoice (n.) 청구서\n13. receipt (n.) 영수증\n14. refund (n.) 환불\n15. reimburse (v.) 상환하다\n16. reimbursement (n.) 비용 상환\n17. audit (n.) 회계 감사\n18. auditor (n.) 감사관\n19. asset (n.) 자산\n20. liability (n.) 부채, 책임\n21. capital (n.) 자본\n22. invest (v.) 투자하다\n23. investment (n.) 투자\n24. shareholder (n.) 주주\n25. dividend (n.) 배당금\n26. currency (n.) 통화\n27. exchange (n.) 교환, 환전\n28. transaction (n.) 거래\n29. balance (n.) 잔액, 균형\n30. statement (n.) 명세서\n31. estimate (n.) 견적, 추산\n32. quotation (n.) 견적서\n33. discount (n.) 할인\n34. deposit (n.) 보증금, 예금\n35. withdraw (v.) 인출하다\n36. loan (n.) 대출\n37. interest (n.) 이자, 관심\n38. quarterly (adj.) 분기의\n39. fiscal (adj.) 회계의, 재정의\n40. forecast (n.) 예측\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -3950,7 +3951,7 @@
         "content": "# Day 4 · 재무·회계·예산 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 4 (160 / 600)\n\n## 오늘의 단어 40\n1. finance (n.) 재무, 금융\n2. financial (adj.) 재무의\n3. accounting (n.) 회계\n4. budget (n.) 예산\n5. expense (n.) 경비, 비용\n6. expenditure (n.) 지출\n7. revenue (n.) 매출, 수익\n8. profit (n.) 이익\n9. loss (n.) 손실\n10. income (n.) 소득\n11. tax (n.) 세금\n12. invoice (n.) 청구서\n13. receipt (n.) 영수증\n14. refund (n.) 환불\n15. reimburse (v.) 상환하다\n16. reimbursement (n.) 비용 상환\n17. audit (n.) 회계 감사\n18. auditor (n.) 감사관\n19. asset (n.) 자산\n20. liability (n.) 부채, 책임\n21. capital (n.) 자본\n22. invest (v.) 투자하다\n23. investment (n.) 투자\n24. shareholder (n.) 주주\n25. dividend (n.) 배당금\n26. currency (n.) 통화\n27. exchange (n.) 교환, 환전\n28. transaction (n.) 거래\n29. balance (n.) 잔액, 균형\n30. statement (n.) 명세서\n31. estimate (n.) 견적, 추산\n32. quotation (n.) 견적서\n33. discount (n.) 할인\n34. deposit (n.) 보증금, 예금\n35. withdraw (v.) 인출하다\n36. loan (n.) 대출\n37. interest (n.) 이자, 관심\n38. quarterly (adj.) 분기의\n39. fiscal (adj.) 회계의, 재정의\n40. forecast (n.) 예측\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1535
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "5": {
       "day": 5,
@@ -3958,7 +3959,7 @@
       "topic": "마케팅·광고·판매",
       "title": "마케팅과 판매를 말하는 단어 40",
       "summary": "campaign, promote, consumer, survey처럼 광고·판매·시장 조사 지문에 반복되는 토익 단어 40개를 익힙니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 5 · 마케팅·광고·판매 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 5 (200 / 600)\n\n## 오늘의 단어 40\n1. marketing (n.) 마케팅\n2. advertise (v.) 광고하다\n3. advertisement (n.) 광고\n4. campaign (n.) 캠페인\n5. promote (v.) 홍보하다, 촉진하다\n6. brand (n.) 브랜드\n7. slogan (n.) 슬로건\n8. consumer (n.) 소비자\n9. customer (n.) 고객\n10. client (n.) 고객, 의뢰인\n11. purchase (v.) 구매하다\n12. sale (n.) 판매, 세일\n13. retail (n.) 소매\n14. wholesale (n.) 도매\n15. merchandise (n.) 상품\n16. product (n.) 제품\n17. launch (v.) 출시하다\n18. release (v.) 출시하다, 발표하다\n19. distribute (v.) 유통하다, 배포하다\n20. distribution (n.) 유통\n21. survey (n.) 설문 조사\n22. research (n.) 연구, 조사\n23. analyze (v.) 분석하다\n24. analysis (n.) 분석\n25. strategy (n.) 전략\n26. target (n.) 목표, 대상\n27. competitor (n.) 경쟁사\n28. competition (n.) 경쟁\n29. share (n.) 점유율, 주식\n30. demand (n.) 수요\n31. trend (n.) 추세, 유행\n32. feedback (n.) 의견, 피드백\n33. review (n.) 후기, 검토\n34. rating (n.) 평가, 등급\n35. loyalty (n.) 충성도\n36. sponsor (v.) 후원하다\n37. endorse (v.) 홍보하다, 지지하다\n38. attract (v.) 끌어들이다\n39. boost (v.) 촉진하다, 높이다\n40. expand (v.) 확장하다\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -4933,7 +4934,7 @@
         "content": "# Day 5 · 마케팅·광고·판매 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 5 (200 / 600)\n\n## 오늘의 단어 40\n1. marketing (n.) 마케팅\n2. advertise (v.) 광고하다\n3. advertisement (n.) 광고\n4. campaign (n.) 캠페인\n5. promote (v.) 홍보하다, 촉진하다\n6. brand (n.) 브랜드\n7. slogan (n.) 슬로건\n8. consumer (n.) 소비자\n9. customer (n.) 고객\n10. client (n.) 고객, 의뢰인\n11. purchase (v.) 구매하다\n12. sale (n.) 판매, 세일\n13. retail (n.) 소매\n14. wholesale (n.) 도매\n15. merchandise (n.) 상품\n16. product (n.) 제품\n17. launch (v.) 출시하다\n18. release (v.) 출시하다, 발표하다\n19. distribute (v.) 유통하다, 배포하다\n20. distribution (n.) 유통\n21. survey (n.) 설문 조사\n22. research (n.) 연구, 조사\n23. analyze (v.) 분석하다\n24. analysis (n.) 분석\n25. strategy (n.) 전략\n26. target (n.) 목표, 대상\n27. competitor (n.) 경쟁사\n28. competition (n.) 경쟁\n29. share (n.) 점유율, 주식\n30. demand (n.) 수요\n31. trend (n.) 추세, 유행\n32. feedback (n.) 의견, 피드백\n33. review (n.) 후기, 검토\n34. rating (n.) 평가, 등급\n35. loyalty (n.) 충성도\n36. sponsor (v.) 후원하다\n37. endorse (v.) 홍보하다, 지지하다\n38. attract (v.) 끌어들이다\n39. boost (v.) 촉진하다, 높이다\n40. expand (v.) 확장하다\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1632
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "6": {
       "day": 6,
@@ -4941,7 +4942,7 @@
       "topic": "고객 서비스·클레임",
       "title": "고객 응대와 불만 처리를 말하는 단어 40",
       "summary": "inquiry, complaint, warranty, compensate처럼 고객 서비스·불만 처리·환불 지문에 빠지지 않는 토익 단어 40개입니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 6 · 고객 서비스·클레임 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 6 (240 / 600)\n\n## 오늘의 단어 40\n1. service (n.) 서비스\n2. inquiry (n.) 문의\n3. complaint (n.) 불만, 컴플레인\n4. complain (v.) 불평하다\n5. claim (n.) 청구, 주장\n6. request (n.) 요청\n7. respond (v.) 응답하다\n8. response (n.) 응답\n9. resolve (v.) 해결하다\n10. resolution (n.) 해결책, 해결\n11. apology (n.) 사과\n12. apologize (v.) 사과하다\n13. inconvenience (n.) 불편\n14. defective (adj.) 결함이 있는\n15. damage (n.) 손상, 손해\n16. damaged (adj.) 손상된\n17. substitute (n.) 대체품\n18. warranty (n.) 품질 보증서\n19. policy (n.) 정책, 규정\n20. courtesy (n.) 예의, 친절\n21. satisfaction (n.) 만족\n22. satisfy (v.) 만족시키다\n23. assist (v.) 돕다\n24. assistance (n.) 도움\n25. representative (n.) 담당자, 대표\n26. contact (v.) 연락하다\n27. reply (v.) 답장하다\n28. follow-up (n.) 후속 조치\n29. handle (v.) 처리하다\n30. issue (n.) 문제, 사안\n31. delay (n.) 지연\n32. return (v.) 반품하다, 돌려주다\n33. error (n.) 오류\n34. mistake (n.) 실수\n35. guarantee (v.) 보장하다\n36. compensate (v.) 보상하다\n37. compensation (n.) 보상\n38. escalate (v.) 상위자에게 보고하다\n39. courteous (adj.) 정중한\n40. prompt (adj.) 신속한\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -5916,7 +5917,7 @@
         "content": "# Day 6 · 고객 서비스·클레임 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 6 (240 / 600)\n\n## 오늘의 단어 40\n1. service (n.) 서비스\n2. inquiry (n.) 문의\n3. complaint (n.) 불만, 컴플레인\n4. complain (v.) 불평하다\n5. claim (n.) 청구, 주장\n6. request (n.) 요청\n7. respond (v.) 응답하다\n8. response (n.) 응답\n9. resolve (v.) 해결하다\n10. resolution (n.) 해결책, 해결\n11. apology (n.) 사과\n12. apologize (v.) 사과하다\n13. inconvenience (n.) 불편\n14. defective (adj.) 결함이 있는\n15. damage (n.) 손상, 손해\n16. damaged (adj.) 손상된\n17. substitute (n.) 대체품\n18. warranty (n.) 품질 보증서\n19. policy (n.) 정책, 규정\n20. courtesy (n.) 예의, 친절\n21. satisfaction (n.) 만족\n22. satisfy (v.) 만족시키다\n23. assist (v.) 돕다\n24. assistance (n.) 도움\n25. representative (n.) 담당자, 대표\n26. contact (v.) 연락하다\n27. reply (v.) 답장하다\n28. follow-up (n.) 후속 조치\n29. handle (v.) 처리하다\n30. issue (n.) 문제, 사안\n31. delay (n.) 지연\n32. return (v.) 반품하다, 돌려주다\n33. error (n.) 오류\n34. mistake (n.) 실수\n35. guarantee (v.) 보장하다\n36. compensate (v.) 보상하다\n37. compensation (n.) 보상\n38. escalate (v.) 상위자에게 보고하다\n39. courteous (adj.) 정중한\n40. prompt (adj.) 신속한\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1632
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "7": {
       "day": 7,
@@ -5924,7 +5925,7 @@
       "topic": "무역·물류·배송",
       "title": "무역과 물류를 움직이는 단어 40",
       "summary": "shipment, cargo, warehouse, customs처럼 수출입·운송·배송 지문의 핵심 토익 단어 40개를 정리합니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 7 · 무역·물류·배송 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 7 (280 / 600)\n\n## 오늘의 단어 40\n1. shipment (n.) 배송품, 선적\n2. shipping (n.) 배송, 운송\n3. deliver (v.) 배달하다\n4. delivery (n.) 배달\n5. cargo (n.) 화물\n6. freight (n.) 화물 운송, 운송비\n7. warehouse (n.) 창고\n8. logistics (n.) 물류\n9. transport (v.) 운송하다\n10. transportation (n.) 운송\n11. carrier (n.) 운송업체\n12. courier (n.) 택배 기사, 운송업체\n13. package (n.) 소포, 포장\n14. parcel (n.) 소포\n15. container (n.) 컨테이너\n16. export (v.) 수출하다\n17. import (v.) 수입하다\n18. customs (n.) 세관\n19. tariff (n.) 관세\n20. duty (n.) 관세, 의무\n21. overseas (adj.) 해외의\n22. abroad (adv.) 해외에\n23. destination (n.) 목적지\n24. origin (n.) 원산지, 기원\n25. port (n.) 항구\n26. dock (n.) 부두, 선창\n27. terminal (n.) 터미널\n28. route (n.) 경로\n29. transit (n.) 수송, 통과\n30. dispatch (v.) 발송하다\n31. track (v.) 추적하다\n32. tracking (n.) 배송 추적\n33. stock (n.) 재고\n34. shortage (n.) 부족\n35. supplier (n.) 공급업체\n36. vendor (n.) 판매업체\n37. packaging (n.) 포장, 포장재\n38. label (n.) 라벨, 표기\n39. unload (v.) 하역하다, 내리다\n40. punctual (adj.) 시간을 잘 지키는\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -6899,7 +6900,7 @@
         "content": "# Day 7 · 무역·물류·배송 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 7 (280 / 600)\n\n## 오늘의 단어 40\n1. shipment (n.) 배송품, 선적\n2. shipping (n.) 배송, 운송\n3. deliver (v.) 배달하다\n4. delivery (n.) 배달\n5. cargo (n.) 화물\n6. freight (n.) 화물 운송, 운송비\n7. warehouse (n.) 창고\n8. logistics (n.) 물류\n9. transport (v.) 운송하다\n10. transportation (n.) 운송\n11. carrier (n.) 운송업체\n12. courier (n.) 택배 기사, 운송업체\n13. package (n.) 소포, 포장\n14. parcel (n.) 소포\n15. container (n.) 컨테이너\n16. export (v.) 수출하다\n17. import (v.) 수입하다\n18. customs (n.) 세관\n19. tariff (n.) 관세\n20. duty (n.) 관세, 의무\n21. overseas (adj.) 해외의\n22. abroad (adv.) 해외에\n23. destination (n.) 목적지\n24. origin (n.) 원산지, 기원\n25. port (n.) 항구\n26. dock (n.) 부두, 선창\n27. terminal (n.) 터미널\n28. route (n.) 경로\n29. transit (n.) 수송, 통과\n30. dispatch (v.) 발송하다\n31. track (v.) 추적하다\n32. tracking (n.) 배송 추적\n33. stock (n.) 재고\n34. shortage (n.) 부족\n35. supplier (n.) 공급업체\n36. vendor (n.) 판매업체\n37. packaging (n.) 포장, 포장재\n38. label (n.) 라벨, 표기\n39. unload (v.) 하역하다, 내리다\n40. punctual (adj.) 시간을 잘 지키는\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1603
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "8": {
       "day": 8,
@@ -6907,7 +6908,7 @@
       "topic": "제조·생산·품질",
       "title": "제조와 품질 관리를 말하는 단어 40",
       "summary": "manufacture, assembly, defect, quality처럼 공장·생산·품질 관리 지문에 자주 나오는 토익 단어 40개입니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 8 · 제조·생산·품질 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 8 (320 / 600)\n\n## 오늘의 단어 40\n1. manufacture (v.) 제조하다\n2. manufacturer (n.) 제조업체\n3. manufacturing (n.) 제조업\n4. production (n.) 생산\n5. produce (v.) 생산하다\n6. factory (n.) 공장\n7. plant (n.) 공장, 설비\n8. assembly (n.) 조립\n9. component (n.) 부품\n10. material (n.) 재료\n11. raw (adj.) 가공하지 않은\n12. machine (n.) 기계\n13. machinery (n.) 기계류\n14. device (n.) 장치\n15. automate (v.) 자동화하다\n16. automation (n.) 자동화\n17. efficiency (n.) 효율\n18. efficient (adj.) 효율적인\n19. quality (n.) 품질\n20. standard (n.) 기준, 표준\n21. specification (n.) 사양, 명세\n22. durable (adj.) 내구성 있는\n23. defect (n.) 결함\n24. flaw (n.) 결점, 흠\n25. output (n.) 생산량, 산출물\n26. capacity (n.) 생산 능력, 수용력\n27. procedure (n.) 절차\n28. process (n.) 과정\n29. precaution (n.) 예방 조치\n30. hazardous (adj.) 위험한\n31. halt (v.) 중단하다\n32. shift (n.) 교대 근무\n33. monitor (v.) 감시하다, 점검하다\n34. test (v.) 시험하다\n35. approve (v.) 승인하다\n36. approval (n.) 승인\n37. yield (v.) 산출하다, 생산하다\n38. maintain (v.) 유지하다\n39. workplace (n.) 일터, 작업장\n40. safety (n.) 안전\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -7882,7 +7883,7 @@
         "content": "# Day 8 · 제조·생산·품질 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 8 (320 / 600)\n\n## 오늘의 단어 40\n1. manufacture (v.) 제조하다\n2. manufacturer (n.) 제조업체\n3. manufacturing (n.) 제조업\n4. production (n.) 생산\n5. produce (v.) 생산하다\n6. factory (n.) 공장\n7. plant (n.) 공장, 설비\n8. assembly (n.) 조립\n9. component (n.) 부품\n10. material (n.) 재료\n11. raw (adj.) 가공하지 않은\n12. machine (n.) 기계\n13. machinery (n.) 기계류\n14. device (n.) 장치\n15. automate (v.) 자동화하다\n16. automation (n.) 자동화\n17. efficiency (n.) 효율\n18. efficient (adj.) 효율적인\n19. quality (n.) 품질\n20. standard (n.) 기준, 표준\n21. specification (n.) 사양, 명세\n22. durable (adj.) 내구성 있는\n23. defect (n.) 결함\n24. flaw (n.) 결점, 흠\n25. output (n.) 생산량, 산출물\n26. capacity (n.) 생산 능력, 수용력\n27. procedure (n.) 절차\n28. process (n.) 과정\n29. precaution (n.) 예방 조치\n30. hazardous (adj.) 위험한\n31. halt (v.) 중단하다\n32. shift (n.) 교대 근무\n33. monitor (v.) 감시하다, 점검하다\n34. test (v.) 시험하다\n35. approve (v.) 승인하다\n36. approval (n.) 승인\n37. yield (v.) 산출하다, 생산하다\n38. maintain (v.) 유지하다\n39. workplace (n.) 일터, 작업장\n40. safety (n.) 안전\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1615
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "9": {
       "day": 9,
@@ -7890,7 +7891,7 @@
       "topic": "계약·법률·규정",
       "title": "계약서와 규정을 읽는 단어 40",
       "summary": "contract, clause, expire, comply처럼 계약·규정·법률 지문에 꼭 나오는 토익 단어 40개를 정리합니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 9 · 계약·법률·규정 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 9 (360 / 600)\n\n## 오늘의 단어 40\n1. contract (n.) 계약, 계약서\n2. agreement (n.) 합의, 계약\n3. negotiate (v.) 협상하다\n4. negotiation (n.) 협상\n5. terms (n.) 조건\n6. condition (n.) 조건, 상태\n7. clause (n.) 조항\n8. sign (v.) 서명하다\n9. signature (n.) 서명\n10. renew (v.) 갱신하다\n11. renewal (n.) 갱신\n12. expire (v.) 만료되다\n13. expiration (n.) 만료\n14. valid (adj.) 유효한\n15. validity (n.) 유효성\n16. legal (adj.) 법적인\n17. lawyer (n.) 변호사\n18. regulation (n.) 규정\n19. rule (n.) 규칙\n20. comply (v.) 준수하다\n21. compliance (n.) 준수\n22. violation (n.) 위반\n23. violate (v.) 위반하다\n24. penalty (n.) 벌금, 처벌\n25. fine (n.) 벌금\n26. liable (adj.) 책임이 있는\n27. obligation (n.) 의무\n28. confidential (adj.) 기밀의\n29. confidentiality (n.) 기밀성\n30. disclose (v.) 공개하다, 누설하다\n31. prohibit (v.) 금지하다\n32. require (v.) 요구하다\n33. requirement (n.) 요구 사항\n34. permit (v.) 허가하다\n35. permission (n.) 허가\n36. enforce (v.) 시행하다, 집행하다\n37. dispute (n.) 분쟁\n38. settle (v.) 해결하다\n39. settlement (n.) 합의, 정산\n40. witness (n.) 증인\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -8865,7 +8866,7 @@
         "content": "# Day 9 · 계약·법률·규정 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 9 (360 / 600)\n\n## 오늘의 단어 40\n1. contract (n.) 계약, 계약서\n2. agreement (n.) 합의, 계약\n3. negotiate (v.) 협상하다\n4. negotiation (n.) 협상\n5. terms (n.) 조건\n6. condition (n.) 조건, 상태\n7. clause (n.) 조항\n8. sign (v.) 서명하다\n9. signature (n.) 서명\n10. renew (v.) 갱신하다\n11. renewal (n.) 갱신\n12. expire (v.) 만료되다\n13. expiration (n.) 만료\n14. valid (adj.) 유효한\n15. validity (n.) 유효성\n16. legal (adj.) 법적인\n17. lawyer (n.) 변호사\n18. regulation (n.) 규정\n19. rule (n.) 규칙\n20. comply (v.) 준수하다\n21. compliance (n.) 준수\n22. violation (n.) 위반\n23. violate (v.) 위반하다\n24. penalty (n.) 벌금, 처벌\n25. fine (n.) 벌금\n26. liable (adj.) 책임이 있는\n27. obligation (n.) 의무\n28. confidential (adj.) 기밀의\n29. confidentiality (n.) 기밀성\n30. disclose (v.) 공개하다, 누설하다\n31. prohibit (v.) 금지하다\n32. require (v.) 요구하다\n33. requirement (n.) 요구 사항\n34. permit (v.) 허가하다\n35. permission (n.) 허가\n36. enforce (v.) 시행하다, 집행하다\n37. dispute (n.) 분쟁\n38. settle (v.) 해결하다\n39. settlement (n.) 합의, 정산\n40. witness (n.) 증인\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1575
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "10": {
       "day": 10,
@@ -8873,7 +8874,7 @@
       "topic": "구매·주문·결제",
       "title": "주문하고 계산하는 단어 40",
       "summary": "order, payment, invoice(checkout), refundable처럼 주문·결제·청구 지문에 반복되는 토익 단어 40개입니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 10 · 구매·주문·결제 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 10 (400 / 600)\n\n## 오늘의 단어 40\n1. order (n.) 주문\n2. buyer (n.) 구매자\n3. seller (n.) 판매자\n4. catalog (n.) 카탈로그\n5. brochure (n.) 브로슈어, 안내서\n6. quote (v.) 견적을 내다\n7. bill (n.) 청구서, 계산서\n8. payment (n.) 결제, 지불\n9. pay (v.) 지불하다\n10. payable (adj.) 지불해야 할\n11. installment (n.) 할부\n12. cash (n.) 현금\n13. credit (n.) 신용, 신용카드\n14. debit (n.) 직불, 차변\n15. check (n.) 수표\n16. charge (v.) 청구하다, 요금\n17. fee (n.) 수수료\n18. price (n.) 가격\n19. cost (n.) 비용\n20. rate (n.) 요율, 비율\n21. total (n.) 합계\n22. amount (n.) 금액\n23. quantity (n.) 수량\n24. checkout (n.) 계산대, 결제\n25. cart (n.) 장바구니\n26. coupon (n.) 쿠폰\n27. voucher (n.) 상품권, 바우처\n28. billing (n.) 청구\n29. due (adj.) 만기가 된, 지불해야 할\n30. overdue (adj.) 연체된\n31. cancellation (n.) 취소\n32. bulk (n.) 대량\n33. bid (n.) 입찰\n34. tender (n.) 입찰서\n35. purchasing (n.) 구매, 구매 부서\n36. procurement (n.) 조달\n37. bargain (n.) 특가, 흥정\n38. rebate (n.) 환급금\n39. surcharge (n.) 추가 요금\n40. refundable (adj.) 환불 가능한\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -9848,7 +9849,7 @@
         "content": "# Day 10 · 구매·주문·결제 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 10 (400 / 600)\n\n## 오늘의 단어 40\n1. order (n.) 주문\n2. buyer (n.) 구매자\n3. seller (n.) 판매자\n4. catalog (n.) 카탈로그\n5. brochure (n.) 브로슈어, 안내서\n6. quote (v.) 견적을 내다\n7. bill (n.) 청구서, 계산서\n8. payment (n.) 결제, 지불\n9. pay (v.) 지불하다\n10. payable (adj.) 지불해야 할\n11. installment (n.) 할부\n12. cash (n.) 현금\n13. credit (n.) 신용, 신용카드\n14. debit (n.) 직불, 차변\n15. check (n.) 수표\n16. charge (v.) 청구하다, 요금\n17. fee (n.) 수수료\n18. price (n.) 가격\n19. cost (n.) 비용\n20. rate (n.) 요율, 비율\n21. total (n.) 합계\n22. amount (n.) 금액\n23. quantity (n.) 수량\n24. checkout (n.) 계산대, 결제\n25. cart (n.) 장바구니\n26. coupon (n.) 쿠폰\n27. voucher (n.) 상품권, 바우처\n28. billing (n.) 청구\n29. due (adj.) 만기가 된, 지불해야 할\n30. overdue (adj.) 연체된\n31. cancellation (n.) 취소\n32. bulk (n.) 대량\n33. bid (n.) 입찰\n34. tender (n.) 입찰서\n35. purchasing (n.) 구매, 구매 부서\n36. procurement (n.) 조달\n37. bargain (n.) 특가, 흥정\n38. rebate (n.) 환급금\n39. surcharge (n.) 추가 요금\n40. refundable (adj.) 환불 가능한\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1568
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "11": {
       "day": 11,
@@ -9856,7 +9857,7 @@
       "topic": "출장·여행·호텔·교통",
       "title": "출장과 여행을 준비하는 단어 40",
       "summary": "itinerary, departure, accommodation, reservation처럼 출장·공항·호텔·교통 안내문에 자주 나오는 토익 단어 40개입니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 11 · 출장·여행·호텔·교통 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 11 (440 / 600)\n\n## 오늘의 단어 40\n1. travel (n.) 여행\n2. trip (n.) 출장, 여행\n3. journey (n.) 여정\n4. itinerary (n.) 여행 일정표\n5. departure (n.) 출발\n6. arrival (n.) 도착\n7. depart (v.) 출발하다\n8. arrive (v.) 도착하다\n9. flight (n.) 항공편\n10. airline (n.) 항공사\n11. passenger (n.) 승객\n12. boarding (n.) 탑승\n13. luggage (n.) 수하물\n14. baggage (n.) 짐, 수하물\n15. passport (n.) 여권\n16. visa (n.) 비자\n17. reservation (n.) 예약\n18. book (v.) 예약하다\n19. accommodation (n.) 숙박 시설\n20. hotel (n.) 호텔\n21. suite (n.) 스위트룸\n22. amenity (n.) 편의 시설, 어메니티\n23. shuttle (n.) 셔틀버스\n24. taxi (n.) 택시\n25. subway (n.) 지하철\n26. railway (n.) 철도\n27. timetable (n.) 시간표\n28. fare (n.) 요금\n29. layover (n.) 경유, 환승 대기\n30. check-in (n.) 체크인\n31. check-out (n.) 체크아웃\n32. tour (n.) 관광, 투어\n33. sightseeing (n.) 관광\n34. guide (n.) 안내인, 가이드\n35. allowance (n.) 수당, 용돈\n36. domestic (adj.) 국내의\n37. international (adj.) 국제적인\n38. commute (v.) 통근하다\n39. concierge (n.) 호텔 안내원\n40. reconfirm (v.) 재확인하다\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -10831,7 +10832,7 @@
         "content": "# Day 11 · 출장·여행·호텔·교통 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 11 (440 / 600)\n\n## 오늘의 단어 40\n1. travel (n.) 여행\n2. trip (n.) 출장, 여행\n3. journey (n.) 여정\n4. itinerary (n.) 여행 일정표\n5. departure (n.) 출발\n6. arrival (n.) 도착\n7. depart (v.) 출발하다\n8. arrive (v.) 도착하다\n9. flight (n.) 항공편\n10. airline (n.) 항공사\n11. passenger (n.) 승객\n12. boarding (n.) 탑승\n13. luggage (n.) 수하물\n14. baggage (n.) 짐, 수하물\n15. passport (n.) 여권\n16. visa (n.) 비자\n17. reservation (n.) 예약\n18. book (v.) 예약하다\n19. accommodation (n.) 숙박 시설\n20. hotel (n.) 호텔\n21. suite (n.) 스위트룸\n22. amenity (n.) 편의 시설, 어메니티\n23. shuttle (n.) 셔틀버스\n24. taxi (n.) 택시\n25. subway (n.) 지하철\n26. railway (n.) 철도\n27. timetable (n.) 시간표\n28. fare (n.) 요금\n29. layover (n.) 경유, 환승 대기\n30. check-in (n.) 체크인\n31. check-out (n.) 체크아웃\n32. tour (n.) 관광, 투어\n33. sightseeing (n.) 관광\n34. guide (n.) 안내인, 가이드\n35. allowance (n.) 수당, 용돈\n36. domestic (adj.) 국내의\n37. international (adj.) 국제적인\n38. commute (v.) 통근하다\n39. concierge (n.) 호텔 안내원\n40. reconfirm (v.) 재확인하다\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1572
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "12": {
       "day": 12,
@@ -10839,7 +10840,7 @@
       "topic": "부동산·건설·설비",
       "title": "부동산과 건물을 설명하는 단어 40",
       "summary": "lease, tenant, construction, relocate처럼 부동산·건설·이전 안내 지문에 자주 등장하는 토익 단어 40개입니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 12 · 부동산·건설·설비 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 12 (480 / 600)\n\n## 오늘의 단어 40\n1. property (n.) 부동산, 재산\n2. premises (n.) 건물 및 부지, 사업장\n3. lease (n.) 임대차 계약\n4. tenant (n.) 세입자\n5. landlord (n.) 임대인, 집주인\n6. rent (n.) 집세, 임대료\n7. mortgage (n.) 주택 담보 대출\n8. construction (n.) 건설\n9. construct (v.) 건설하다\n10. contractor (n.) 계약업체, 건설업자\n11. architect (n.) 건축가\n12. blueprint (n.) 설계도\n13. site (n.) 현장, 부지\n14. location (n.) 위치\n15. landmark (n.) 명소, 주요 지형물\n16. resident (n.) 주민, 거주자\n17. residence (n.) 거주지, 주택\n18. neighborhood (n.) 동네, 인근 지역\n19. downtown (n.) 도심\n20. suburb (n.) 교외\n21. urban (adj.) 도시의\n22. rural (adj.) 시골의\n23. space (n.) 공간\n24. floor (n.) 층, 바닥\n25. ceiling (n.) 천장\n26. roof (n.) 지붕\n27. basement (n.) 지하실\n28. entrance (n.) 입구\n29. exit (n.) 출구\n30. relocate (v.) 이전하다\n31. relocation (n.) 이전\n32. build (v.) 짓다, 건설하다\n33. extension (n.) 증축, 연장\n34. demolish (v.) 철거하다\n35. zoning (n.) 용도 구역 지정\n36. occupancy (n.) 입주, 사용\n37. utilities (n.) 공공 요금\n38. plumbing (n.) 배관\n39. heating (n.) 난방\n40. appliance (n.) 가전제품\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -11814,7 +11815,7 @@
         "content": "# Day 12 · 부동산·건설·설비 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 12 (480 / 600)\n\n## 오늘의 단어 40\n1. property (n.) 부동산, 재산\n2. premises (n.) 건물 및 부지, 사업장\n3. lease (n.) 임대차 계약\n4. tenant (n.) 세입자\n5. landlord (n.) 임대인, 집주인\n6. rent (n.) 집세, 임대료\n7. mortgage (n.) 주택 담보 대출\n8. construction (n.) 건설\n9. construct (v.) 건설하다\n10. contractor (n.) 계약업체, 건설업자\n11. architect (n.) 건축가\n12. blueprint (n.) 설계도\n13. site (n.) 현장, 부지\n14. location (n.) 위치\n15. landmark (n.) 명소, 주요 지형물\n16. resident (n.) 주민, 거주자\n17. residence (n.) 거주지, 주택\n18. neighborhood (n.) 동네, 인근 지역\n19. downtown (n.) 도심\n20. suburb (n.) 교외\n21. urban (adj.) 도시의\n22. rural (adj.) 시골의\n23. space (n.) 공간\n24. floor (n.) 층, 바닥\n25. ceiling (n.) 천장\n26. roof (n.) 지붕\n27. basement (n.) 지하실\n28. entrance (n.) 입구\n29. exit (n.) 출구\n30. relocate (v.) 이전하다\n31. relocation (n.) 이전\n32. build (v.) 짓다, 건설하다\n33. extension (n.) 증축, 연장\n34. demolish (v.) 철거하다\n35. zoning (n.) 용도 구역 지정\n36. occupancy (n.) 입주, 사용\n37. utilities (n.) 공공 요금\n38. plumbing (n.) 배관\n39. heating (n.) 난방\n40. appliance (n.) 가전제품\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1650
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "13": {
       "day": 13,
@@ -11822,7 +11823,7 @@
       "topic": "기술·IT·연구개발",
       "title": "기술과 IT를 말하는 단어 40",
       "summary": "software, database, update, prototype처럼 IT·기술·연구개발 지문에 자주 나오는 토익 단어 40개를 정리합니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 13 · 기술·IT·연구개발 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 13 (520 / 600)\n\n## 오늘의 단어 40\n1. technology (n.) 기술\n2. technical (adj.) 기술적인\n3. digital (adj.) 디지털의\n4. software (n.) 소프트웨어\n5. hardware (n.) 하드웨어\n6. database (n.) 데이터베이스\n7. network (n.) 네트워크\n8. server (n.) 서버\n9. gadget (n.) 소형 기기\n10. update (v.) 업데이트하다\n11. upgrade (v.) 업그레이드하다\n12. download (v.) 다운로드하다\n13. upload (v.) 업로드하다\n14. access (v.) 접근하다\n15. password (n.) 비밀번호\n16. security (n.) 보안\n17. secure (adj.) 안전한\n18. data (n.) 데이터\n19. file (n.) 파일\n20. backup (n.) 백업\n21. storage (n.) 저장 공간\n22. cloud (n.) 클라우드\n23. platform (n.) 플랫폼\n24. application (n.) 응용 프로그램, 신청\n25. interface (n.) 인터페이스\n26. function (n.) 기능\n27. feature (n.) 기능, 특징\n28. system (n.) 시스템\n29. prototype (n.) 시제품\n30. innovate (v.) 혁신하다\n31. innovation (n.) 혁신\n32. develop (v.) 개발하다\n33. development (n.) 개발\n34. experiment (n.) 실험\n35. trial (n.) 시험, 재판\n36. deploy (v.) 배포하다, 전개하다\n37. troubleshoot (v.) 문제를 해결하다\n38. glitch (n.) 작은 고장, 오류\n39. compatible (adj.) 호환되는\n40. wireless (adj.) 무선의\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -12797,7 +12798,7 @@
         "content": "# Day 13 · 기술·IT·연구개발 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 13 (520 / 600)\n\n## 오늘의 단어 40\n1. technology (n.) 기술\n2. technical (adj.) 기술적인\n3. digital (adj.) 디지털의\n4. software (n.) 소프트웨어\n5. hardware (n.) 하드웨어\n6. database (n.) 데이터베이스\n7. network (n.) 네트워크\n8. server (n.) 서버\n9. gadget (n.) 소형 기기\n10. update (v.) 업데이트하다\n11. upgrade (v.) 업그레이드하다\n12. download (v.) 다운로드하다\n13. upload (v.) 업로드하다\n14. access (v.) 접근하다\n15. password (n.) 비밀번호\n16. security (n.) 보안\n17. secure (adj.) 안전한\n18. data (n.) 데이터\n19. file (n.) 파일\n20. backup (n.) 백업\n21. storage (n.) 저장 공간\n22. cloud (n.) 클라우드\n23. platform (n.) 플랫폼\n24. application (n.) 응용 프로그램, 신청\n25. interface (n.) 인터페이스\n26. function (n.) 기능\n27. feature (n.) 기능, 특징\n28. system (n.) 시스템\n29. prototype (n.) 시제품\n30. innovate (v.) 혁신하다\n31. innovation (n.) 혁신\n32. develop (v.) 개발하다\n33. development (n.) 개발\n34. experiment (n.) 실험\n35. trial (n.) 시험, 재판\n36. deploy (v.) 배포하다, 전개하다\n37. troubleshoot (v.) 문제를 해결하다\n38. glitch (n.) 작은 고장, 오류\n39. compatible (adj.) 호환되는\n40. wireless (adj.) 무선의\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1653
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "14": {
       "day": 14,
@@ -12805,7 +12806,7 @@
       "topic": "건강·안전·교육",
       "title": "건강·안전·교육을 말하는 단어 40",
       "summary": "insurance, emergency, training, certificate처럼 복지·안전·교육 안내문에 빠지지 않는 토익 단어 40개입니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "오늘 시험에서 틀렸던 단어 중 하나를 골라, 영단어와 뜻을 한 줄로 적어 보세요.",
       "note_md": "# Day 14 · 건강·안전·교육 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 14 (560 / 600)\n\n## 오늘의 단어 40\n1. health (n.) 건강\n2. healthy (adj.) 건강한\n3. medical (adj.) 의료의\n4. medicine (n.) 약\n5. clinic (n.) 진료소\n6. hospital (n.) 병원\n7. physician (n.) 의사\n8. patient (n.) 환자\n9. treatment (n.) 치료\n10. insurance (n.) 보험\n11. coverage (n.) 보장 범위\n12. accident (n.) 사고\n13. injury (n.) 부상\n14. emergency (n.) 비상 사태\n15. symptom (n.) 증상\n16. protect (v.) 보호하다\n17. protection (n.) 보호\n18. prevent (v.) 예방하다\n19. prevention (n.) 예방\n20. caution (n.) 주의\n21. warning (n.) 경고\n22. risk (n.) 위험\n23. training (n.) 교육, 훈련\n24. train (v.) 교육하다\n25. session (n.) 회기, 수업\n26. course (n.) 과정, 강좌\n27. curriculum (n.) 교육 과정\n28. lecture (n.) 강의\n29. instructor (n.) 강사\n30. trainee (n.) 연수생\n31. certificate (n.) 수료증, 자격증\n32. certification (n.) 인증\n33. skill (n.) 기술, 능력\n34. welfare (n.) 복지\n35. leave (n.) 휴가\n36. nutrition (n.) 영양\n37. absence (n.) 결근, 부재\n38. fitness (n.) 건강, 적합성\n39. wellness (n.) 건강 관리\n40. checkup (n.) 건강 검진\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -13780,7 +13781,7 @@
         "content": "# Day 14 · 건강·안전·교육 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 14 (560 / 600)\n\n## 오늘의 단어 40\n1. health (n.) 건강\n2. healthy (adj.) 건강한\n3. medical (adj.) 의료의\n4. medicine (n.) 약\n5. clinic (n.) 진료소\n6. hospital (n.) 병원\n7. physician (n.) 의사\n8. patient (n.) 환자\n9. treatment (n.) 치료\n10. insurance (n.) 보험\n11. coverage (n.) 보장 범위\n12. accident (n.) 사고\n13. injury (n.) 부상\n14. emergency (n.) 비상 사태\n15. symptom (n.) 증상\n16. protect (v.) 보호하다\n17. protection (n.) 보호\n18. prevent (v.) 예방하다\n19. prevention (n.) 예방\n20. caution (n.) 주의\n21. warning (n.) 경고\n22. risk (n.) 위험\n23. training (n.) 교육, 훈련\n24. train (v.) 교육하다\n25. session (n.) 회기, 수업\n26. course (n.) 과정, 강좌\n27. curriculum (n.) 교육 과정\n28. lecture (n.) 강의\n29. instructor (n.) 강사\n30. trainee (n.) 연수생\n31. certificate (n.) 수료증, 자격증\n32. certification (n.) 인증\n33. skill (n.) 기술, 능력\n34. welfare (n.) 복지\n35. leave (n.) 휴가\n36. nutrition (n.) 영양\n37. absence (n.) 결근, 부재\n38. fitness (n.) 건강, 적합성\n39. wellness (n.) 건강 관리\n40. checkup (n.) 건강 검진\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1518
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     },
     "15": {
       "day": 15,
@@ -13788,7 +13789,7 @@
       "topic": "실전 빈출 종합",
       "title": "토익 실전 빈출 형용사·동사·부사 40",
       "summary": "increase, decline, sufficient, promptly처럼 Part 5·7 실전에서 품사와 뜻을 가르는 토익 빈출 어휘 40개로 15일 마라톤을 마무리합니다.",
-      "locked": false,
+      "locked": true,
       "upcoming": false,
       "assignment_prompt": "15일 완주 소감과 가장 오래 기억에 남는 단어 하나를 한 줄로 적어 보세요.",
       "note_md": "# Day 15 · 실전 빈출 종합 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 15 (600 / 600)\n\n## 오늘의 단어 40\n1. achieve (v.) 달성하다\n2. accomplishment (n.) 성취, 업적\n3. improvement (n.) 개선\n4. increase (v.) 증가하다\n5. decrease (v.) 감소하다\n6. reduce (v.) 줄이다\n7. decline (v.) 감소하다, 거절하다\n8. rise (v.) 상승하다\n9. significant (adj.) 중요한, 상당한\n10. substantial (adj.) 상당한, 큰\n11. minor (adj.) 사소한\n12. major (adj.) 주요한\n13. various (adj.) 다양한\n14. sufficient (adj.) 충분한\n15. adequate (adj.) 적절한\n16. additional (adj.) 추가의\n17. previous (adj.) 이전의\n18. current (adj.) 현재의\n19. upcoming (adj.) 다가오는\n20. recent (adj.) 최근의\n21. promptly (adv.) 즉시\n22. previously (adv.) 이전에\n23. approximately (adv.) 대략\n24. especially (adv.) 특히\n25. likely (adj.) ~할 것 같은\n26. effective (adj.) 효과적인\n27. complex (adj.) 복잡한\n28. convenient (adj.) 편리한\n29. suitable (adj.) 적합한\n30. impressive (adj.) 인상적인\n31. valuable (adj.) 귀중한\n32. responsible (adj.) 책임이 있는\n33. flexible (adj.) 유연한\n34. reliable (adj.) 신뢰할 수 있는\n35. unavailable (adj.) 이용할 수 없는\n36. entire (adj.) 전체의\n37. obtain (v.) 얻다\n38. provide (v.) 제공하다\n39. consider (v.) 고려하다\n40. determine (v.) 결정하다\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
@@ -14763,7 +14764,7 @@
         "content": "# Day 15 · 실전 빈출 종합 — 오늘의 단어장 40\n\n하루 40개 × 15일 = 600단어 · Day 15 (600 / 600)\n\n## 오늘의 단어 40\n1. achieve (v.) 달성하다\n2. accomplishment (n.) 성취, 업적\n3. improvement (n.) 개선\n4. increase (v.) 증가하다\n5. decrease (v.) 감소하다\n6. reduce (v.) 줄이다\n7. decline (v.) 감소하다, 거절하다\n8. rise (v.) 상승하다\n9. significant (adj.) 중요한, 상당한\n10. substantial (adj.) 상당한, 큰\n11. minor (adj.) 사소한\n12. major (adj.) 주요한\n13. various (adj.) 다양한\n14. sufficient (adj.) 충분한\n15. adequate (adj.) 적절한\n16. additional (adj.) 추가의\n17. previous (adj.) 이전의\n18. current (adj.) 현재의\n19. upcoming (adj.) 다가오는\n20. recent (adj.) 최근의\n21. promptly (adv.) 즉시\n22. previously (adv.) 이전에\n23. approximately (adv.) 대략\n24. especially (adv.) 특히\n25. likely (adj.) ~할 것 같은\n26. effective (adj.) 효과적인\n27. complex (adj.) 복잡한\n28. convenient (adj.) 편리한\n29. suitable (adj.) 적합한\n30. impressive (adj.) 인상적인\n31. valuable (adj.) 귀중한\n32. responsible (adj.) 책임이 있는\n33. flexible (adj.) 유연한\n34. reliable (adj.) 신뢰할 수 있는\n35. unavailable (adj.) 이용할 수 없는\n36. entire (adj.) 전체의\n37. obtain (v.) 얻다\n38. provide (v.) 제공하다\n39. consider (v.) 고려하다\n40. determine (v.) 결정하다\n\n## 공부 순서\n- 전날 밤: 이 단어장 40개를 소리 내어 한 번 훑습니다.\n- 다음 날 아침: 자료실에서 오늘의 40문항 시험을 10분 안에 풉니다.\n- 틀린 단어 1개를 골라 한 줄 과제로 적고 출석 도장을 받습니다.\n",
         "size": 1678
       },
-      "updated_at": "2026-12-21T22:00:00+09:00"
+      "updated_at": "2026-12-21T22:25:00+09:00"
     }
   },
   "applicants": [],

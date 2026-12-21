@@ -832,7 +832,7 @@ def build_seed_days(updated_at: str) -> dict:
             "topic": spec["topic"],
             "title": spec["title"],
             "summary": spec["summary"],
-            "locked": False,
+            "locked": day_num != 1,  # Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈
             "upcoming": False,
             "assignment_prompt": prompt,
             "note_md": note,

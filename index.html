@@ -344,6 +344,7 @@ img, svg { display: block; }
 .sec-no { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent-ink); letter-spacing: -.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .sec-title { font-family: var(--display); font-weight: 800; font-size: clamp(25px, 3.8vw, 36px); letter-spacing: -.03em; margin: 0; line-height: 1.22; }
 .sec-sub { color: var(--ink-2); font-size: 15px; font-weight: 500; line-height: 1.65; margin: -8px 0 22px; max-width: 680px; }
+.open-notice { display: inline-flex; align-items: center; gap: 8px; margin: -8px 0 18px; padding: 9px 14px; border-radius: 999px; background: var(--paper-2); border: 1px solid var(--line); font-size: 13px; font-weight: 700; color: var(--ink-2); line-height: 1.45; }
 
 /* ---------- steps ---------- */
 .steps-grid { display: grid; gap: 12px; }
@@ -815,6 +816,8 @@ html[data-theme="moigosa"] .assign-card, html[data-theme="moigosa"] .apply-card,
     </div>
     <p class="sec-sub">Day를 고르면 <strong>전날 단어장 40개 보기</strong>, <strong>다음 날 아침 시험(객관식 40문항 · 3초컷)</strong>, <strong>출석 도장 체크</strong>가 한 화면에 있습니다. 시험은 문항마다 바로 채점되고, 틀린 단어는 결과 화면에 모아 보여드립니다.</p>
 
+    <p class="open-notice" id="openNotice">Day 1 무료 맛보기 공개 · Day 2~15는 1기 참여자 전용 순차 오픈</p>
+
     <div class="study-sheet">
       <div class="attend-bar">
         <div class="attend-head">
@@ -1259,7 +1262,7 @@ html[data-theme="moigosa"] .assign-card, html[data-theme="moigosa"] .apply-card,
       var meta = PHASES[wk];
       var rows = DAYS.filter(function (d) { return Number(d.week) === wk; }).map(function (d) {
         var title = d.title || '자료 준비 중';
-        var tagText = d.unlocked ? '40단어' : '예정';
+        var tagText = d.unlocked ? '40단어' : (d.has_content ? '잠금' : '예정');
         var inner = '<span class="cr-day">Day ' + pad2(d.day) + '</span>' +
           '<span class="cr-title">' + esc(title) + '</span>' +
           '<span class="cr-tag ' + (d.unlocked ? 'on' : 'off') + '">' + tagText + '</span>';
@@ -1484,8 +1487,8 @@ html[data-theme="moigosa"] .assign-card, html[data-theme="moigosa"] .apply-card,
       '<div class="day-label">DAY ' + pad2(d.day) + ' · WEEK ' + d.week + '</div>' +
       '<div class="day-head-row"><h3 class="day-title">' + esc(title) + '</h3></div>' +
       '<p class="day-summary">' + esc(summary) + '</p>' +
-      (d.topic ? '<div class="day-meta"><span class="tag muted">' + esc(d.topic) + '</span><span class="tag muted">예정</span></div>' : '') +
-      '<div class="lock-note">이 Day는 <strong>1기 공개 일정</strong>에 맞춰 열립니다. 공개된 Day부터 단어장 → 아침 시험 → 출석 도장 순서로 이어가세요.</div>' +
+      (d.topic ? '<div class="day-meta"><span class="tag muted">' + esc(d.topic) + '</span><span class="tag muted">' + (has ? '잠금' : '예정') + '</span></div>' : '') +
+      '<div class="lock-note">Day 2~15는 <strong>1기 참여자 전용</strong>으로 순차 오픈됩니다. Day 1 무료 맛보기부터 단어장 → 아침 시험 → 출석 도장 순서로 이어가세요.</div>' +
       (firstOpen ? '<button type="button" class="btn ghost sm" data-goto-day="' + firstOpen + '">Day ' + firstOpen + ' 단어장 보기 →</button>' : '') +
     '</article>';
   }
