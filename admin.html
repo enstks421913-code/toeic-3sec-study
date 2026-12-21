@@ -422,7 +422,7 @@ input[type="file"]::file-selector-button {
   <aside class="side">
     <div class="side-brand">
       <div class="sb-title">3초컷 <span>OPS</span></div>
-      <div class="sb-sub">2주 토익 RC 함정 챌린지<br>운영 콘솔</div>
+      <div class="sb-sub">아침 10분 영단어 마라톤<br>운영 콘솔</div>
     </div>
     <nav class="side-nav" role="tablist" aria-label="운영 콘솔 탭">
       <button type="button" class="nav-btn" data-tab="content" role="tab" aria-selected="true">
@@ -457,7 +457,7 @@ input[type="file"]::file-selector-button {
       <header class="topbar">
         <div>
           <h1 class="page-title" id="pageTitle">자료 업로드 &amp; 관리</h1>
-          <p class="page-sub" id="pageSub">Day 1–14 학습 자료를 올리고 공개·잠금 상태를 관리합니다.</p>
+          <p class="page-sub" id="pageSub">Day 1–15 단어장·시험 자료를 올리고 공개·잠금 상태를 관리합니다.</p>
         </div>
         <div class="topbar-actions">
           <span class="conn" id="connState"><i></i><span id="connText">연결 확인 중</span></span>
@@ -474,7 +474,7 @@ input[type="file"]::file-selector-button {
           <div>
             <div class="card">
               <div class="card-head">
-                <h2>Day 1–14 현황</h2>
+                <h2>Day 1–15 현황</h2>
                 <button type="button" class="btn sm" id="newDayBtn">+ 새 Day 작성</button>
               </div>
               <div class="day-list" id="adminDayList"></div>
@@ -655,7 +655,7 @@ input[type="file"]::file-selector-button {
     png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg'
   };
   var TAB_META = {
-    content: { title: '자료 업로드 & 관리', sub: 'Day 1–14 학습 자료를 올리고 공개·잠금 상태를 관리합니다.' },
+    content: { title: '자료 업로드 & 관리', sub: 'Day 1–15 단어장·시험 자료를 올리고 공개·잠금 상태를 관리합니다.' },
     roster: { title: '신청자 & 수강생 관리', sub: '랜딩 페이지로 들어온 신청을 확인하고 입금·승인 상태를 바꿉니다.' },
     assign: { title: '과제 · 출석 현황', sub: '학생들이 제출한 데일리 한 줄 과제와 Day별 출석 현황을 확인합니다.' },
     inquiries: { title: '1:1 질문 · 건의함', sub: '스터디원이 남긴 질문·개선 건의·자료 요청을 확인하고 답변 상태와 메모를 저장합니다.' }
@@ -810,7 +810,7 @@ input[type="file"]::file-selector-button {
     el.innerHTML =
       statCard('공개 중인 Day', open + '<small>개</small>', '학생이 지금 풀 수 있음', true) +
       statCard('잠긴 Day', locked + '<small>개</small>', '자료 있음 · 비공개') +
-      statCard('등록 문항', questions + '<small>문항</small>', 'Day 1–14 합계') +
+      statCard('등록 문항', questions + '<small>문항</small>', 'Day 1–15 합계') +
       statCard('첨부 자료', attachments + '<small>개</small>', '정리 노트 · 파일');
   }
 
@@ -910,8 +910,8 @@ input[type="file"]::file-selector-button {
       '<div class="q-ed-head">' +
         '<label class="q-ed-sec"><span>구분</span>' +
           '<select data-f="section">' +
-            '<option value="warmup"' + (section === 'warmup' ? ' selected' : '') + '>3초컷 워밍업 (오전 8시)</option>' +
-            '<option value="drill"' + (section === 'drill' ? ' selected' : '') + '>실전 드릴</option>' +
+            '<option value="warmup"' + (section === 'warmup' ? ' selected' : '') + '>오전 워밍업 (1~10번)</option>' +
+            '<option value="drill"' + (section === 'drill' ? ' selected' : '') + '>실전 드릴 (11~40번)</option>' +
           '</select>' +
         '</label>' +
         '<button type="button" class="mini-btn danger" data-qremove>이 문항 삭제</button>' +
@@ -1429,7 +1429,7 @@ input[type="file"]::file-selector-button {
     el.innerHTML =
       statCard('총 과제 제출', total + '<small>건</small>', '출석 도장 누적', true) +
       statCard('오늘 제출', (s.today || 0) + '<small>건</small>', '오늘 날짜 기준') +
-      statCard('제출된 Day', active + '<small>일</small>', '14일 중') +
+      statCard('제출된 Day', active + '<small>일</small>', '15일 중') +
       statCard('Day당 평균', avg + '<small>건</small>', '제출된 Day 기준');
   }
 

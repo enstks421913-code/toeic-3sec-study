@@ -1,4 +1,4 @@
-"""2주 토익 RC 3초컷 함정 챌린지 · 1기 — Flask backend
+"""아침 10분 영단어 마라톤 · 1기 — Flask backend
 
 Standalone:
     python3 app.py
@@ -65,7 +65,9 @@ if APP_DIR not in sys.path:
 from seed_days import build_seed_days as _build_seed_days  # noqa: E402
 
 KST = timezone(timedelta(hours=9))
-TOTAL_DAYS = 14
+TOTAL_DAYS = 15
+WORDS_PER_DAY = 40
+TOTAL_WORDS = TOTAL_DAYS * WORDS_PER_DAY  # 600
 ALLOWED_STATUSES = ("pending", "paid", "approved")
 STATUS_LABELS = {"pending": "접수", "paid": "입금 확인", "approved": "승인 완료"}
 # Inflow channel: which Instagram account brought the applicant in.
@@ -90,7 +92,7 @@ SOURCE_ALIASES = {
 DEFAULT_SOURCE = "other"
 MAX_ATTACHMENT_BYTES = 110_000
 MAX_NOTE_CHARS = 20_000
-MAX_QUESTIONS = 30
+MAX_QUESTIONS = 40
 MAX_ASSIGN_CHARS = 300
 MAX_NAME_CHARS = 40
 ALLOWED_SECTIONS = ("warmup", "drill")
@@ -137,538 +139,29 @@ ALLOWED_MIME = {
 OPEN_CHAT_URL = "https://open.kakao.com/o/sB0KSe2i"
 OPEN_CHAT_LABEL = "1기 오픈채팅방 (출석 인증 · 분위기방)"
 
-SEED_UPDATED_AT = "2026-12-20T10:45:00+09:00"
-
-
-def _day1_note() -> str:
-    return """# Day 1 · 한 끗 철자 짝꿍 5쌍 — 빨간펜 정리 노트
-
-## 오늘의 3초컷 5쌍
-1. complimentary (무료의) vs complementary (상호 보완적인)
-   - 호텔·식사·서비스가 '무료' -> i가 들어간 complimentary
-   - "A is complementary to B" (A는 B를 보완한다) -> e
-   - 동사 complement(보완하다) vs compliment(칭찬하다): 보완은 e, 칭찬은 i
-   - 3초컷: 공짜는 complimentary(i), 짝꿍은 complementary(e)
-
-2. adopt (채택하다) vs adapt (적응하다) vs adept (능숙한)
-   - adopt + 목적어(제안·예산·정책) -> ~을 채택하다
-   - adapt to + 환경/변화 -> ~에 적응하다
-   - be adept at ~ -> ~에 능숙한 (형용사) / aptitude -> 적성 (명사)
-   - 3초컷: 예산·정책을 통과시키는 건 a-d-o-p-t, 새 환경에 적응하는 건 adapt to
-
-3. personnel (직원들·인사과) vs personal (개인의)
-   - personnel department = 인사과 / personnel files = 인사 기록
-   - personal belongings = 개인 소지품 / personal online shopping = 개인 용무
-   - personnel은 '직원들' 뜻일 때 복수 취급 (personnel are ...)
-   - 3초컷: 회사 '인사과'는 personnel, '개인의'는 personal
-
-4. quite (꽤) vs quiet (조용한) vs quit (그만두다)
-   - quite + 형용사/부사 -> '꽤, 상당히' (quite unusual)
-   - quiet = 조용한 (발음 [콰이엇]) / quit = 그만두다, 중단하다 (quit production)
-   - 3초컷: 형용사 앞 '꽤'는 quite, '중단하다'는 동사 quit
-
-5. principal (주된·교장·원금) vs principle (원칙)
-   - principal = 주된 (the principal reason), 교장, 원금
-   - principle = 원칙, 원리 (a matter of principle, in principle)
-   - 3초컷: '주된'은 principal(a), '원칙'은 principle(e)
-
-## 셀프 체크
-- "무료 조식" -> ( i / e )가 들어간 complimentary
-- "예산안을 채택하다" -> adopt
-- "인사과" -> personnel department
-- "주된 이유" -> principal / "원칙" -> principle
-"""
-
-
-def _day2_note() -> str:
-    return """# Day 2 · 품사·자리 함정 5쌍 — 빨간펜 정리 노트
-
-## 오늘의 3초컷 5쌍
-1. economic (경제의) vs economical (비용이 절약되는)
-   - economic growth / economic downturn = 경제의
-   - an economical car / more economical than = 절약되는, 경제적인
-   - economy = 경제 (명사) / economically = 경제적으로 (부사)
-   - 3초컷: 'more + ___ + than' 자리 + 비용 절약 -> economical
-
-2. comply (동사) / compliant (형용사) / compliance (명사)
-   - comply with + 목적어 -> 준수하다 (must comply with)
-   - be compliant with -> 준수하는 (형용사)
-   - in full compliance with -> ~에 따라 (전치사 in 뒤 명사 compliance)
-   - 3초컷: 조동사 뒤는 동사 원형 comply, in 뒤는 명사 compliance
-
-3. considerate (사려 깊은) vs considerable (상당한)
-   - considerate = 사람·태도의 배려 (be considerate toward/of)
-   - considerable = 양·정도가 상당한 (a considerable amount of)
-   - consideration = 고려, 배려 (명사) / considering = ~을 고려하면 (전치사)
-   - 3초컷: 사람 + toward -> considerate, 양 + amount -> considerable
-
-4. efficient (효율적인) vs effective (효과적인)
-   - efficient = 적은 노력·낭비 없이 일을 해내는 (more efficient workflow)
-   - effective = 원하는 결과·성과를 내는 (highly effective in boosting sales)
-   - efficiency = 효율 (명사) / effectively = 효과적으로 (부사)
-   - 3초컷: 결과가 나오면 effective, 낭비를 줄이면 efficient
-
-5. historic (역사적으로 중요한) vs historical (역사와 관련된)
-   - historic building / historic decision = 역사적으로 의미 있는
-   - historical documents / historical research = 역사 기록·연구와 관련된
-   - historian = 역사학자 / historically = 역사적으로
-   - 3초컷: '기념비적·역사적 사건'은 historic, '역사 자료·연구'는 historical
-
-## 자리별 품사 공식
-- 관사(a/the) + ___ + 명사 -> 형용사 자리
-- be + more ___ + than -> 형용사 자리
-- 전치사(in/with/by) + ___ -> 명사 자리
-- 조동사(must/will) + ___ -> 동사 원형 자리
-
-## 셀프 체크
-- "비용이 절약되는 프린터" -> economical
-- "in full compliance with" -> 명사 compliance
-- "환자 가족에게 사려 깊은" -> considerate
-- "역사적으로 중요한 건물" -> historic
-"""
-
-
-def _day3_note() -> str:
-    return """# Day 3 · 닮은꼴 어휘 구별 5쌍 — 빨간펜 정리 노트
-
-## 오늘의 3초컷 5쌍
-1. respectful / respective / respectable
-   - respectful = 존경·예의를 갖춘 (be respectful to/toward)
-   - respective = 각자의, 각각의 (+ 복수명사: their respective departments)
-   - respectable = 존경할 만한, 괜찮은 (a respectable reputation)
-   - 3초컷: '각자의' -> respective, 뒤에 복수명사가 온다
-
-2. sensible vs sensitive
-   - sensible = 현명한, 분별 있는 (a sensible decision)
-   - sensitive = 민감한 (sensitive to / sensitive topics)
-   - senseless = 무의미한, 어리석은 / sensory = 감각의
-   - 3초컷: '현명한 판단' -> sensible, '민감한 정보·주제' -> sensitive
-
-3. affect vs effect
-   - affect = ~에 영향을 주다 (동사: will affect costs)
-   - effect = 결과, 영향 (명사: have a direct effect on)
-   - effective = 효과적인 / effectively = 효과적으로
-   - 3초컷: 조동사 뒤 동사는 affect, a/the + ___ + on은 명사 effect
-
-4. expand vs expend vs expense
-   - expand = 확장하다 (expand its operations)
-   - expend = 돈·시간·노력을 쓰다, 소비하다 (expend additional funds)
-   - expense = 비용 (명사) / expensive = 값비싼 (형용사)
-   - 3초컷: 규모를 키우면 expand, 돈을 쓰면 expend
-
-5. employ / employee / employer / employment
-   - employ = 고용하다 (동사)
-   - employee = 직원 (-ee: 고용되는 사람)
-   - employer = 고용주 (-er: 고용하는 사람)
-   - employment = 고용, 일자리 (명사)
-   - 3초컷: '-ee는 직원, -er은 사장'
-
-## 셀프 체크
-- "각 부서장이 각자의 매출 수치를" -> respective
-- "현명한 결정" -> sensible
-- "생산성에 직접적인 영향" -> (a) effect on
-- "사업을 확장하다" -> expand / "자금을 쓰다" -> expend
-"""
-
-
-def _quiz_item(qid, section, trap, stem, options, answer, cut, explain):
-    return {
-        "id": qid,
-        "section": section,
-        "trap": trap,
-        "stem": stem,
-        "options": options,
-        "answer": answer,
-        "cut": cut,
-        "explain": explain,
-    }
+SEED_UPDATED_AT = "2026-12-21T22:00:00+09:00"
 
 
 SEED = {
-    "version": 2,
+    "version": 3,
     "updated_at": SEED_UPDATED_AT,
     "program": {
-        "title": "2주 토익 RC 3초컷 함정 챌린지",
+        "title": "아침 10분 영단어 마라톤",
         "cohort": "1기",
-        "tagline": "매일 오전 8시, 3초컷 워밍업 3문항 + 실전 드릴 7문항 + 빨간펜 해설지",
+        "tagline": "하루 40개 × 15일 = 600단어 — 전날 단어 40개를 받고, 다음 날 아침 눈 뜨면 바로 시험, 출석 체크로 작심삼일 컷",
         "duration_days": TOTAL_DAYS,
-        "daily_questions": 10,
-        "warmup_questions": 3,
-        "drill_questions": 7,
-        "total_questions": 160,
-        "open_days_label": "Day 1–3 무료 맛보기 공개 중",
-        "enrollment_label": "1기 얼리버드 모집 중 · 스터디 단독 19,900원 / 69쪽 함정 노트 포함 24,900원 · 입금 안내는 카카오톡 채널 1:1 채팅으로",
+        "daily_questions": WORDS_PER_DAY,
+        "daily_words": WORDS_PER_DAY,
+        "total_questions": TOTAL_WORDS,
+        "total_words": TOTAL_WORDS,
+        "open_days_label": "Day 1–15 전체 공개 중",
+        "enrollment_label": "1기 선착순 모집 · 마감 임박 · 스터디 단독 19,900원 / 69쪽 함정 노트 포함 24,900원 · 입금 안내는 카카오톡 채널 1:1 채팅으로",
         "open_chat_url": OPEN_CHAT_URL,
         "open_chat_label": OPEN_CHAT_LABEL,
         "handles": ["@voca.moigosa", "@toeic.voca.pick"],
     },
-    "days": {
-        "1": {
-            "day": 1,
-            "week": 1,
-            "topic": "철자 짝 단어",
-            "title": "한 끗 철자 짝꿍 5쌍",
-            "summary": "철자 e/i, a/o 한 끗으로 뜻이 갈리는 빈출 짝 5쌍을 오전 8시 워밍업 3문항과 실전 드릴 7문항으로 완전히 손에 익히는 날입니다.",
-            "locked": False,
-            "upcoming": False,
-            "assignment_prompt": "오늘 가장 헷갈렸던 어휘 쌍 1개를 골라 3초컷 구분 기준을 한 줄로 적어 보세요.",
-            "note_md": _day1_note(),
-            "quiz": [
-                _quiz_item(
-                    "d1q1",
-                    "warmup",
-                    "철자 한 끗 · 오답률 72%",
-                    "The hotel offers _______ breakfast to all guests staying more than two nights.",
-                    ["complementary", "complimentary", "compliant", "complicated"],
-                    1,
-                    "호텔 무료 조식 = 공짜(i) complimentary. '보완하는'은 complementary(e).",
-                    "complimentary는 '무료의·칭찬하는', complementary는 '상호 보완적인'입니다. 철자 e와 i 한 끗 차이라 시험장에서 매번 낚이는 대표 함정이죠. '호텔이 제공하는 공짜 조식'이므로 i가 들어간 complimentary(B)가 정답입니다.",
-                ),
-                _quiz_item(
-                    "d1q2",
-                    "warmup",
-                    "a/o 한 끗 · 오답률 64%",
-                    "The committee voted to _______ the proposed budget without any revisions.",
-                    ["adopt", "adapt", "adept", "aptitude"],
-                    0,
-                    "예산·정책을 '채택' → adopt. '적응'은 adapt to.",
-                    "adopt는 뒤에 목적어를 바로 받아 '~을 채택하다'. adapt는 'adapt to(~에 적응하다)'로 전치사 to가 함께 오고, adept는 '~에 능숙한(be adept at)' 형용사, aptitude는 '적성·소질' 명사입니다. '예산안을 수정 없이 채택하다'이므로 adopt(A)가 정답입니다.",
-                ),
-                _quiz_item(
-                    "d1q3",
-                    "warmup",
-                    "인사 vs 개인 · 오답률 58%",
-                    "Please contact the _______ department if you need to update your direct deposit information.",
-                    ["person", "personal", "personnel", "personally"],
-                    2,
-                    "회사 '인사과'는 personnel department.",
-                    "personnel은 '직원들·인사과', personal은 '개인의'입니다. personnel department는 '인사과'라는 굳어진 표현으로, 직원 급여 계좌 정보를 바꾸려면 인사과에 연락해야 하죠. personal이 들어가면 '개인 부서'라는 말이 되어 어색합니다. 따라서 personnel(C)가 정답입니다.",
-                ),
-                _quiz_item(
-                    "d1q4",
-                    "drill",
-                    "꽤 vs 조용한 · 오답률 63%",
-                    "The client's request was _______ unusual, so the manager asked for more details before approving it.",
-                    ["quiet", "quite", "quit", "quietly"],
-                    1,
-                    "형용사 unusual 앞을 꾸미는 '꽤' → quite. quiet는 '조용한', quit은 '그만두다'.",
-                    "unusual는 형용사이므로 이를 꾸미는 부사 quite('꽤, 상당히')가 와야 합니다. quiet는 '조용한'이라는 형용사라서 형용사 unusual를 꾸밀 수 없고, quietly('조용히')도 문맥에 맞지 않습니다. quit은 동사 원형 '그만두다'입니다. 따라서 quite(B)가 정답입니다.",
-                ),
-                _quiz_item(
-                    "d1q5",
-                    "drill",
-                    "원칙 vs 주된 · 오답률 68%",
-                    "Before approving the loan, the bank will review the borrower's credit history as a matter of _______.",
-                    ["principal", "principle", "principled", "principally"],
-                    1,
-                    "'원칙·원리'는 principle(e). '주된·교장·원금'은 principal(a).",
-                    "as a matter of principle은 '원칙상, 원칙 문제로'라는 굳어진 표현입니다. principal은 '주된·교장·원금'이라는 뜻의 형용사·명사이고, principled는 '원칙을 지키는' 형용사, principally는 '주로'라는 부사입니다. 전치사 of 뒤에는 명사 principle(B)이 와야 합니다.",
-                ),
-                _quiz_item(
-                    "d1q6",
-                    "drill",
-                    "주된 vs 원칙 · 오답률 61%",
-                    "The _______ reason for relocating the warehouse was its close proximity to the port.",
-                    ["principal", "principle", "principally", "principled"],
-                    0,
-                    "명사 reason을 꾸미는 '주된' → principal. '원칙'은 principle(e).",
-                    "명사 reason 앞에서 '주된, 주요한'이라는 뜻을 전하는 형용사 자리이므로 principal(A)이 정답입니다. principle은 '원칙'이라는 명사여서 명사를 꾸밀 수 없고, principally는 부사, principled는 '원칙을 지키는'이라는 뜻이라 문맥과 맞지 않습니다.",
-                ),
-                _quiz_item(
-                    "d1q7",
-                    "drill",
-                    "보완 vs 칭찬 · 오답률 66%",
-                    "The new lighting system was designed to _______ the historic architecture of the lobby.",
-                    ["complement", "compliment", "compliant", "compete"],
-                    0,
-                    "서로 '보완하다'는 complement(e), '칭찬하다'는 compliment(i).",
-                    "to 뒤에 동사 원형이 오는 자리입니다. complement는 '~을 보완하다, 어울리다'라는 뜻으로 조명이 역사적인 건축 양식을 보완하도록 설계됐다는 문맥에 맞습니다. compliment는 '칭찬하다', compete는 '경쟁하다'라서 어색하고, compliant는 '준수하는'이라는 형용사라 동사 자리에 올 수 없습니다. e는 보완, i는 칭찬으로 기억하세요. 따라서 complement(A)가 정답입니다.",
-                ),
-                _quiz_item(
-                    "d1q8",
-                    "drill",
-                    "a/o 한 끗 · 적응 · 오답률 64%",
-                    "All new hires are expected to _______ quickly to the company's project-based workflow.",
-                    ["adopt", "adapt", "adept", "aptitude"],
-                    1,
-                    "to 앞에서 '~에 적응하다' → adapt. 채택은 adopt.",
-                    "뒤에 오는 to와 함께 'adapt to(~에 적응하다)' 패턴을 이루는 동사가 필요합니다. adopt는 '채택하다'라서 to와 자연스럽게 연결되지 않고, adept는 '능숙한' 형용사, aptitude는 '적성' 명사입니다. 신입 사원이 업무 방식에 적응해야 한다는 문맥이므로 adapt(B)가 정답입니다.",
-                ),
-                _quiz_item(
-                    "d1q9",
-                    "drill",
-                    "개인 vs 인사 · 오답률 59%",
-                    "Employees are reminded not to use company computers for _______ online shopping during work hours.",
-                    ["personnel", "personal", "person", "personally"],
-                    1,
-                    "'개인의·개인 용무의' → personal. 직원·인사과는 personnel.",
-                    "명사 online shopping을 꾸미는 '개인의, 개인적인'이라는 형용사 자리이므로 personal(B)이 정답입니다. personnel은 '직원들·인사과'라는 명사, person은 '사람', personally는 '개인적으로'라는 부사입니다. '개인 용무'는 personal use/shopping으로 기억해 두세요.",
-                ),
-                _quiz_item(
-                    "d1q10",
-                    "drill",
-                    "중단 vs 꽤 vs 조용한 · 오답률 62%",
-                    "The factory will _______ production of the older model once the new line is fully operational.",
-                    ["quiet", "quite", "quit", "quietly"],
-                    2,
-                    "조동사 will 뒤 '중단하다' → 동사 원형 quit. quite는 '꽤', quiet는 '조용한'.",
-                    "조동사 will 뒤에는 동사 원형이 와야 합니다. quit은 '그만두다, 중단하다'라는 뜻으로 생산을 중단한다는 문맥에 맞습니다. quite는 '꽤'라는 부사, quiet는 '조용한' 형용사, quietly는 '조용히' 부사라 모두 동사 자리에 올 수 없습니다. 따라서 quit(C)이 정답입니다.",
-                ),
-            ],
-            "attachment": {
-                "type": "note",
-                "title": "Day 1 짝꿍 노트 · 한 끗 철자 짝꿍 5쌍",
-                "filename": "Day1_짝꿍노트.md",
-                "content": _day1_note(),
-                "size": len(_day1_note().encode("utf-8")),
-            },
-            "updated_at": SEED_UPDATED_AT,
-        },
-        "2": {
-            "day": 2,
-            "week": 1,
-            "topic": "품사 함정",
-            "title": "품사·자리 함정 5쌍",
-            "summary": "빈칸의 자리만 보면 형용사·명사·부사가 갈립니다. economic/economical, comply·compliance, considerate/considerable, efficient/effective, historic/historical 5쌍을 자리 공식으로 정리합니다.",
-            "locked": False,
-            "upcoming": False,
-            "assignment_prompt": "오늘 배운 품사 자리 공식 중 하나를 골라, 헷갈렸던 문장과 함께 한 줄로 정리해 보세요.",
-            "note_md": _day2_note(),
-            "quiz": [
-                _quiz_item(
-                    "d2q1",
-                    "warmup",
-                    "품사 자리 · 오답률 69%",
-                    "The new printing system is far more _______ than the previous one, cutting paper costs in half.",
-                    ["economy", "economic", "economical", "economically"],
-                    2,
-                    "more + ___ + than 자리 + '비용 절약' → economical.",
-                    "more ___ than은 형용사 자리입니다. economy는 '경제(명사)', economically는 '경제적으로(부사)'라 탈락. economic은 '경제의(경제와 관련된)', economical은 '비용이 절약되는, 경제적인'이라는 뜻으로, 종이값을 절반으로 줄였다는 문맥에는 economical(C)이 정답입니다.",
-                ),
-                _quiz_item(
-                    "d2q2",
-                    "warmup",
-                    "전치사+명사 · 오답률 71%",
-                    "The audit revealed that the branch had been operating in full _______ with local regulations.",
-                    ["compliant", "compliance", "comply", "compliantly"],
-                    1,
-                    "in full compliance with = 통째로 외우는 명사 compliance.",
-                    "in이 전치사이므로 뒤에는 명사가 와야 합니다. comply는 동사(comply with), compliant는 형용사(be compliant with), compliantly는 부사. 'in compliance with(~에 따라, ~을 준수하여)'는 통째로 외워두면 1초 만에 풀리는 표현입니다. 따라서 compliance(B)가 정답입니다.",
-                ),
-                _quiz_item(
-                    "d2q3",
-                    "warmup",
-                    "형용사 혼동 · 오답률 66%",
-                    "The nursing team was very _______ toward patients' families during visiting hours.",
-                    ["considerate", "considerable", "considering", "considered"],
-                    0,
-                    "사람 성향 + toward → considerate. considerable은 '상당한'.",
-                    "considerable은 '상당한(양·정도)'으로 사물·수량을 꾸미고, considerate는 사람의 성향이나 태도가 '사려 깊은'이라는 뜻입니다. toward 뒤에 사람이 있고 주어가 nursing team(사람들)이므로 considerate(A)가 자연스럽습니다.",
-                ),
-                _quiz_item(
-                    "d2q4",
-                    "drill",
-                    "효과 vs 효율 · 오답률 67%",
-                    "The sales team's new strategy proved highly _______ in boosting customer retention, raising renewal rates by 15 percent.",
-                    ["efficient", "effective", "efficiency", "effectively"],
-                    1,
-                    "원하는 '결과·성과'를 냄 → effective. 적은 낭비로 일을 해내면 efficient.",
-                    "be highly effective in ~ing는 '~하는 데 매우 효과적이다'라는 굳어진 표현입니다. 재방문율이 15% 올랐다는 결과에 초점이 있으므로 effective(B)가 정답입니다. efficient는 '효율적인(적은 노력·낭비로 일을 해냄)', efficiency는 명사, effectively는 부사입니다.",
-                ),
-                _quiz_item(
-                    "d2q5",
-                    "drill",
-                    "historic vs historical · 오답률 62%",
-                    "The city council voted to preserve the _______ building, which has stood in the town square for more than two centuries.",
-                    ["historic", "historical", "historian", "historically"],
-                    0,
-                    "역사적으로 '중요한' 건물·사건 → historic. 역사 기록·연구와 관련되면 historical.",
-                    "2백 년 넘게 광장을 지켜온 보존 가치가 있는 건물이므로 '역사적으로 중요한'이라는 뜻의 historic(A)이 알맞습니다. historical은 '역사와 관련된, 역사 연구의(historical documents)'라는 뜻이고, historian은 '역사학자', historically는 '역사적으로'라는 부사입니다.",
-                ),
-                _quiz_item(
-                    "d2q6",
-                    "drill",
-                    "economic vs economical · 오답률 65%",
-                    "The central bank lowered interest rates in an effort to stimulate _______ growth.",
-                    ["economy", "economic", "economical", "economically"],
-                    1,
-                    "'경제의 성장' → economic growth. '절약되는'은 economical.",
-                    "명사 growth 앞에서 '경제의'라는 뜻을 전하는 형용사 자리이므로 economic(B)이 정답입니다. economy는 '경제' 명사, economically는 '경제적으로' 부사, economical은 '비용이 절약되는'이라는 뜻이라 '경제 성장'을 뜻할 수 없습니다. economic growth(경제 성장)는 통째로 외워 두세요.",
-                ),
-                _quiz_item(
-                    "d2q7",
-                    "drill",
-                    "동사 vs 명사 · 오답률 63%",
-                    "All contractors must _______ with the company's new safety guidelines before entering the construction site.",
-                    ["comply", "compliant", "compliance", "complying"],
-                    0,
-                    "조동사 must 뒤 동사 원형 comply with = ~을 준수하다.",
-                    "조동사 must 뒤에는 동사 원형이 와야 합니다. comply with는 '~을 준수하다'라는 동사 표현으로 comply(A)가 정답입니다. compliant는 형용사(be compliant with), compliance는 명사(in compliance with), complying은 현재분사라서 must 뒤에 바로 올 수 없습니다.",
-                ),
-                _quiz_item(
-                    "d2q8",
-                    "drill",
-                    "상당한 vs 사려 깊은 · 오답률 64%",
-                    "The renovation required a _______ amount of time and money, far more than the owner had originally expected.",
-                    ["considerate", "considerable", "considering", "considered"],
-                    1,
-                    "양·정도가 '상당한' → considerable amount of. 사람 향한 배려는 considerate.",
-                    "a considerable amount of는 '상당한 양의'라는 뜻으로 시간과 돈이 예상보다 훨씬 많이 들었다는 문맥에 맞습니다. considerate는 사람의 성향·태도가 '사려 깊은'이라는 뜻이라 사물·분량을 꾸미지 않습니다. considering은 '~을 고려하면'이라는 전치사, considered는 '고려된'이라는 뜻입니다. 따라서 considerable(B)가 정답입니다.",
-                ),
-                _quiz_item(
-                    "d2q9",
-                    "drill",
-                    "historic vs historical · 오답률 60%",
-                    "The museum's archives contain a rare collection of _______ documents from the early nineteenth century.",
-                    ["historic", "historical", "historian", "historically"],
-                    1,
-                    "역사 연구·기록물과 관련된 자료 → historical. 역사적으로 중요한 사건·건물은 historic.",
-                    "19세기 초의 기록물을 가리키므로 '역사와 관련된, 역사 연구용의'라는 뜻의 historical(B)이 알맞습니다. historic은 '역사적으로 중요한'이라는 뜻이라 historic documents라고 하면 '역사적으로 의미 있는 문서'라는 다른 뉘앙스가 됩니다. 박물관 기록보관소에 보관된 역사 자료라는 점에서 historical이 가장 자연스럽습니다.",
-                ),
-                _quiz_item(
-                    "d2q10",
-                    "drill",
-                    "효율 vs 효과 · 오답률 58%",
-                    "The new sorting machine is far more _______ than manual labor because it processes twice as many packages with fewer workers.",
-                    ["efficient", "effective", "efficiency", "effectively"],
-                    0,
-                    "적은 인력·노력으로 두 배의 처리량 → more efficient.",
-                    "more ___ than은 형용사 자리입니다. 적은 인력으로 더 많은 물량을 처리한다는 것은 낭비를 줄이고 효율이 높다는 뜻이므로 efficient(A)가 정답입니다. effective는 '원하는 결과를 내는'이라는 뜻이라 이 문맥의 '효율'과 구별됩니다. efficiency는 명사, effectively는 부사입니다.",
-                ),
-            ],
-            "attachment": {
-                "type": "note",
-                "title": "Day 2 짝꿍 노트 · 품사·자리 함정 5쌍",
-                "filename": "Day2_짝꿍노트.md",
-                "content": _day2_note(),
-                "size": len(_day2_note().encode("utf-8")),
-            },
-            "updated_at": SEED_UPDATED_AT,
-        },
-        "3": {
-            "day": 3,
-            "week": 1,
-            "topic": "닮은꼴 어휘",
-            "title": "닮은꼴 어휘 구별 5쌍",
-            "summary": "respectful/respective/respectable, sensible/sensitive, affect/effect, expand/expend/expense, employ 가족 5쌍 — 뜻까지 갈라내는 3초컷 기준을 세웁니다.",
-            "locked": False,
-            "upcoming": False,
-            "assignment_prompt": "닮은꼴 어휘 중 시험장에서 가장 자주 낚이는 쌍 1개와 구별 기준을 한 줄로 적어 보세요.",
-            "note_md": _day3_note(),
-            "quiz": [
-                _quiz_item(
-                    "d3q1",
-                    "warmup",
-                    "닮은꼴 3형제 · 오답률 74%",
-                    "Each department head will present _______ sales figures at the morning briefing.",
-                    ["respectful", "respective", "respectable", "respecting"],
-                    1,
-                    "복수명사 앞 '각자의' → respective.",
-                    "respective는 '각자의, 각각의'로 뒤에 복수명사가 옵니다. respectful은 '존경하는·예의 바른', respectable은 '존경할 만한', respecting은 전치사 '~에 관하여'입니다. 각 부서장이 각자의 매출 수치를 발표한다는 문맥이므로 respective(B)가 정답입니다.",
-                ),
-                _quiz_item(
-                    "d3q2",
-                    "warmup",
-                    "뜻 혼동 · 오답률 62%",
-                    "It would be _______ to book the flights early, before the conference rates rise.",
-                    ["sensible", "sensitive", "senseless", "sensory"],
-                    0,
-                    "'현명한 결정' → sensible. '민감한'은 sensitive.",
-                    "sensible은 '현명한, 분별 있는', sensitive는 '민감한', senseless는 '무의미한·어리석은', sensory는 '감각의'입니다. 항공권을 미리 예약하는 것이 현명하다는 조언 문맥이므로 sensible(A)이 정답입니다.",
-                ),
-                _quiz_item(
-                    "d3q3",
-                    "warmup",
-                    "명사 vs 동사 · 오답률 68%",
-                    "The manager's decision had a direct _______ on the team's productivity.",
-                    ["affect", "effect", "effective", "effectively"],
-                    1,
-                    "a/the + ___ + on → 명사 effect. have an effect on = 영향을 미치다.",
-                    "affect는 동사 '~에 영향을 주다', effect는 명사 '결과·영향'입니다. a direct ___ on 구조에서 관사 a 뒤이므로 명사 effect(B)가 정답. 'have an effect on(~에 영향을 미치다)'로 통째로 기억하세요.",
-                ),
-                _quiz_item(
-                    "d3q4",
-                    "drill",
-                    "respectful vs respectable · 오답률 65%",
-                    "All staff members are expected to remain _______ toward customers, even when handling difficult complaints.",
-                    ["respectful", "respective", "respectable", "respecting"],
-                    0,
-                    "사람을 향해 '예의·존경을 갖춘' → respectful (to/toward).",
-                    "remain 뒤에 오는 형용사 자리이고, toward customers(고객을 향해)라는 방향 표현과 함께 '존경심·예의를 갖춘'이라는 뜻의 respectful(A)이 정답입니다. respective는 '각자의'(뒤에 복수명사), respectable은 '존경할 만한·괜찮은', respecting은 전치사 '~에 관하여'입니다.",
-                ),
-                _quiz_item(
-                    "d3q5",
-                    "drill",
-                    "respectable vs respectful · 오답률 61%",
-                    "The restaurant has built a _______ reputation over the years for its fresh ingredients and attentive service.",
-                    ["respectful", "respective", "respectable", "respecting"],
-                    2,
-                    "'존경할 만한·괜찮은' 평판 → respectable. respectful은 '예의 바른'.",
-                    "a respectable reputation은 '존경할 만한 평판'이라는 뜻으로 수년간 쌓아 온 레스토랑의 좋은 평판을 나타내기에 알맞습니다. respectful은 '존경하는·예의 바른'이라는 뜻으로 사람의 태도를 꾸미고, respective는 '각자의', respecting은 전치사입니다. 따라서 respectable(C)가 정답입니다.",
-                ),
-                _quiz_item(
-                    "d3q6",
-                    "drill",
-                    "sensitive vs sensible · 오답률 63%",
-                    "Employees should avoid discussing _______ topics such as politics or religion during business meals.",
-                    ["sensible", "sensitive", "senseless", "sensory"],
-                    1,
-                    "'민감한 주제' → sensitive topics. '현명한'은 sensible.",
-                    "정치나 종교처럼 다루기 조심스러운 '민감한' 주제라는 문맥이므로 sensitive(B)가 정답입니다. sensible은 '현명한, 분별 있는', senseless는 '무의미한·어리석은', sensory는 '감각의'라는 뜻입니다.",
-                ),
-                _quiz_item(
-                    "d3q7",
-                    "drill",
-                    "affect vs effect · 오답률 60%",
-                    "The sudden increase in fuel prices will undoubtedly _______ the company's transportation costs.",
-                    ["affect", "effect", "effective", "effectively"],
-                    0,
-                    "조동사 will 뒤 동사 → affect(~에 영향을 주다). 명사 effect는 a/the effect on.",
-                    "조동사 will과 부사 undoubtedly 뒤에는 동사 원형이 와야 합니다. affect는 '~에 영향을 주다'라는 타동사로 목적어 the company's transportation costs를 바로 받으므로 affect(A)가 정답입니다. effect는 명사 '결과·영향', effective는 형용사, effectively는 부사입니다.",
-                ),
-                _quiz_item(
-                    "d3q8",
-                    "drill",
-                    "expend vs expand · 오답률 62%",
-                    "The committee decided not to _______ additional funds on a project with such uncertain returns.",
-                    ["expand", "expend", "expense", "expensive"],
-                    1,
-                    "돈·노력을 '쓰다(소비하다)' → expend. 규모를 '확장하다'는 expand.",
-                    "to 뒤에 동사 원형이 오는 자리로, additional funds(추가 자금)를 '쓰다, 소비하다'라는 뜻의 expend(B)가 문맥에 맞습니다. expand는 '확장하다', expense는 명사 '비용', expensive는 형용사 '값비싼'입니다. '돈을 expend, 사업을 expand'로 묶어 기억하세요.",
-                ),
-                _quiz_item(
-                    "d3q9",
-                    "drill",
-                    "expand vs expend · 오답률 58%",
-                    "The retailer plans to _______ its operations into three Southeast Asian markets next year.",
-                    ["expand", "expend", "expense", "expansion"],
-                    0,
-                    "사업·규모를 '확장하다' → expand. '돈을 쓰다'는 expend, 명사는 expansion/expense.",
-                    "plans to 뒤에는 동사 원형이 와야 합니다. 사업 영역을 동남아 3개 시장으로 넓힌다는 문맥이므로 '확장하다'라는 뜻의 expand(A)가 정답입니다. expend는 '소비하다', expense와 expansion은 명사입니다.",
-                ),
-                _quiz_item(
-                    "d3q10",
-                    "drill",
-                    "employee vs employer · 오답률 66%",
-                    "Every new _______ is required to complete a confidentiality agreement before receiving access to client files.",
-                    ["employee", "employer", "employment", "employ"],
-                    0,
-                    "고용되는 사람 '직원'은 employee(-ee), 고용하는 사람은 employer(-er).",
-                    "비밀유지계약서를 작성하고 고객 파일에 접근하는 주체는 '직원'이므로 employee(A)가 정답입니다. employer는 '고용주', employment는 '고용·일자리'라는 명사, employ는 '고용하다'라는 동사입니다. -ee는 당하는 사람(직원), -er은 하는 사람(고용주)으로 구별하세요.",
-                ),
-            ],
-            "attachment": {
-                "type": "note",
-                "title": "Day 3 짝꿍 노트 · 닮은꼴 어휘 구별 5쌍",
-                "filename": "Day3_짝꿍노트.md",
-                "content": _day3_note(),
-                "size": len(_day3_note().encode("utf-8")),
-            },
-            "updated_at": SEED_UPDATED_AT,
-        },
-        # Day 4–14: full locked-preview content (seed_days.py)
-        **_build_seed_days(SEED_UPDATED_AT),
-    },
+    # Day 1–15: 15일 × 40단어 = 600단어 (seed_days.py)
+    "days": _build_seed_days(SEED_UPDATED_AT),
     "applicants": [],
     "assignments": {},
     "inquiries": [],
@@ -954,18 +447,20 @@ def _read_store_unlocked() -> dict:
     return store
 
 
-def _merge_seed_content_unlocked(store: dict) -> bool:
-    """Backfill the full Day 4–14 curriculum into an existing v2 store.
+def _week_of(day: int) -> int:
+    """Day 1–5 → week 1, Day 6–10 → week 2, Day 11–15 → week 3 (40 → 200 → 400 → 600)."""
+    return (day - 1) // 5 + 1
 
-    Stores created before the full curriculum shipped keep locked placeholder
-    stubs for Day 4–14 (no quiz, no note). On first read each missing or
-    empty stub day is topped up from SEED while:
-      - days the admin already gave content (``quiz`` non-empty) are never touched;
+
+def _merge_seed_content_unlocked(store: dict) -> bool:
+    """Backfill the Day 1–15 word-marathon curriculum into an existing v3 store.
+
+    On first read each missing or empty day (no quiz / no words) is topped up
+    from SEED while:
+      - days the admin already gave content (``quiz`` and ``words`` non-empty) are kept;
       - a day cleared with DELETE /api/days/<n> (``cleared: True``) stays empty;
-      - an existing day's lock state is preserved (a locked preview is never
-        unlocked by this merge).
-    Applicants, assignments and inquiries are never touched, and the store
-    version stays 2.
+      - an existing day's lock state is preserved.
+    Applicants, assignments and inquiries are never touched.
     """
     days_raw = store.get("days")
     if not isinstance(days_raw, dict):
@@ -977,67 +472,43 @@ def _merge_seed_content_unlocked(store: dict) -> bool:
         if not seed_day or not seed_day.get("quiz"):
             continue
         cur = days_raw.get(str(n))
-        if isinstance(cur, dict) and cur.get("quiz"):
+        if isinstance(cur, dict) and cur.get("quiz") and cur.get("words"):
             continue  # admin-customised or already filled: keep as is
         if isinstance(cur, dict) and cur.get("cleared"):
             continue  # intentionally emptied via DELETE: leave empty
         merged_day = copy.deepcopy(seed_day)
         if isinstance(cur, dict):
-            merged_day["locked"] = bool(cur.get("locked", seed_day.get("locked", True)))
+            merged_day["locked"] = bool(cur.get("locked", seed_day.get("locked", False)))
         merged_day["day"] = n
-        merged_day["week"] = 1 if n <= 7 else 2
+        merged_day["week"] = _week_of(n)
         merged_day["upcoming"] = False
         days_raw[str(n)] = merged_day
         changed = True
     if store.get("program") != SEED["program"]:
         store["program"] = copy.deepcopy(SEED["program"])
         changed = True
+    if store.get("version") != SEED["version"]:
+        store["version"] = SEED["version"]
+        changed = True
     return changed
 
 
 def _migrate_store_unlocked(store: dict) -> bool:
-    """Upgrade an older seed store (v1: 3 questions/day) to the v2 curriculum.
+    """Upgrade an older store (v1/v2 grammar-trap study) to v3 — 아침 10분 영단어 마라톤.
 
-    Admin-edited days are kept. Untouched v1 seed days are replaced with the v2
-    seed, and locked v1 placeholder stubs pick up the new titles/descriptions.
-    Applicants and assignments are never touched.
+    The product changed completely (14일 함정 챌린지 → 15일 600단어 마라톤), so the
+    old Day content is replaced with the new Day 1–15 word seed. Applicants,
+    assignments and inquiries are never touched.
     """
     try:
         ver = int(store.get("version") or 1)
     except (TypeError, ValueError):
         ver = 1
-    if ver >= int(SEED.get("version") or 1):
+    if ver >= int(SEED.get("version") or 3):
         return False
     store["program"] = copy.deepcopy(SEED["program"])
-    days = store.setdefault("days", {})
-    for n in range(1, TOTAL_DAYS + 1):
-        seed_day = SEED["days"].get(str(n))
-        if not seed_day:
-            continue
-        cur = days.get(str(n))
-        if not isinstance(cur, dict) or not cur:
-            days[str(n)] = copy.deepcopy(seed_day)
-            continue
-        if n <= 3:
-            cur_quiz = cur.get("quiz") or []
-            old_ids = {f"d{n}q1", f"d{n}q2", f"d{n}q3"}
-            cur_ids = {q.get("id") for q in cur_quiz if isinstance(q, dict)}
-            if len(cur_quiz) == 3 and cur_ids == old_ids:
-                days[str(n)] = copy.deepcopy(seed_day)
-            else:
-                # Admin-customized day: keep its content, fill the new optional keys.
-                cur.setdefault("assignment_prompt", "")
-                att = cur.get("attachment")
-                cur.setdefault("note_md", (att.get("content") or "") if isinstance(att, dict) and att.get("type") == "note" else "")
-        else:
-            # Old seed placeholders were locked stubs with no quiz; swap in the
-            # full (locked) Day content shipped in the seed.
-            if not (cur.get("quiz") or []):
-                stub = copy.deepcopy(seed_day)
-                stub["locked"] = True
-                stub["upcoming"] = False
-                days[str(n)] = stub
-    store["version"] = int(SEED.get("version") or 2)
+    store["days"] = copy.deepcopy(SEED["days"])
+    store["version"] = int(SEED.get("version") or 3)
     store["updated_at"] = SEED_UPDATED_AT
     return True
 
@@ -1074,13 +545,14 @@ def _public_attachment(att):
 
 
 def _day_view(n: int, raw, admin: bool = False) -> dict:
-    """One day's public (or admin) view. Locked days hide quiz and attachment for students."""
+    """One day's public (or admin) view. Locked days hide words, quiz and attachment."""
     raw = raw or {}
     quiz = []
     for i, q in enumerate(raw.get("quiz") or []):
         if not isinstance(q, dict):
             continue
-        section = q.get("section") if q.get("section") in ALLOWED_SECTIONS else ("warmup" if i < 3 else "drill")
+        section = q.get("section") if q.get("section") in ALLOWED_SECTIONS else ("warmup" if i < 10 else "drill")
+        direction = q.get("direction") if q.get("direction") in ("en2ko", "ko2en") else ""
         quiz.append(
             {
                 "id": q.get("id") or f"d{n}q{i + 1}",
@@ -1091,11 +563,25 @@ def _day_view(n: int, raw, admin: bool = False) -> dict:
                 "answer": int(q.get("answer") or 0),
                 "cut": q.get("cut") or "",
                 "explain": q.get("explain") or "",
+                "word": q.get("word") or "",
+                "word_ko": q.get("word_ko") or "",
+                "word_pos": q.get("word_pos") or "",
+                "direction": direction,
             }
         )
+    words = []
+    for w in raw.get("words") or []:
+        if not isinstance(w, dict):
+            continue
+        en = _text(w.get("en"))
+        ko = _text(w.get("ko"))
+        if not en and not ko:
+            continue
+        words.append({"en": en, "pos": _limit(w.get("pos"), 12), "ko": ko})
     has_content = len(quiz) > 0
     locked = bool(raw.get("locked", not has_content))
     show = admin or (not locked)
+    visible_words = words if show else []
     note_md = ""
     att = raw.get("attachment")
     if isinstance(att, dict) and att.get("type") == "note":
@@ -1104,7 +590,7 @@ def _day_view(n: int, raw, admin: bool = False) -> dict:
         note_md = raw.get("note_md") or ""
     return {
         "day": n,
-        "week": 1 if n <= 7 else 2,
+        "week": _week_of(n),
         "topic": raw.get("topic") or "",
         "title": raw.get("title") or "",
         "summary": raw.get("summary") or "",
@@ -1116,6 +602,8 @@ def _day_view(n: int, raw, admin: bool = False) -> dict:
         "note_md": note_md if show else "",
         "has_attachment": bool(raw.get("attachment")) if show else False,
         "attachment": _public_attachment(raw.get("attachment")) if show else None,
+        "words": visible_words,
+        "word_count": len(visible_words),
         "quiz": quiz if show else [],
         "question_count": len(quiz),
         "warmup_count": sum(1 for q in quiz if q["section"] == "warmup"),
@@ -1524,7 +1012,7 @@ def api_days():
 @app.get("/api/days/<int:day>")
 def api_day_get(day: int):
     if not (1 <= day <= TOTAL_DAYS):
-        return _err(404, "not_found", "Day 번호는 1~14 사이입니다.")
+        return _err(404, "not_found", "Day 번호는 1~15 사이입니다.")
     store = _read_store()
     raw = (store.get("days") or {}).get(str(day))
     return jsonify(day=_day_view(day, raw, admin=False))
@@ -1533,7 +1021,7 @@ def api_day_get(day: int):
 @app.get("/api/days/<int:day>/attachment")
 def api_day_attachment(day: int):
     if not (1 <= day <= TOTAL_DAYS):
-        return _err(404, "not_found", "Day 번호는 1~14 사이입니다.")
+        return _err(404, "not_found", "Day 번호는 1~15 사이입니다.")
     store = _read_store()
     raw = (store.get("days") or {}).get(str(day))
     if not raw or not raw.get("attachment"):
@@ -1586,7 +1074,7 @@ def _new_assignment_id(store_assign: dict) -> str:
 def api_day_assignment(day: int):
     """Student's 1-line daily assignment. Submitting it earns the day's attendance stamp."""
     if not (1 <= day <= TOTAL_DAYS):
-        return _err(404, "not_found", "Day 번호는 1~14 사이입니다.")
+        return _err(404, "not_found", "Day 번호는 1~15 사이입니다.")
     payload = request.get_json(silent=True)
     if not isinstance(payload, dict):
         return _err(400, "invalid_json", "요청 형식이 올바르지 않습니다.")
@@ -1678,7 +1166,7 @@ def api_day_save():
     except (TypeError, ValueError):
         n = 0
     if not (1 <= n <= TOTAL_DAYS):
-        return _err(400, "invalid_day", "Day 번호는 1~14 사이여야 합니다.", {"day": "1~14 사이의 Day를 선택하세요."})
+        return _err(400, "invalid_day", "Day 번호는 1~15 사이여야 합니다.", {"day": "1~15 사이의 Day를 선택하세요."})
 
     errors = {}
     title = _text(payload.get("title"))
@@ -1729,7 +1217,10 @@ def api_day_save():
             errors[f"q{i}.explain"] = f"문항 {i + 1}의 해설은 1200자 이하로 입력하세요."
         section = _text(q.get("section")).lower()
         if section not in ALLOWED_SECTIONS:
-            section = "warmup" if i < 3 else "drill"
+            section = "warmup" if i < 10 else "drill"
+        direction = _text(q.get("direction")).lower()
+        if direction not in ("en2ko", "ko2en"):
+            direction = ""
         quiz_out.append(
             {
                 "id": _safe_qid(q.get("id"), f"d{n}q{i + 1}"),
@@ -1740,6 +1231,10 @@ def api_day_save():
                 "answer": answer if 0 <= answer <= 3 else 0,
                 "cut": _limit(q.get("cut"), 160),
                 "explain": explain[:1200],
+                "word": _limit(q.get("word"), 60),
+                "word_ko": _limit(q.get("word_ko"), 80),
+                "word_pos": _limit(q.get("word_pos"), 12),
+                "direction": direction,
             }
         )
     seen_ids = set()
@@ -1764,7 +1259,7 @@ def api_day_save():
                 new_att = None
             elif mode == "note":
                 content = str(att_in.get("content") or "").strip()
-                att_title = _limit(att_in.get("title"), 80) or f"Day {n} 빨간펜 정리 노트"
+                att_title = _limit(att_in.get("title"), 80) or f"Day {n} 단어장"
                 if not content:
                     errors["attachment"] = "정리 노트 내용을 입력하세요."
                 elif len(content) > MAX_NOTE_CHARS:
@@ -1826,9 +1321,23 @@ def api_day_save():
         note_md = ""
         if isinstance(new_att, dict) and new_att.get("type") == "note":
             note_md = new_att.get("content") or ""
+        # Keep the day's 40 words unless the payload explicitly supplies a new list.
+        words_existing = copy.deepcopy(existing.get("words") or [])
+        words_in = payload.get("words")
+        if isinstance(words_in, list) and words_in:
+            parsed_words = []
+            for w in words_in[:WORDS_PER_DAY]:
+                if not isinstance(w, dict):
+                    continue
+                w_en = _limit(w.get("en"), 60)
+                w_ko = _limit(w.get("ko"), 80)
+                if w_en and w_ko:
+                    parsed_words.append({"en": w_en, "pos": _limit(w.get("pos"), 12), "ko": w_ko})
+            if parsed_words:
+                words_existing = parsed_words
         raw = {
             "day": n,
-            "week": 1 if n <= 7 else 2,
+            "week": _week_of(n),
             "topic": topic,
             "title": title,
             "summary": summary,
@@ -1836,6 +1345,7 @@ def api_day_save():
             "upcoming": len(quiz_out) == 0,
             "assignment_prompt": assignment_prompt,
             "note_md": note_md,
+            "words": words_existing,
             "quiz": quiz_out,
             "attachment": new_att,
             "updated_at": _now_iso(),
@@ -1856,7 +1366,7 @@ def api_day_lock(day: int):
     if guard is not None:
         return guard
     if not (1 <= day <= TOTAL_DAYS):
-        return _err(404, "not_found", "Day 번호는 1~14 사이입니다.")
+        return _err(404, "not_found", "Day 번호는 1~15 사이입니다.")
     payload = request.get_json(silent=True) or {}
     if "locked" not in payload:
         return _err(400, "validation_error", "locked 값이 필요합니다.", {"locked": "true 또는 false"})
@@ -1885,7 +1395,7 @@ def api_day_delete(day: int):
     if guard is not None:
         return guard
     if not (1 <= day <= TOTAL_DAYS):
-        return _err(404, "not_found", "Day 번호는 1~14 사이입니다.")
+        return _err(404, "not_found", "Day 번호는 1~15 사이입니다.")
     with _store_guard():
         store = _read_store_unlocked()
         days = store.setdefault("days", {})
@@ -1894,7 +1404,7 @@ def api_day_delete(day: int):
             return _err(404, "not_found", f"Day {day}에 삭제할 자료가 없습니다.")
         stub = {
             "day": day,
-            "week": 1 if day <= 7 else 2,
+            "week": _week_of(day),
             "topic": "",
             "title": "",
             "summary": "",
@@ -1903,6 +1413,7 @@ def api_day_delete(day: int):
             "cleared": True,
             "assignment_prompt": "",
             "note_md": "",
+            "words": [],
             "quiz": [],
             "attachment": None,
             "updated_at": _now_iso(),
