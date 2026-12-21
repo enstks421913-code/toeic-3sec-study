@@ -268,6 +268,11 @@ def main():
     check("quiz.html: same-domain study CTA kept (/?source=)", '"/?source=" + theme' in texts["quiz.html"] or "/?source=" in texts["quiz.html"])
     check("real.html: cross card updated to 아침 10분 영단어 마라톤", "아침 10분 영단어 마라톤" in texts["real.html"] and "2주 토익 RC 3초컷 함정 챌린지" not in texts["real.html"])
     check("real.html: /quiz?source=real and /?source=real cross links kept", 'href="/quiz?source=real"' in texts["real.html"] and 'href="/?source=real"' in texts["real.html"])
+    check("real.html: 97쪽 14-DAY 확장판 copy", "97쪽" in texts["real.html"] and "14-DAY" in texts["real.html"] and "확장판" in texts["real.html"])
+    check("real.html: 런칭 특가 19,900원 and no stale 12,900원 / 51쪽", "19,900원" in texts["real.html"] and "12,900" not in texts["real.html"] and "51쪽" not in texts["real.html"])
+    check("real.html: QR 오디오 60 · 70어휘 쌍 · 실전 모의 40문항 · 공식 46 copy", all(k in texts["real.html"] for k in ("QR 오디오 60", "70어휘 쌍", "실전 모의 40문항", "3초컷 공식 46")))
+    prevs = sorted(set(re.findall(r'/real/preview/([\w.\-]+)', texts["real.html"])))
+    check("real.html: 6 preview images referenced and present in real_assets", len(prevs) == 6 and all(os.path.isfile(os.path.join(APP_DIR, "real_assets", f)) for f in prevs), str(prevs))
     check("admin.html: Day 1–15 labels updated", "Day 1–15" in texts["admin.html"] and "15일 중" in texts["admin.html"] and "2주 토익 RC 함정 챌린지" not in texts["admin.html"])
     check("README.md: new product title & 600단어 documented", "아침 10분 영단어 마라톤" in texts["README.md"] and "600단어" in texts["README.md"] and "15일" in texts["README.md"])
 
