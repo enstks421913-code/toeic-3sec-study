@@ -139,6 +139,10 @@ def main():
                 check(f"{name}: no horizontal overflow", info["overflowX"] <= 0, str(info["overflowX"]))
                 hrefs = [l["href"] for l in info["links"]]
                 kakao = [l for l in info["links"] if l["href"] == "https://pf.kakao.com/_FxgJDX/chat"]
+                pay = [l for l in info["links"] if "groble.im" in l["href"]]
+                check(f"{name}: 3 Groble pay links -> /products/kvKMFx with target=_blank rel=noopener",
+                      len(pay) == 3 and all(l["href"] == "https://www.groble.im/products/kvKMFx" and l["target"] == "_blank" and "noopener" in (l["rel"] or "") for l in pay),
+                      str(pay))
                 check(f"{name}: kakao 1:1 links present (>=4) with target=_blank rel=noopener",
                       len(kakao) >= 4 and all(l["target"] == "_blank" and "noopener" in (l["rel"] or "") for l in kakao),
                       str(len(kakao)))
